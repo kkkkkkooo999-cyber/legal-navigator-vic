@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A free Victoria legal help guide. We are not lawyers. This is not legal advice. Nothing you type is stored or sent.">
+  <meta name="robots" content="index,follow">
+  <title>Find legal help in Victoria</title>
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --card: #fff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e0d6;
+      --accent: #1d4b4a;
+      --accent-ink: #fff;
+      --danger: #8a1c1c;
+      --danger-bg: #fdecea;
+      --focus: #0f3d3c;
+      --ok: #1d4b4a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Noto Sans", "Noto Sans TC", "Noto Sans SC", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
+    header { margin: 0.5rem 0 1.25rem; }
+    h1 { font-size: 1.55rem; line-height: 1.25; margin: 0 0 0.4rem; }
+    .lede, .note, .hint, footer { color: var(--muted); }
+    .lede { margin: 0 0 0.75rem; }
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 1rem; }
+    .langs button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      padding: 1.1rem;
+      margin: 0 0 1rem;
+    }
+    h2 { font-size: 1.2rem; margin: 0 0 0.75rem; }
+    h3 { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+    p { margin: 0 0 0.75rem; }
+    .choices { display: flex; flex-direction: column; gap: 0.55rem; }
+    button, .btn {
+      display: block;
+      width: 100%;
+      min-height: 3rem;
+      padding: 0.75rem 1rem;
+      font: inherit;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 0.6rem;
+      border: 2px solid var(--accent);
+      background: var(--card);
+      color: var(--accent);
+      cursor: pointer;
+    }
+    button:hover, .btn:hover { background: #eef6f5; }
+    button:focus-visible, .btn:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .btn-primary, button.primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-primary:hover, button.primary:hover { background: var(--focus); color: #fff; }
+    a.btn-call {
+      background: var(--accent);
+      color: #fff;
+      font-size: 1.15rem;
+      letter-spacing: 0.01em;
+    }
+    a.btn-call.emergency {
+      background: var(--danger);
+      border-color: var(--danger);
+    }
+    .danger-box {
+      background: var(--danger-bg);
+      border: 2px solid var(--danger);
+      border-radius: 0.75rem;
+      padding: 1rem;
+      margin: 0 0 1rem;
+    }
+    .danger-box h2 { color: var(--danger); }
+    .row-actions { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; }
+    button.secondary { font-weight: 600; border-color: var(--line); color: var(--ink); }
+    label { display: block; font-weight: 600; margin: 0 0 0.35rem; }
+    textarea, input[type="date"], select {
+      width: 100%;
+      font: inherit;
+      padding: 0.7rem;
+      border: 2px solid var(--line);
+      border-radius: 0.5rem;
+      margin: 0 0 0.75rem;
+      background: #fff;
+      color: inherit;
+    }
+    textarea { min-height: 6.5rem; resize: vertical; }
+    .check { display: flex; align-items: flex-start; gap: 0.7rem; min-height: 3rem; padding: 0.65rem 0.7rem; border: 2px solid var(--line); border-radius: 0.6rem; background: #fff; cursor: pointer; font-weight: 600; }
+    .check input { width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; flex-shrink: 0; }
+    .sep {
+      margin: 1.5rem 0 1rem;
+      padding-top: 1rem;
+      border-top: 2px dashed var(--line);
+    }
+    .commission { font-size: 0.95rem; }
+    .placeholder-link { color: var(--muted); font-style: italic; }
+    footer { font-size: 0.9rem; margin-top: 1.5rem; }
+    footer a { color: var(--accent); }
+    .progress { font-size: 0.9rem; color: var(--muted); margin: 0 0 0.5rem; }
+    [hidden] { display: none !important; }
+    .hours { font-weight: 600; }
+    .script { background: #f3f1ec; border-radius: 0.5rem; padding: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        <button type="button" data-lang="es" aria-pressed="false">Español</button>
+      </div>
+      <h1 data-i18n="title">Find legal help in Victoria</h1>
+      <p class="lede" data-i18n="lede">A free guide that points you to official services. We are not lawyers. This is not legal advice. We do not choose a lawyer for you. Nothing you type is stored or sent anywhere.</p>
+    </header>
+
+    <p class="progress" id="progress" hidden></p>
+
+    <section class="card" id="step-danger">
+      <h2 data-i18n="q_danger">Is anyone in danger right now?</h2>
+      <p class="hint" data-i18n="q_danger_hint">If you, a child, or someone else is in immediate danger, say yes.</p>
+      <div class="choices">
+        <button type="button" class="primary" data-danger="yes" data-i18n="yes_danger">Yes, someone is in danger</button>
+        <button type="button" data-danger="no" data-i18n="no_danger">No</button>
+      </div>
+    </section>
+
+    <section class="danger-box" id="emergency" hidden>
+      <h2 data-i18n="em_title">Get help now</h2>
+      <p data-i18n="em_000">If someone is in immediate danger, call Triple Zero and ask for police.</p>
+      <p><a class="btn btn-call emergency" href="tel:000">000</a></p>
+      <p data-i18n="em_safesteps">Victoria’s 24-hour family violence service is Safe Steps. They give confidential crisis support, information and accommodation.</p>
+      <p><a class="btn btn-call" href="tel:1800015188">1800 015 188</a></p>
+      <p class="hours" data-i18n="em_hours">Safe Steps is available 24 hours, 7 days.</p>
+      <p class="hint" data-i18n="em_source">Numbers from official Victorian government and Victoria Legal Aid pages, checked 3 December 2026.</p>
+      <div class="row-actions">
+        <button type="button" class="primary" id="continue-after-danger" data-i18n="continue_legal">Continue to legal help options</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-location" hidden>
+      <h2 data-i18n="q_location">Where are you?</h2>
+      <p class="hint" data-i18n="q_location_hint">This first version only covers Victoria, Australia.</p>
+      <div class="choices">
+        <button type="button" class="primary" data-loc="vic" data-i18n="loc_vic">Victoria, Australia</button>
+        <button type="button" data-loc="other" data-i18n="loc_other">Somewhere else</button>
+      </div>
+    </section>
+
+    <section class="card" id="not-covered" hidden>
+      <h2 data-i18n="nc_title">Not yet covered</h2>
+      <p data-i18n="nc_body">This first version only covers Victoria, Australia. We have not listed official services for other places yet.</p>
+      <p data-i18n="nc_au">If you are in Australia and someone is in immediate danger, call Triple Zero.</p>
+      <p><a class="btn btn-call emergency" href="tel:000">000</a></p>
+      <div class="row-actions">
+        <button type="button" class="secondary" id="back-from-other" data-i18n="back">Back</button>
+        <button type="button" id="start-over-other" data-i18n="start_over">Start over</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-category" hidden>
+      <h2 data-i18n="q_category">What kind of problem is it?</h2>
+      <p class="hint" data-i18n="q_category_hint">Pick the closest match. If you are not sure, choose “I am not sure”.</p>
+      <div class="choices" id="category-choices"></div>
+      <div class="row-actions">
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-role" hidden>
+      <h2 data-i18n="q_role">Who is involved?</h2>
+      <p class="hint" data-i18n="q_role_hint">Select everyone that applies. Do not type their names.</p>
+      <div class="choices" id="role-choices"></div>
+      <div class="row-actions">
+        <button type="button" class="primary" id="role-next" data-i18n="next">Next</button>
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-deadline" hidden>
+      <h2 data-i18n="q_deadline">Is there a deadline or a court or tribunal date?</h2>
+      <div class="choices">
+        <button type="button" class="primary" data-deadline="yes" data-i18n="yes">Yes</button>
+        <button type="button" data-deadline="no" data-i18n="no">No</button>
+      </div>
+      <div id="deadline-date-wrap" hidden>
+        <label for="court-date" data-i18n="q_date">If you know the date, you can add it (optional)</label>
+        <input type="date" id="court-date" name="court-date" autocomplete="off">
+        <button type="button" class="primary" id="deadline-continue" data-i18n="next">Next</button>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-pay" hidden>
+      <h2 data-i18n="q_pay">Do you need free or low-cost help, or can you pay a private lawyer?</h2>
+      <div class="choices">
+        <button type="button" class="primary" data-pay="free" data-i18n="pay_free">I need free or low-cost help</button>
+        <button type="button" data-pay="pay" data-i18n="pay_private">I can pay a private lawyer</button>
+        <button type="button" data-pay="unsure" data-i18n="pay_unsure">I am not sure</button>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-language" hidden>
+      <h2 data-i18n="q_langpref">What language would you like to use when you call?</h2>
+      <p class="hint" data-i18n="q_langpref_hint">Victoria Legal Aid can organise a free interpreter when you call.</p>
+      <div class="choices">
+        <button type="button" class="primary" data-calllang="en" data-i18n="lang_en">English</button>
+        <button type="button" data-calllang="interpreter" data-i18n="lang_interpreter">I would like an interpreter</button>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-desc" hidden>
+      <h2 data-i18n="q_desc">In a few sentences, what happened? (optional)</h2>
+      <p class="hint" data-i18n="q_desc_hint">This stays in your browser only. It is never stored or sent. Do not include full names, children’s names, ID or bank numbers.</p>
+      <label for="desc" class="hint" data-i18n="q_desc_label">Short description (optional, about 500 characters)</label>
+      <textarea id="desc" maxlength="500" autocomplete="off" spellcheck="false"></textarea>
+      <button type="button" class="primary" id="show-results" data-i18n="see_results">See where to get help</button>
+      <div class="row-actions">
+        <button type="button" class="secondary" data-back data-i18n="back">Back</button>
+        <button type="button" class="secondary" id="skip-desc" data-i18n="skip">Skip this</button>
+      </div>
+    </section>
+
+    <section id="results" hidden></section>
+
+    <footer>
+      <p data-i18n="footer_1">This page is a free information guide from Uo Automation Lab. It is not a law practice and does not provide legal advice. Official phone numbers and links were checked on the organisation’s own website on 3 December 2026.</p>
+      <p><a href="https://payhip.com/UoAutomationLab" rel="noopener">Uo Automation Lab</a></p>
+    </footer>
+  </div>
+  <script>
+(function () {
+  "use strict";
+  var I18N = {
+    en: {
+      title: "Find legal help in Victoria",
+      lede: "A free guide that points you to official services. We are not lawyers. This is not legal advice. We do not choose a lawyer for you. Nothing you type is stored or sent anywhere.",
+      q_danger: "Is anyone in danger right now?",
+      q_danger_hint: "If you, a child, or someone else is in immediate danger, say yes.",
+      yes_danger: "Yes, someone is in danger",
+      no_danger: "No",
+      em_title: "Get help now",
+      em_000: "If someone is in immediate danger, call Triple Zero and ask for police.",
+      em_safesteps: "Victoria’s 24-hour family violence service is Safe Steps. They give confidential crisis support, information and accommodation.",
+      em_hours: "Safe Steps is available 24 hours, 7 days.",
+      em_source: "Numbers from official Victorian government and Victoria Legal Aid pages, checked 3 December 2026.",
+      continue_legal: "Continue to legal help options",
+      q_location: "Where are you?",
+      q_location_hint: "This first version only covers Victoria, Australia.",
+      loc_vic: "Victoria, Australia",
+      loc_other: "Somewhere else",
+      nc_title: "Not yet covered",
+      nc_body: "This first version only covers Victoria, Australia. We have not listed official services for other places yet.",
+      nc_au: "If you are in Australia and someone is in immediate danger, call Triple Zero.",
+      back: "Back",
+      start_over: "Start over",
+      next: "Next",
+      skip: "Skip this",
+      yes: "Yes",
+      no: "No",
+      q_category: "What kind of problem is it?",
+      q_category_hint: "Pick the closest match. If you are not sure, choose “I am not sure”.",
+      cat_family: "Family or family violence",
+      cat_crime: "Police, charges, traffic or going to court for a criminal matter",
+      cat_work: "Work or an employer",
+      cat_housing: "Renting, a landlord or housing",
+      cat_money: "Money, debt or a company",
+      cat_injury: "An injury or accident",
+      cat_immigration: "Immigration",
+      cat_wills: "Wills or estates",
+      cat_gov: "Government or benefits",
+      cat_unsure: "I am not sure",
+      q_role: "Who is involved?",
+      q_role_hint: "Select everyone that applies. Do not type their names.",
+      role_employer: "An employer",
+      role_landlord: "A landlord",
+      role_spouse: "A spouse or ex-partner",
+      role_police: "Police",
+      role_company: "A company",
+      role_government: "Government",
+      role_neighbour: "A neighbour",
+      role_other: "Someone else",
+      role_none: "I would rather not say",
+      q_deadline: "Is there a deadline or a court or tribunal date?",
+      q_date: "If you know the date, you can add it (optional)",
+      q_pay: "Do you need free or low-cost help, or can you pay a private lawyer?",
+      pay_free: "I need free or low-cost help",
+      pay_private: "I can pay a private lawyer",
+      pay_unsure: "I am not sure",
+      q_langpref: "What language would you like to use when you call?",
+      q_langpref_hint: "Victoria Legal Aid can organise a free interpreter when you call.",
+      lang_en: "English",
+      lang_interpreter: "I would like an interpreter",
+      q_desc: "In a few sentences, what happened? (optional)",
+      q_desc_hint: "This stays in your browser only. It is never stored or sent. Do not include full names, children’s names, ID or bank numbers.",
+      q_desc_label: "Short description (optional, about 500 characters)",
+      see_results: "See where to get help",
+      res_title: "Where to get help",
+      type_label: "The type of lawyer",
+      type_family: "A family lawyer. If violence or fear is involved, also contact a family violence service.",
+      type_crime: "A criminal lawyer, or a traffic lawyer if it is a driving matter.",
+      type_work: "An employment lawyer.",
+      type_housing: "A tenancy or housing lawyer.",
+      type_money: "A consumer, debt or commercial lawyer, depending on whether this is a personal debt or a business issue.",
+      type_injury: "A personal injury lawyer. Start with official information services first.",
+      type_immigration: "An immigration lawyer.",
+      type_wills: "A wills and estates lawyer.",
+      type_gov: "A lawyer who handles government decisions, social security or public-law problems.",
+      type_unsure: "It is not always clear at first. Start with Victoria Legal Aid Legal Help. They can help you work out the right type of lawyer or service.",
+      official_label: "Official free legal help",
+      vla_name: "Victoria Legal Aid — Legal Help",
+      vla_hours: "8am to 6pm, Monday to Friday (closed on public holidays). Chat is also available in those hours on the Victoria Legal Aid website.",
+      vla_script: "How to call: ring 1300 792 387. Say you live in Victoria and the type of problem. If you have a court or tribunal date, tell them the date. Ask for a free interpreter if you need one. Legal Help can give general legal information. They only give legal advice to people who are eligible. You do not pay us, and this page does not give legal advice.",
+      vla_court: "If you have a court date, tell Legal Help. They can explain duty lawyers at court, and Help Before Court for some criminal charges when the court date is 14 days or more away. Call them before you go to court if you can.",
+      fclc_label: "Find a community legal centre",
+      fclc_body: "Community legal centres give free, confidential legal help to people who need it. Search for a centre near you, or start with Legal Help.",
+      jc_label: "Justice Connect",
+      jc_body: "A not-for-profit that helps people and community organisations find free legal help.",
+      liv_label: "Find a Law Institute of Victoria member firm",
+      liv_body: "The Find Your Lawyer Referral Service can connect you with LIV member firms. They offer a free 30-minute first meeting. That first meeting does not include legal advice. Take the referral letter with you. You can search online by location and area of law, or call.",
+      liv_hours: "Phone hours: 9am to 12:30pm and 1:30pm to 4pm on each business day.",
+      liv_script: "How to call: ring 03 9607 9550, or use the online search. Ask for a referral for your area of law and your location in Victoria.",
+      ss_again: "If this involves family violence, you can also call Safe Steps at any time.",
+      disclaimer: "This is not legal advice. We are not a law practice and we do not choose a lawyer for you. This page only points you to official services. You should check details on the official website before you call.",
+      docs_title: "Optional documents (not legal advice)",
+      docs_body: "If you later need a standard document, such as a contract or a company registration form, some online legal-document services pay us a commission when you use our link. Those links are not set up yet. Official free legal help is always the first step above.",
+      docs_commission: "We may earn a commission.",
+      docs_lawpath: "Lawpath (Australia) — link to be added once approved",
+      docs_lawdepot: "LawDepot — link to be added once approved",
+      footer_1: "This page is a free information guide from Uo Automation Lab. It is not a law practice and does not provide legal advice. Official phone numbers and links were checked on the organisation’s own website on 3 December 2026.",
+      start_again: "Start over"
+    },
+    "zh-Hant": {
+      title: "在維多利亞州尋找法律協助",
+      lede: "這是免費導引頁，只帶你到官方服務。我們不是律師，這不是法律意見，我們也不會替你指定律師。你輸入的內容不會被儲存，也不會被傳送。",
+      q_danger: "現在是否有人正面臨危險？",
+      q_danger_hint: "如果你、孩子或他人正有立即危險，請選「是」。",
+      yes_danger: "是，有人正面臨危險",
+      no_danger: "否",
+      em_title: "請立刻求助",
+      em_000: "如有人正有立即危險，請打 Triple Zero，並要求警方。",
+      em_safesteps: "維多利亞州全天候家庭暴力服務是 Safe Steps。他們提供保密的危機支援、資訊和住宿協助。",
+      em_hours: "Safe Steps 每天 24 小時服務。",
+      em_source: "電話號碼來自維多利亞州政府及 Victoria Legal Aid 官方網頁，已於 2026 年 12 月 3 日核對。",
+      continue_legal: "繼續查看法律協助選項",
+      q_location: "你在哪裡？",
+      q_location_hint: "第一版只涵蓋澳洲維多利亞州。",
+      loc_vic: "澳洲維多利亞州",
+      loc_other: "其他地方",
+      nc_title: "目前尚未涵蓋",
+      nc_body: "第一版只涵蓋澳洲維多利亞州。我們尚未列出其他地區的官方服務。",
+      nc_au: "如果你在澳洲，且有人正有立即危險，請打 Triple Zero。",
+      back: "返回",
+      start_over: "重新開始",
+      next: "下一步",
+      skip: "略過",
+      yes: "是",
+      no: "否",
+      q_category: "這是哪一類問題？",
+      q_category_hint: "請選最接近的一項。不確定請選「不確定」。",
+      cat_family: "家庭或家庭暴力",
+      cat_crime: "警察、控罪、交通或刑事出庭",
+      cat_work: "工作或僱主",
+      cat_housing: "租屋、房東或住屋",
+      cat_money: "金錢、債務或公司",
+      cat_injury: "受傷或意外",
+      cat_immigration: "移民",
+      cat_wills: "遺囑或遺產",
+      cat_gov: "政府或福利",
+      cat_unsure: "不確定",
+      q_role: "涉及哪些人？",
+      q_role_hint: "可複選。請不要填寫對方姓名。",
+      role_employer: "僱主",
+      role_landlord: "房東",
+      role_spouse: "配偶或前伴侶",
+      role_police: "警察",
+      role_company: "公司",
+      role_government: "政府",
+      role_neighbour: "鄰居",
+      role_other: "其他人",
+      role_none: "不想說明",
+      q_deadline: "是否有期限，或法院／審裁處日期？",
+      q_date: "如果知道日期，可以選填（非必填）",
+      q_pay: "你需要免費或低收費協助，還是可以自行聘請私人律師？",
+      pay_free: "我需要免費或低收費協助",
+      pay_private: "我可以聘請私人律師",
+      pay_unsure: "不確定",
+      q_langpref: "你希望用什麼語言打電話？",
+      q_langpref_hint: "致電 Victoria Legal Aid 時，他們可以安排免費傳譯。",
+      lang_en: "英語",
+      lang_interpreter: "我需要傳譯",
+      q_desc: "用幾句話說明發生了什麼事？（選填）",
+      q_desc_hint: "內容只留在你的瀏覽器，不會被儲存或傳送。請不要寫全名、兒童姓名、證件或銀行號碼。",
+      q_desc_label: "簡短說明（選填，約 500 字元）",
+      see_results: "查看可以求助的地方",
+      res_title: "可以到哪裡求助",
+      type_label: "律師類型",
+      type_family: "家庭法律師。如果涉及暴力或恐懼，也請聯絡家庭暴力服務。",
+      type_crime: "刑事律師；若是駕駛相關問題，則是交通法律師。",
+      type_work: "僱傭法律師。",
+      type_housing: "租務或住屋律師。",
+      type_money: "視情況為消費者、債務或商業律師（個人債務或商業問題）。",
+      type_injury: "人身傷害律師。請先從官方資訊服務開始。",
+      type_immigration: "移民法律師。",
+      type_wills: "遺囑與遺產律師。",
+      type_gov: "處理政府決定、社會安全或公法問題的律師。",
+      type_unsure: "一開始不一定能確定。請先聯絡 Victoria Legal Aid Legal Help，他們可以協助判斷適合的律師類型或服務。",
+      official_label: "官方免費法律協助",
+      vla_name: "Victoria Legal Aid — Legal Help",
+      vla_hours: "星期一至五上午 8 時至下午 6 時（公眾假期休息）。同一時段也可在 Victoria Legal Aid 網站使用線上聊天。",
+      vla_script: "如何致電：撥打 1300 792 387。說明你住在維多利亞州，以及問題類型。如有法院或審裁處日期，請告知日期。需要時可要求免費傳譯。Legal Help 可提供一般法律資訊；只有符合資格的人才能獲得法律意見。你不用向我們付費，本頁也不提供法律意見。",
+      vla_court: "如果有出庭日期，請告訴 Legal Help。他們可以說明法院當值律師，以及部分刑事案件在開庭日還有 14 天或以上時的 Help Before Court。如可以，請在出庭前先打電話。",
+      fclc_label: "尋找社區法律中心",
+      fclc_body: "社區法律中心為有需要的人提供免費、保密的法律協助。請查詢附近的中心，或先從 Legal Help 開始。",
+      jc_label: "Justice Connect",
+      jc_body: "一個協助個人和社區組織尋找免費法律協助的非營利組織。",
+      liv_label: "尋找維多利亞律師公會會員事務所",
+      liv_body: "Find Your Lawyer 轉介服務可為你轉介 LIV 會員事務所。對方提供免費 30 分鐘首次會面，該會面不包括法律意見。請帶上轉介信。你可按地區和業務範圍在網上搜尋，或打電話。",
+      liv_hours: "電話服務時間：每個工作日上午 9 時至下午 12 時 30 分，以及下午 1 時 30 分至 4 時。",
+      liv_script: "如何聯絡：撥打 03 9607 9550，或使用網上搜尋。說明你的法律領域和在維多利亞州的地點，要求轉介。",
+      ss_again: "如果涉及家庭暴力，你也可以隨時致電 Safe Steps。",
+      disclaimer: "這不是法律意見。我們不是律師事務所，也不會替你指定律師。本頁只導向官方服務。致電前請在官方網站再確認詳情。",
+      docs_title: "可選文件（不是法律意見）",
+      docs_body: "若你之後需要制式文件（例如合約或公司註冊表格），部分線上法律文件服務會在你使用我們的連結時支付佣金。這些連結尚未設定。上方的官方免費法律協助仍應是第一步。",
+      docs_commission: "我們可能會賺取佣金。",
+      docs_lawpath: "Lawpath（澳洲）— 通過後再放上連結",
+      docs_lawdepot: "LawDepot — 通過後再放上連結",
+      footer_1: "本頁是 Uo Automation Lab 的免費資訊導引，不是律師事務所，也不提供法律意見。官方電話和連結已於 2026 年 12 月 3 日在各機構官方網站核對。",
+      start_again: "重新開始"
+    },
+    es: {
+      title: "Encontrar ayuda legal en Victoria",
+      lede: "Una guía gratuita que te dirige a servicios oficiales. No somos abogados. Esto no es asesoramiento jurídico. No elegimos un abogado por ti. Nada de lo que escribas se guarda ni se envía.",
+      q_danger: "¿Hay alguien en peligro ahora mismo?",
+      q_danger_hint: "Si tú, un niño u otra persona corre un peligro inmediato, elige sí.",
+      yes_danger: "Sí, alguien está en peligro",
+      no_danger: "No",
+      em_title: "Pide ayuda ahora",
+      em_000: "Si alguien corre un peligro inmediato, llama a Triple Zero y pide policía.",
+      em_safesteps: "El servicio de violencia familiar las 24 horas en Victoria es Safe Steps. Ofrecen apoyo confidencial en crisis, información y alojamiento.",
+      em_hours: "Safe Steps está disponible las 24 horas, los 7 días.",
+      em_source: "Números tomados de páginas oficiales del Gobierno de Victoria y de Victoria Legal Aid, comprobados el 3 de diciembre de 2026.",
+      continue_legal: "Seguir a las opciones de ayuda legal",
+      q_location: "¿Dónde estás?",
+      q_location_hint: "Esta primera versión solo cubre Victoria, Australia.",
+      loc_vic: "Victoria, Australia",
+      loc_other: "En otro lugar",
+      nc_title: "Aún no está cubierto",
+      nc_body: "Esta primera versión solo cubre Victoria, Australia. Todavía no hemos listado servicios oficiales de otros lugares.",
+      nc_au: "Si estás en Australia y alguien corre un peligro inmediato, llama a Triple Zero.",
+      back: "Atrás",
+      start_over: "Empezar de nuevo",
+      next: "Siguiente",
+      skip: "Omitir",
+      yes: "Sí",
+      no: "No",
+      q_category: "¿Qué tipo de problema es?",
+      q_category_hint: "Elige la opción más cercana. Si no estás seguro, elige “No estoy seguro”.",
+      cat_family: "Familia o violencia familiar",
+      cat_crime: "Policía, cargos, tráfico o ir a un tribunal penal",
+      cat_work: "Trabajo o un empleador",
+      cat_housing: "Alquiler, un casero o vivienda",
+      cat_money: "Dinero, deudas o una empresa",
+      cat_injury: "Una lesión o un accidente",
+      cat_immigration: "Inmigración",
+      cat_wills: "Testamentos o sucesiones",
+      cat_gov: "Gobierno o prestaciones",
+      cat_unsure: "No estoy seguro",
+      q_role: "¿Quién está involucrado?",
+      q_role_hint: "Marca todo lo que corresponda. No escribas nombres.",
+      role_employer: "Un empleador",
+      role_landlord: "Un casero",
+      role_spouse: "Un cónyuge o expareja",
+      role_police: "La policía",
+      role_company: "Una empresa",
+      role_government: "El gobierno",
+      role_neighbour: "Un vecino",
+      role_other: "Otra persona",
+      role_none: "Prefiero no decirlo",
+      q_deadline: "¿Hay una fecha límite o una fecha en un tribunal?",
+      q_date: "Si conoces la fecha, puedes añadirla (opcional)",
+      q_pay: "¿Necesitas ayuda gratuita o de bajo coste, o puedes pagar a un abogado particular?",
+      pay_free: "Necesito ayuda gratuita o de bajo coste",
+      pay_private: "Puedo pagar a un abogado particular",
+      pay_unsure: "No estoy seguro",
+      q_langpref: "¿En qué idioma te gustaría hablar al llamar?",
+      q_langpref_hint: "Victoria Legal Aid puede organizar un intérprete gratuito cuando llames.",
+      lang_en: "Inglés",
+      lang_interpreter: "Quisiera un intérprete",
+      q_desc: "En pocas frases, ¿qué ocurrió? (opcional)",
+      q_desc_hint: "Esto solo permanece en tu navegador. No se guarda ni se envía. No incluyas nombres completos, nombres de menores, documentos de identidad ni números bancarios.",
+      q_desc_label: "Descripción breve (opcional, unas 500 caracteres)",
+      see_results: "Ver dónde pedir ayuda",
+      res_title: "Dónde pedir ayuda",
+      type_label: "El tipo de abogado",
+      type_family: "Un abogado de familia. Si hay violencia o miedo, contacta también un servicio de violencia familiar.",
+      type_crime: "Un abogado penal, o de tráfico si se trata de un asunto de conducción.",
+      type_work: "Un abogado laboral.",
+      type_housing: "Un abogado de arrendamientos o vivienda.",
+      type_money: "Un abogado de consumo, deudas o comercial, según si es una deuda personal o un tema de empresa.",
+      type_injury: "Un abogado de lesiones personales. Empieza por los servicios oficiales de información.",
+      type_immigration: "Un abogado de inmigración.",
+      type_wills: "Un abogado de testamentos y sucesiones.",
+      type_gov: "Un abogado que trate decisiones del gobierno, seguridad social o derecho público.",
+      type_unsure: "Al principio no siempre está claro. Empieza por Victoria Legal Aid Legal Help. Pueden ayudarte a identificar el tipo de abogado o servicio adecuado.",
+      official_label: "Ayuda legal gratuita oficial",
+      vla_name: "Victoria Legal Aid — Legal Help",
+      vla_hours: "De 8:00 a 18:00, de lunes a viernes (cerrado en festivos). El chat del sitio web de Victoria Legal Aid también está disponible en ese horario.",
+      vla_script: "Cómo llamar: marca 1300 792 387. Di que vives en Victoria y el tipo de problema. Si tienes fecha de tribunal, indícala. Pide un intérprete gratuito si lo necesitas. Legal Help puede dar información legal general. Solo dan asesoramiento jurídico a quienes cumplen los requisitos. No nos pagas a nosotros, y esta página no da asesoramiento jurídico.",
+      vla_court: "Si tienes fecha de tribunal, dilo a Legal Help. Pueden explicar los abogados de guardia en el tribunal, y Help Before Court para algunos cargos penales cuando la fecha es dentro de 14 días o más. Si puedes, llama antes de ir al tribunal.",
+      fclc_label: "Buscar un centro jurídico comunitario",
+      fclc_body: "Los centros jurídicos comunitarios ofrecen ayuda legal gratuita y confidencial a quienes la necesitan. Busca un centro cercano, o empieza por Legal Help.",
+      jc_label: "Justice Connect",
+      jc_body: "Una organización sin fines de lucro que ayuda a personas y organizaciones comunitarias a encontrar ayuda legal gratuita.",
+      liv_label: "Encontrar un bufete miembro del Law Institute of Victoria",
+      liv_body: "El servicio Find Your Lawyer puede conectarte con bufetes miembros del LIV. Ofrecen una primera reunión gratuita de 30 minutos. Esa primera reunión no incluye asesoramiento jurídico. Lleva la carta de derivación. Puedes buscar en línea por lugar y área de derecho, o llamar.",
+      liv_hours: "Horario telefónico: de 9:00 a 12:30 y de 13:30 a 16:00 cada día laborable.",
+      liv_script: "Cómo contactar: llama al 03 9607 9550, o usa la búsqueda en línea. Pide una derivación para tu área de derecho y tu localidad en Victoria.",
+      ss_again: "Si hay violencia familiar, también puedes llamar a Safe Steps en cualquier momento.",
+      disclaimer: "Esto no es asesoramiento jurídico. No somos un bufete y no elegimos un abogado por ti. Esta página solo te dirige a servicios oficiales. Comprueba los datos en el sitio oficial antes de llamar.",
+      docs_title: "Documentos opcionales (no es asesoramiento jurídico)",
+      docs_body: "Si más adelante necesitas un documento tipo, como un contrato o un formulario de constitución de empresa, algunos servicios de documentos legales en línea nos pagan una comisión si usas nuestro enlace. Esos enlaces aún no están configurados. La ayuda legal gratuita oficial de arriba sigue siendo el primer paso.",
+      docs_commission: "Podemos recibir una comisión.",
+      docs_lawpath: "Lawpath (Australia) — enlace pendiente de aprobación",
+      docs_lawdepot: "LawDepot — enlace pendiente de aprobación",
+      footer_1: "Esta página es una guía informativa gratuita de Uo Automation Lab. No es un bufete y no ofrece asesoramiento jurídico. Los teléfonos y enlaces oficiales se comprobaron en el sitio de cada organización el 3 de diciembre de 2026.",
+      start_again: "Empezar de nuevo"
+    }
+  };
+
+  var CATS = [
+    ["family", "cat_family"],
+    ["crime", "cat_crime"],
+    ["work", "cat_work"],
+    ["housing", "cat_housing"],
+    ["money", "cat_money"],
+    ["injury", "cat_injury"],
+    ["immigration", "cat_immigration"],
+    ["wills", "cat_wills"],
+    ["gov", "cat_gov"],
+    ["unsure", "cat_unsure"]
+  ];
+  var ROLES = [
+    ["employer", "role_employer"],
+    ["landlord", "role_landlord"],
+    ["spouse", "role_spouse"],
+    ["police", "role_police"],
+    ["company", "role_company"],
+    ["government", "role_government"],
+    ["neighbour", "role_neighbour"],
+    ["other", "role_other"],
+    ["none", "role_none"]
+  ];
+
+  var lang = "en";
+  var answers = blankAnswers();
+  var steps = ["step-danger", "emergency", "step-location", "not-covered", "step-category", "step-role", "step-deadline", "step-pay", "step-language", "step-desc", "results"];
+
+  function blankAnswers() {
+    return { danger: null, location: null, category: null, roles: [], deadline: null, courtDate: "", pay: null, callLang: null };
+  }
+
+  function t(key) {
+    return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key;
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = lang === "zh-Hant" ? "zh-Hant" : lang;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    document.querySelectorAll(".langs button").forEach(function (btn) {
+      var on = btn.getAttribute("data-lang") === lang;
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    renderCategories();
+    renderRoles();
+    if (!document.getElementById("results").hidden) renderResults();
+  }
+
+  function hideAllSteps() {
+    steps.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.hidden = true;
+    });
+  }
+
+  function show(id) {
+    hideAllSteps();
+    var el = document.getElementById(id);
+    if (el) {
+      el.hidden = false;
+      if (typeof el.scrollIntoView === "function") {
+        el.scrollIntoView({ block: "start" });
+      }
+    }
+  }
+
+  function renderCategories() {
+    var box = document.getElementById("category-choices");
+    box.innerHTML = "";
+    CATS.forEach(function (pair) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("data-cat", pair[0]);
+      btn.textContent = t(pair[1]);
+      btn.addEventListener("click", function () {
+        answers.category = pair[0];
+        show("step-role");
+      });
+      box.appendChild(btn);
+    });
+  }
+
+  function renderRoles() {
+    var box = document.getElementById("role-choices");
+    box.innerHTML = "";
+    ROLES.forEach(function (pair) {
+      var lab = document.createElement("label");
+      lab.className = "check";
+      var inp = document.createElement("input");
+      inp.type = "checkbox";
+      inp.value = pair[0];
+      inp.checked = answers.roles.indexOf(pair[0]) !== -1;
+      inp.addEventListener("change", function () {
+        if (pair[0] === "none") {
+          if (inp.checked) {
+            answers.roles = ["none"];
+            box.querySelectorAll("input").forEach(function (other) {
+              if (other !== inp) other.checked = false;
+            });
+          } else {
+            answers.roles = answers.roles.filter(function (r) { return r !== "none"; });
+          }
+        } else {
+          answers.roles = answers.roles.filter(function (r) { return r !== "none"; });
+          var none = box.querySelector('input[value="none"]');
+          if (none) none.checked = false;
+          if (inp.checked) {
+            if (answers.roles.indexOf(pair[0]) === -1) answers.roles.push(pair[0]);
+          } else {
+            answers.roles = answers.roles.filter(function (r) { return r !== pair[0]; });
+          }
+        }
+      });
+      lab.appendChild(inp);
+      lab.appendChild(document.createTextNode(t(pair[1])));
+      box.appendChild(lab);
+    });
+  }
+
+  function lawyerTypeKey() {
+    var cat = answers.category;
+    var roles = answers.roles || [];
+    var fromCat = {
+      family: "type_family",
+      crime: "type_crime",
+      work: "type_work",
+      housing: "type_housing",
+      money: "type_money",
+      injury: "type_injury",
+      immigration: "type_immigration",
+      wills: "type_wills",
+      gov: "type_gov"
+    };
+    if (fromCat[cat]) return fromCat[cat];
+    if (roles.indexOf("spouse") !== -1) return "type_family";
+    if (roles.indexOf("police") !== -1) return "type_crime";
+    if (roles.indexOf("employer") !== -1) return "type_work";
+    if (roles.indexOf("landlord") !== -1) return "type_housing";
+    if (roles.indexOf("government") !== -1) return "type_gov";
+    return "type_unsure";
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+
+  function renderResults() {
+    var showFV = answers.danger === "yes" || answers.category === "family" || (answers.roles || []).indexOf("spouse") !== -1;
+    var court = answers.deadline === "yes";
+    var html = "";
+    html += '<div class="card" id="results-card">';
+    html += "<h2>" + escapeHtml(t("res_title")) + "</h2>";
+    html += "<h3>" + escapeHtml(t("type_label")) + "</h3>";
+    html += '<p id="lawyer-type">' + escapeHtml(t(lawyerTypeKey())) + "</p>";
+
+    html += "<h3>" + escapeHtml(t("official_label")) + "</h3>";
+    if (showFV) {
+      html += "<p>" + escapeHtml(t("ss_again")) + "</p>";
+      html += '<p><a class="btn btn-call" href="tel:1800015188">1800 015 188</a></p>';
+      html += '<p class="hours">' + escapeHtml(t("em_hours")) + "</p>";
+    }
+    html += "<h3>" + escapeHtml(t("vla_name")) + "</h3>";
+    html += '<p><a class="btn btn-call" href="tel:1300792387">1300 792 387</a></p>';
+    html += '<p class="hours">' + escapeHtml(t("vla_hours")) + "</p>";
+    html += '<p class="script">' + escapeHtml(t("vla_script"));
+    if (answers.callLang === "interpreter") {
+      html += " " + escapeHtml(t("q_langpref_hint"));
+    }
+    html += "</p>";
+    if (court) {
+      html += "<p>" + escapeHtml(t("vla_court")) + "</p>";
+    }
+    html += '<p><a class="btn" href="https://www.legalaid.vic.gov.au/speak-to-us" rel="noopener">' + escapeHtml(t("vla_name")) + "</a></p>";
+
+    html += "<h3>" + escapeHtml(t("fclc_label")) + "</h3>";
+    html += "<p>" + escapeHtml(t("fclc_body")) + "</p>";
+    html += '<p><a class="btn" href="https://www.fclc.org.au/find_a_community_legal_centre" rel="noopener">' + escapeHtml(t("fclc_label")) + "</a></p>";
+
+    html += "<h3>" + escapeHtml(t("jc_label")) + "</h3>";
+    html += "<p>" + escapeHtml(t("jc_body")) + "</p>";
+    html += '<p><a class="btn" href="https://justiceconnect.org.au/help/" rel="noopener">' + escapeHtml(t("jc_label")) + "</a></p>";
+
+    html += "<h3>" + escapeHtml(t("liv_label")) + "</h3>";
+    html += "<p>" + escapeHtml(t("liv_body")) + "</p>";
+    html += '<p><a class="btn btn-call" href="tel:+61396079550">03 9607 9550</a></p>';
+    html += '<p class="hours">' + escapeHtml(t("liv_hours")) + "</p>";
+    html += '<p class="script">' + escapeHtml(t("liv_script")) + "</p>";
+    html += '<p><a class="btn" href="https://www.liv.asn.au/referral" rel="noopener">' + escapeHtml(t("liv_label")) + "</a></p>";
+
+    html += '<p class="note" id="disclaimer">' + escapeHtml(t("disclaimer")) + "</p>";
+
+    html += '<div class="sep" id="documents">';
+    html += "<h3>" + escapeHtml(t("docs_title")) + "</h3>";
+    html += "<p>" + escapeHtml(t("docs_body")) + "</p>";
+    html += '<p class="commission">' + escapeHtml(t("docs_commission")) + "</p>";
+    html += '<p class="placeholder-link" id="aff-lawpath">' + escapeHtml(t("docs_lawpath")) + "</p>";
+    html += '<p class="placeholder-link" id="aff-lawdepot">' + escapeHtml(t("docs_lawdepot")) + "</p>";
+    html += "</div>";
+
+    html += '<div class="row-actions"><button type="button" class="secondary" id="start-over-results">' + escapeHtml(t("start_again")) + "</button></div>";
+    html += "</div>";
+    document.getElementById("results").innerHTML = html;
+    document.getElementById("start-over-results").addEventListener("click", resetAll);
+  }
+
+  function resetAll() {
+    answers = blankAnswers();
+    var desc = document.getElementById("desc");
+    desc.value = "";
+    document.getElementById("court-date").value = "";
+    document.getElementById("deadline-date-wrap").hidden = true;
+    document.getElementById("results").innerHTML = "";
+    renderRoles();
+    show("step-danger");
+  }
+
+  function hookBack() {
+    document.querySelectorAll("[data-back]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var map = {
+          "step-category": "step-location",
+          "step-role": "step-category",
+          "step-deadline": "step-role",
+          "step-pay": "step-deadline",
+          "step-language": "step-pay",
+          "step-desc": "step-language"
+        };
+        var parent = btn.closest("section");
+        if (parent && map[parent.id]) show(map[parent.id]);
+      });
+    });
+  }
+
+  document.querySelectorAll(".langs button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      lang = btn.getAttribute("data-lang");
+      applyI18n();
+    });
+  });
+
+  document.querySelectorAll("[data-danger]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      answers.danger = btn.getAttribute("data-danger");
+      if (answers.danger === "yes") show("emergency");
+      else show("step-location");
+    });
+  });
+  document.getElementById("continue-after-danger").addEventListener("click", function () {
+    show("step-location");
+  });
+  document.querySelectorAll("[data-loc]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      answers.location = btn.getAttribute("data-loc");
+      if (answers.location === "vic") show("step-category");
+      else show("not-covered");
+    });
+  });
+  document.getElementById("back-from-other").addEventListener("click", function () {
+    show("step-location");
+  });
+  document.getElementById("start-over-other").addEventListener("click", resetAll);
+
+  document.getElementById("role-next").addEventListener("click", function () {
+    show("step-deadline");
+  });
+  document.querySelectorAll("[data-deadline]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      answers.deadline = btn.getAttribute("data-deadline");
+      if (answers.deadline === "yes") {
+        document.getElementById("deadline-date-wrap").hidden = false;
+      } else {
+        answers.courtDate = "";
+        document.getElementById("court-date").value = "";
+        document.getElementById("deadline-date-wrap").hidden = true;
+        show("step-pay");
+      }
+    });
+  });
+  document.getElementById("deadline-continue").addEventListener("click", function () {
+    answers.courtDate = document.getElementById("court-date").value || "";
+    show("step-pay");
+  });
+  document.querySelectorAll("[data-pay]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      answers.pay = btn.getAttribute("data-pay");
+      show("step-language");
+    });
+  });
+  document.querySelectorAll("[data-calllang]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      answers.callLang = btn.getAttribute("data-calllang");
+      show("step-desc");
+    });
+  });
+
+  function finishToResults() {
+    renderResults();
+    show("results");
+  }
+  document.getElementById("show-results").addEventListener("click", finishToResults);
+  document.getElementById("skip-desc").addEventListener("click", function () {
+    document.getElementById("desc").value = "";
+    finishToResults();
+  });
+
+  // Guard: the optional description must never be transmitted.
+  document.getElementById("desc").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) e.preventDefault();
+  });
+
+  hookBack();
+  renderCategories();
+  renderRoles();
+  applyI18n();
+  show("step-danger");
+})();
+  </script>
+</body>
+</html>
