@@ -6,8 +6,20 @@ import assert from "node:assert/strict";
 
 export const here = dirname(fileURLToPath(import.meta.url));
 export const root = join(here, "..");
-const require = createRequire(join(process.env.JSDOM_DIR || "/workspace/sites/_qa-jsdom", "package.json"));
-export const { JSDOM, VirtualConsole } = require("jsdom");
+function loadJsdom() {
+  const dirs = [process.env.JSDOM_DIR, process.cwd(), "/workspace/sites/_qa-jsdom"].filter(Boolean);
+  let last;
+  for (const dir of dirs) {
+    try {
+      const require = createRequire(join(dir, "package.json"));
+      return require("jsdom");
+    } catch (e) { last = e; }
+  }
+  throw last || new Error("jsdom not found (set JSDOM_DIR or npm install jsdom)");
+}
+const __jsdom = loadJsdom();
+export const JSDOM = __jsdom.JSDOM;
+export const VirtualConsole = __jsdom.VirtualConsole;
 
 export function pageHtml() {
   let html = readFileSync(join(root, "index.html"), "utf8");

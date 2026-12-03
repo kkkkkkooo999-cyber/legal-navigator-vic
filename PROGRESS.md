@@ -18,3 +18,9 @@
 ## Phase 2 — not live (no Cloudflare signup this pass)
 - [x] Design + Worker code for lawyer self-listing and moderated reviews (`worker/`, `docs/LAWYER-LISTING-AND-REVIEWS.md`). Unit tests 5/5.
 - [ ] Not deployed: Cloudflare account signup needs a browser. Bot email if later: hsgk0nry@mail.grokbot.com (no card, no phone).
+
+## Live confirmation (3 Dec 2026, 19:56 Asia/Kuala_Lumpur)
+- Pushed commits c559afa (ship) and 7251ebc (tests.yml YAML fix).
+- Live URL https://kkkkkkooo999-cyber.github.io/legal-navigator-vic/ HTTP 200. app.js, sw.js, manifest, icons 192/512, i18n.js, status.json all 200. CSP present. LawDepot pid pg-W2JD6V5YUA and commission disclosure present. last-modified 2026-12-03 11:56:39 UTC = 19:56 MYT.
+- Actions workflow files present: tests.yml, nightly-verify.yml (both active). First tests.yml run failed in 0s because of an unquoted colon in a step name; fixed in 7251ebc.
+- Cloudflare Worker not signed up (needs a browser). Do not sign up from this pass.
