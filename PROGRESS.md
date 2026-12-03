@@ -24,3 +24,12 @@
 - Live URL https://kkkkkkooo999-cyber.github.io/legal-navigator-vic/ HTTP 200. app.js, sw.js, manifest, icons 192/512, i18n.js, status.json all 200. CSP present. LawDepot pid pg-W2JD6V5YUA and commission disclosure present. last-modified 2026-12-03 11:56:39 UTC = 19:56 MYT.
 - Actions workflow files present: tests.yml, nightly-verify.yml (both active). First tests.yml run failed in 0s because of an unquoted colon in a step name; fixed in 7251ebc.
 - Cloudflare Worker not signed up (needs a browser). Do not sign up from this pass.
+
+## Live-test bugfix (3 Dec 2026, ~21:50 Asia/Kuala_Lumpur)
+- Ranking: local generalist CLCs (official category or general legal help) outrank 100 km+ metro offices. family@3032: MVLS 3.5 km now first (was demoted). debt@3550: LCCLC 0.9 km first (was IMCL Kensington 127.7 km).
+- Categories re-read from official pages (not invented): MVLS legal-advice list; ARC Justice legal-help (crime + money yes).
+- Westjustice Sunshine + Werribee added (official contact-us + get-help). work@Footscray: Westjustice Sunshine 5.5 km appears; Fitzroy no longer first.
+- 3032 Find help searches immediately, pre-selects Maribyrnong, suburb chips on the results page.
+- Mapped-category cards no longer also say “scope is not clear”.
+- Korean wait “2주 미리”; Arabic km unit “كم” everywhere; language dropdown dir=ltr (native — English).
+- Tests: navigator 62, scenarios 20/20, browser 8/8, worker 5/5.

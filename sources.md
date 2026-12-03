@@ -79,7 +79,7 @@ Each record’s `sourceUrl` in `data/services.json` is the official page used to
 
 ## Not displayed (unverified in this check)
 
-Eastern Community Legal Centre (site could not be fetched); WEstjustice (shell page, no phone/address extracted); Mallee Family Care Community Legal Centre (HTTP 500); Tenants Victoria (no clearly labelled intake phone/address on fetched pages); inTouch (HTTP 520); Consumer Action Law Centre (no clearly labelled official intake page verified). FCLC administration (03) 9652 1501 is not a public legal helpline.
+Eastern Community Legal Centre (site could not be fetched); Mallee Family Care Community Legal Centre (HTTP 500); Tenants Victoria (no clearly labelled intake phone/address on fetched pages); inTouch (HTTP 520); Consumer Action Law Centre (no clearly labelled official intake page verified). FCLC administration (03) 9652 1501 is not a public legal helpline.
 
 ## What the 3 December 2026 audit found and fixed
 
@@ -165,6 +165,22 @@ Ranking of the languages offered, by DSS FY2025-26 Victorian settlers whose main
 Not offered, and why: **Karen** (529 settlers), **Hazaragi** (no standard written form; Dari is offered), **Tigrinya** (203), **Amharic** (144), **Rohingya** and the Chin languages (very low MT quality). For these, and any other language, the tool shows the free **TIS National 131 450** interpreter line and Victoria Legal Aid’s own translated pages. English is always the original; every other language shows a machine-translation note.
 
 Total languages in the picker = those with a complete (95% or more) machine-translated pack in `data-src/i18n-coverage.json`. Packs are drafted with the Gemini CLI, validated by script (same `{placeholders}`, right script, no markup), and cached by the hash of the English text, so only changed strings are re-translated (`python3 tools/build_i18n.py translate`).
+
+
+## Westjustice (added 3 December 2026, Asia/Kuala_Lumpur)
+
+Previously excluded because the website returned a JavaScript shell with no phone or address in the HTML. Rechecked the official public site (not `/api/`, which robots.txt disallows): contact details are published on https://www.westjustice.org.au/contact-us and in the public site bundle, and program areas on https://www.westjustice.org.au/get-help (lastmod 24 November 2026 on the sitemap).
+
+- Sunshine office — Level 7, 12 Clarke Street, Sunshine VIC 3020. Same street address as the VLA Sunshine building (Nominatim: −37.78618, 144.83337).
+- Werribee office — Shop 1/8 Watton St, Werribee VIC 3030 (Nominatim: −37.90031, 144.66254).
+- Phone (03) 9749 7720. Office hours Monday–Friday 9:00am–1:00pm and 2:00pm–5:00pm; phone hours 9:30am–1:00pm and 2:00pm–4:30pm. Advice by appointment only.
+- Official get-help programs used for categories (not invented): Workers’ Rights (work); Economic & Housing Rights — “tenancy, consumer, civil and financial counselling” and “rent, housing or debts” (housing, money); family violence; motor vehicle accidents (injury). Catchment: people in the western suburbs of Melbourne who live, work or study there.
+- ABN was not matched in this check, so no ABN status is recorded yet.
+
+## Moonee Valley Legal Service and ARC Justice — official scope (rechecked 3 December 2026)
+
+- MVLS “We can help with” list on https://mvls.org.au/legal-advice/: citizenship; consumer issues; crime (minor offences); debt; discrimination; employment; family law (separation and children); family violence / intervention orders; fines and infringements; guardianship; motor vehicle accidents; personal safety intervention orders; power of attorney (advice only); tenancy (tenants only, including a public-housing clinic); victims of crime compensation; wills and probate (advice only); free migration service (subject to approval). Categories in the app follow this list. The earlier `scopeUnverified` flag was removed because the official list is clear.
+- ARC Justice / Loddon Campaspe and Goulburn Valley CLCs, https://arcjustice.org.au/legal-help/: “family violence, child protection, family law and general civil law matters”; the intake form lists criminal law, family law, child protection and other matters; the home page also refers to housing, credit and debt as civil matters often linked to family violence. Money and crime are therefore mapped as official categories; housing stays a “maybe” because Housing Justice is the dedicated tenancy program (https://arcjustice.org.au/get-help/housing-help/).
 
 ## Private lawyers (what the tool does and does not do)
 

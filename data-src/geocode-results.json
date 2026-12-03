@@ -336,5 +336,21 @@
   "lat": -37.7412756,
   "lng": 144.7987822,
   "display": "30-32, East Esplanade, St Albans, Melbourne, Victoria, 3021, Australia"
+ },
+ "westjustice-sunshine": {
+  "variant": "Level 7, 12 Clarke Street, Sunshine VIC 3020",
+  "lat": -37.7861819,
+  "lng": 144.8333699,
+  "display": "12, Clarke Street, Southern Village, Sunshine, Melbourne, Victoria, 3020, Australia",
+  "type": "yes",
+  "cls": "building"
+ },
+ "westjustice-werribee": {
+  "variant": "1/8 Watton St, Werribee VIC 3030",
+  "lat": -37.9003071,
+  "lng": 144.6625438,
+  "display": "8, Watton Street, Werribee, Melbourne, Victoria, 3030, Australia",
+  "type": "yes",
+  "cls": "building"
  }
 }

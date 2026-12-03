@@ -63,7 +63,8 @@
   }
   function populateLang() {
     var sel = $("lang-select");
-    sel.innerHTML = I18N.languages.map(function (l) { return '<option value="' + esc(l.code) + '">' + esc(l.native) + (l.native !== l.label ? " — " + esc(l.label) : "") + "</option>"; }).join("");
+    sel.setAttribute("dir", "ltr");
+    sel.innerHTML = I18N.languages.map(function (l) { return '<option value="' + esc(l.code) + '" dir="ltr">' + esc(l.native) + (l.native !== l.label ? " — " + esc(l.label) : "") + "</option>"; }).join("");
     sel.addEventListener("change", function () { setLang(sel.value); });
   }
   function pickInitialLang() {
@@ -263,19 +264,29 @@
     var phone = rows.filter(function (r) { return r.s.statewide || r.s.viaPhone; });
     var local = rows.filter(function (r) { return !r.s.statewide && !r.s.viaPhone; });
     var direct = local.filter(function (r) { return !r.closed && r.s.access !== "referral"; });
+    var LOCAL_KM = NEAR_KM, FAR_GAP_KM = 100;
     var order = function (a, b) {
+      var ka = a.km, kb = b.km;
+      if (ka != null && kb != null) {
+        // Never put a 100 km+ office above a closer local service in the same or broader category.
+        if (ka <= LOCAL_KM && kb >= FAR_GAP_KM) return -1;
+        if (kb <= LOCAL_KM && ka >= FAR_GAP_KM) return 1;
+        if (kb - ka >= FAR_GAP_KM) return -1;
+        if (ka - kb >= FAR_GAP_KM) return 1;
+      }
       var ca = a.cm === "yes" ? 0 : a.cm === "general" ? 1 : 2, cb = b.cm === "yes" ? 0 : b.cm === "general" ? 1 : 2;
-      if (ca !== cb) return ca - cb;
-      if (a.km == null && b.km == null) return a.s.name < b.s.name ? -1 : 1;
-      if (a.km == null) return 1; if (b.km == null) return -1;
-      return a.km - b.km;
+      // Prefer a mapped "yes" only when the two services are a similar distance apart.
+      if (ca !== cb && (ka == null || kb == null || Math.abs(ka - kb) <= 15)) return ca - cb;
+      if (ka == null && kb == null) return a.s.name < b.s.name ? -1 : 1;
+      if (ka == null) return 1; if (kb == null) return -1;
+      return ka - kb;
     };
     direct.sort(order);
-    var nearYes = direct.filter(function (r) { return r.cm !== "maybe" && (place ? r.km <= NEAR_KM || r.lg.hit : true); });
-    var nearby = (place ? nearYes : []).slice(0, 3);
+    var nearEligible = direct.filter(function (r) { return place ? r.km <= NEAR_KM || r.lg.hit : true; });
+    var nearby = (place ? nearEligible : direct.slice()).slice(0, 3);
     var far = false;
     if (place && !nearby.length) {
-      nearby = direct.filter(function (r) { return r.cm !== "maybe" && r.km <= 250; }).slice(0, 2);
+      nearby = direct.filter(function (r) { return r.km <= 250; }).slice(0, 2);
       far = nearby.length > 0;
     }
     var specialist = phone.filter(function (r) { return r.cm === "yes" && !r.closed && !r.s.viaPhone; }).sort(function (a, b) { return a.s.name < b.s.name ? -1 : 1; });
@@ -307,7 +318,7 @@
     if (Array.isArray(v)) v = v.map(lgaName).join(", ");
     return t(e.k, { v: v });
   }
-  function waitText(w) { if (!w) return ""; var v = w.v; return t("x_wait", { v: t(w.k, { v: v }) }); }
+  function waitText(w) { if (!w) return ""; var v = w.v && I18N.strings.en[w.v] != null ? t(w.v) : w.v; return t("x_wait", { v: t(w.k, { v: v }) }); }
   function badgeList(s) {
     var out = [];
     (s.badges || []).forEach(function (b) {
@@ -359,13 +370,14 @@
     opts = opts || {};
     var s = r.s;
     var call = s.noDirectCall || s.viaPhone ? { number: "1300 792 387", tel: "1300792387", via: true } : { number: s.phones[0].number, tel: s.phones[0].tel };
-    var kmTxt = r.km != null && !s.statewide ? nf(r.km, { maximumFractionDigits: 1, minimumFractionDigits: r.km < 10 ? 1 : 0 }) + " km" : "";
+    var kmTxt = r.km != null && !s.statewide ? nf(r.km, { maximumFractionDigits: 1, minimumFractionDigits: r.km < 10 ? 1 : 0 }) + " " + t("unit_km") : "";
     var h = '<article class="service' + (opts.best ? " best" : "") + (r.closed ? " dim" : "") + '" data-id="' + esc(s.id) + '">';
     h += "<h3>" + esc(s.name) + "</h3>";
     h += '<p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 " + esc(s.suburb) + (kmTxt ? " · " + esc(kmTxt) : "")) + " " + statusChip(s.hours) + "</p>";
     if (r.closed) h += '<p class="warn">' + esc(t("closed_until", { date: dateLabel(s.closedUntil) })) + "</p>";
     if (s.addressConflict) h += '<p class="warn">' + esc(t("addr_conflict")) + "</p>";
-    if (s.scopeUnverified) h += '<p class="warn">' + esc(t("scope_unverified")) + "</p>";
+    var mapped = (s.categories && s.categories.length) || (s.categoriesMaybe && s.categoriesMaybe.length);
+    if (s.scopeUnverified && !mapped) h += '<p class="warn">' + esc(t("scope_unverified")) + "</p>";
     h += whyLines(r);
     if (r.lg.check && s.lgas) h += '<p class="warn">' + esc(t("catchment_check", { v: s.lgas.map(lgaName).join(", ") })) + "</p>";
     if (s.noDirectCall) h += '<p class="warn">' + esc(t("e_referral_only")) + "</p>";
@@ -458,7 +470,16 @@
     h += '<div class="choices"><button type="button" class="secondary" id="r-change"><span aria-hidden="true">←</span> ' + esc(t("change")) + '</button>';
     if (window.speechSynthesis && window.SpeechSynthesisUtterance) h += '<button type="button" id="r-listen"><span class="ico" aria-hidden="true">🔊</span> <span>' + esc(t("listen")) + "</span></button>";
     h += "</div></div>";
-    if (R.place && R.place.suburbs && R.place.suburbs.length > 1 && !R.place.suburbChosen) h += '<p class="warn">' + esc(t("place_area_note", { place: R.place.label, km: nf(Math.max(1, Math.round(R.place.spreadKm))) })) + "</p>";
+    if (R.place && R.place.suburbs && R.place.suburbs.length > 1) {
+      var subs = R.place.suburbs, chosen = R.place.suburbChosen || R.place.autoSuburb;
+      var prompt = chosen ? t("place_pick_change", { place: R.place.label }) : t("place_pick_searched", { place: R.place.label });
+      h += '<div id="suburb-refine" class="suburb-pick"><p>' + esc(prompt) + '</p>';
+      if (!chosen && R.place.spreadKm) h += '<p class="warn">' + esc(t("place_area_note", { place: R.place.label, km: nf(Math.max(1, Math.round(R.place.spreadKm))) })) + "</p>";
+      h += '<div class="choices">' + subs.slice(0, 30).map(function (s, i) {
+        var on = chosen && R.place.label.indexOf(s.name) === 0;
+        return '<button type="button" class="secondary' + (on ? " on" : "") + '" data-sub="' + i + '" aria-pressed="' + (on ? "true" : "false") + '">' + esc(s.name + (s.postcode ? " " + s.postcode : "")) + "</button>";
+      }).join("") + '<button type="button" class="secondary" id="sub-none">' + esc(t("place_pick_none")) + "</button></div></div>";
+    }
     if (R.place && R.place.accuracyNote) h += '<p class="small muted">' + esc(R.place.accuracyNote) + "</p>";
     h += '<section id="results-top">';
     h += "<h2>" + esc(t("results_title")) + "</h2>";
@@ -496,6 +517,15 @@
     show("results");
     $("r-change").onclick = function () { show("step-place"); };
     $("r-restart").onclick = restart;
+    if ($("suburb-refine") && state.place && state.place.suburbs) {
+      var list = state.place.suburbs, base = state.place;
+      qsa("[data-sub]", $("suburb-refine")).forEach(function (b) {
+        b.onclick = function () { var s = list[+b.getAttribute("data-sub")]; usePlace(placeFromSuburb(s, base)); };
+      });
+      if ($("sub-none")) $("sub-none").onclick = function () {
+        usePlace({ kind: "postcode", label: base.postcode || base.label, postcode: base.postcode, lat: base.centroidLat != null ? base.centroidLat : base.lat, lng: base.centroidLng != null ? base.centroidLng : base.lng, lgas: base.lgas, suburbs: list, suburbChosen: false, spreadKm: base.spreadKm });
+      };
+    }
     var lb = $("r-listen"); if (lb) lb.onclick = toggleSpeech;
     window.__lastResults = { nearby: R.nearby.map(function (r) { return r.s.id; }), shown: shown.map(function (x) { return x.r.s.id; }), specialist: R.specialist.map(function (r) { return r.s.id; }) };
   }
@@ -527,13 +557,30 @@
   /* ---------- place UI ---------- */
   function setPlaceNote(key, vars) { var n = $("place-note"); if (key) { n.textContent = t(key, vars); n.hidden = false; } else n.hidden = true; }
   function usePlace(p) { state.place = p; renderResults(); }
+  function preferredSuburb(list) {
+    if (!list || list.length < 2) return null;
+    var counts = {};
+    list.forEach(function (s) { if (s.lga) counts[s.lga] = (counts[s.lga] || 0) + 1; });
+    var top = null, n = 0;
+    Object.keys(counts).forEach(function (k) { if (counts[k] > n) { n = counts[k]; top = k; } });
+    function strip(v) { return norm(String(v || "").replace(/^(city of|shire of|rural|greater)\s+/i, "").replace(/\s+(city|shire)$/i, "")); }
+    var key = strip(top);
+    var hits = list.filter(function (s) { return key && strip(s.name) === key; });
+    return hits.length === 1 ? hits[0] : null;
+  }
+  function placeFromSuburb(s, base) {
+    return { kind: "suburb", label: s.name + " " + (s.postcode || base.postcode), postcode: s.postcode || base.postcode, lat: s.lat, lng: s.lng, lgas: s.lga ? [s.lga] : (base.lgas || []), suburbs: base.suburbs && base.suburbs.length ? base.suburbs : (base.ambiguous || []), suburbChosen: true, exactSuburb: true };
+  }
   function submitPlace() {
     var res = resolvePlace($("place-input").value);
     if (res.error) { setPlaceNote(res.error); return; }
     setPlaceNote(null);
-    if (res.ambiguous && !res.chosen) { showSuburbPick(res.ambiguous, res); return; }
-    if (res.kind === "postcode" && res.suburbs.length > 1) { showSuburbPick(res.suburbs, res); return; }
     $("suburb-pick").hidden = true;
+    if (res.ambiguous && res.ambiguous.length > 1) res.suburbs = res.ambiguous;
+    if (res.kind === "postcode" && res.suburbs && res.suburbs.length > 1) {
+      var pref = preferredSuburb(res.suburbs);
+      if (pref) { var p = placeFromSuburb(pref, res); p.autoSuburb = true; p.centroidLat = res.lat; p.centroidLng = res.lng; p.spreadKm = res.spreadKm; usePlace(p); return; }
+    }
     usePlace(res);
   }
   function showSuburbPick(list, base) {

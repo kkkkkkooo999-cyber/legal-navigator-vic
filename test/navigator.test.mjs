@@ -32,8 +32,8 @@ test("a whole session in jsdom makes no network call except the site's own data/
 });
 
 // ---------- data integrity ----------
-test("services: 47 entries, unique ids, valid VIC coordinates, phones consistent, official source URLs", () => {
-  assert.equal(SERVICES.length, 47);
+test("services: unique ids, valid VIC coordinates, phones consistent, official source URLs", () => {
+  assert.ok(SERVICES.length >= 49, SERVICES.length);
   assert.equal(new Set(SERVICES.map((s) => s.id)).size, SERVICES.length);
   for (const s of SERVICES) {
     if (s.lat == null) assert.ok(s.statewide, s.id + " only statewide phone services may have no coordinates"); else assert.ok(s.lat < -33.9 && s.lat > -39.3 && s.lng > 140.9 && s.lng < 150.1, s.id + " coordinates in Victoria");
@@ -129,7 +129,7 @@ test("multi-suburb postcode asks for the suburb; picking one changes the distanc
   const w = load();
   click(w.win, "#urgent-none"); click(w.win, '[data-cat="family"]');
   w.doc.getElementById("place-input").value = "3029"; click(w.win, "#place-use");
-  const pick = w.doc.querySelector("#suburb-pick:not([hidden])");
+  const pick = w.doc.querySelector("#suburb-refine");
   assert.ok(pick, "suburb pick list shown");
   const names = [...pick.querySelectorAll("[data-sub]")].map((b) => b.textContent);
   assert.ok(names.some((n) => /Tarneit/.test(n)) && names.some((n) => /Truganina/.test(n)));
@@ -383,4 +383,120 @@ test("CSS has a 360px-friendly layout: viewport meta, 44px+ buttons, no fixed wi
   assert.match(html, /name="viewport" content="width=device-width, initial-scale=1"/);
   assert.match(css, /button, \.btn \{[^}]*min-height:3\.4rem/); assert.match(css, /@media \(max-width:380px\)/);
   assert.doesNotMatch(css, /[^-]width:\s*(\d{4,}|[4-9]\d\d)px/);
+});
+
+// ---------- live-test ranking, suburb pick, badges, i18n (Dec 2026) ----------
+test("family @ 3032: nearest official CLC (Moonee Valley) is in the top results, not demoted to 'Not sure'", () => {
+  const w = load();
+  run(w.win, { cat: "family", place: "3032" });
+  const shown = w.win.__lastResults.shown;
+  assert.ok(shown.includes("mvls-ascot-vale"), "MVLS shown: " + shown.join());
+  const ids = cardIds(w.win);
+  const also = w.doc.querySelector("h2") && [...w.doc.querySelectorAll("#results h2")].map((h) => h.textContent);
+  const mvlsCard = w.doc.querySelector('article[data-id="mvls-ascot-vale"]');
+  assert.ok(mvlsCard, "MVLS card present");
+  // not only under the 'Not sure these match' heading
+  const alsoH = [...w.doc.querySelectorAll("#results h2")].find((h) => /Not sure these match/i.test(h.textContent));
+  if (alsoH) {
+    let n = alsoH.nextElementSibling, under = [];
+    while (n && n.tagName !== "H2") { if (n.getAttribute && n.getAttribute("data-id")) under.push(n.getAttribute("data-id")); n = n.nextElementSibling; }
+    assert.ok(!under.includes("mvls-ascot-vale") || shown.indexOf("mvls-ascot-vale") < 3, "MVLS must be a main result, not only in the maybe list");
+  }
+  assert.ok(shown.indexOf("mvls-ascot-vale") <= 2, "MVLS in the first three: " + shown.join());
+  assert.ok(!/not clear on their page/i.test(mvlsCard.textContent), "no contradictory scope warning on a mapped service");
+});
+
+test("debt @ Bendigo 3550: local ARC Justice / Loddon Campaspe outranks a 100 km+ metro office", () => {
+  const w = load();
+  run(w.win, { cat: "money", place: "3550" });
+  const shown = w.win.__lastResults.shown;
+  assert.ok(shown.includes("lcclc-bendigo"), "LCCLC shown: " + shown.join());
+  assert.equal(shown[0], "lcclc-bendigo", "local CLC first, got " + shown.join());
+  const imcl = shown.indexOf("imcl-kensington");
+  if (imcl >= 0) assert.ok(shown.indexOf("lcclc-bendigo") < imcl, "metro IMCL must not outrank Bendigo CLC");
+  const cards = [...w.doc.querySelectorAll("#results-top .service, #results .service")];
+  const first = cards[0];
+  assert.equal(first.getAttribute("data-id"), "lcclc-bendigo");
+  assert.match(first.textContent, /0\.9\s*km|1\s*km/);
+});
+
+test("never ranks a 100 km+ office above a closer CLC in the same or broader category", () => {
+  const w = load();
+  run(w.win, { cat: "money", place: "3550" });
+  const rows = w.win.__nav.buildResults();
+  const ranked = rows.nearby.concat(rows.maybe);
+  const local = ranked.filter((r) => r.km != null && r.km <= 40);
+  const far = ranked.filter((r) => r.km != null && r.km >= 100);
+  if (local.length && far.length) {
+    const firstLocal = Math.min(...local.map((r) => ranked.indexOf(r)));
+    const firstFar = Math.min(...far.map((r) => ranked.indexOf(r)));
+    assert.ok(firstLocal < firstFar, "a 100km+ office was ranked above a local CLC");
+  }
+  assert.ok(local.some((r) => r.s.id === "lcclc-bendigo"));
+});
+
+test("work @ Footscray 3011: a west-side service (Westjustice Sunshine) appears and outranks Fitzroy LS", () => {
+  const w = load();
+  run(w.win, { cat: "work", place: "3011" });
+  const shown = w.win.__lastResults.shown;
+  assert.ok(shown.includes("westjustice-sunshine"), "Westjustice Sunshine shown: " + shown.join());
+  const wj = shown.indexOf("westjustice-sunshine"), fls = shown.indexOf("fls-fitzroy");
+  assert.ok(wj >= 0 && (fls < 0 || wj < fls), "west-side office before Fitzroy: " + shown.join());
+  const card = w.doc.querySelector('article[data-id="westjustice-sunshine"]');
+  assert.match(card.textContent, /Sunshine/);
+  assert.match(card.textContent, /\(03\) 9749 7720/);
+});
+
+test("postcode 3032 Find help starts the search at once, prompts to tap a suburb, and pre-selects Maribyrnong", () => {
+  const w = load();
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="family"]');
+  w.doc.getElementById("place-input").value = "3032";
+  click(w.win, "#place-use");
+  assert.ok(w.doc.getElementById("results") && !w.doc.getElementById("results").hidden, "results shown without tapping a suburb first");
+  const pick = w.doc.querySelector("#suburb-refine");
+  assert.ok(pick && !pick.hidden, "suburb picker visible on results");
+  assert.match(pick.textContent, /Tap|suburb|Maribyrnong|Showing results/i);
+  assert.match(w.win.__nav.state.place.label, /Maribyrnong 3032/);
+  assert.ok(w.win.__nav.state.place.suburbChosen || w.win.__nav.state.place.autoSuburb);
+  const btn = [...pick.querySelectorAll("[data-sub]")].find((b) => /Travancore/.test(b.textContent));
+  assert.ok(btn);
+  btn.click();
+  assert.match(w.win.__nav.state.place.label, /Travancore 3032/);
+});
+
+test("a service with a mapped category does not also warn that its scope is unclear", () => {
+  const w = load();
+  run(w.win, { cat: "housing", place: "3032" });
+  for (const card of w.doc.querySelectorAll("#results article.service")) {
+    const helps = /Helps with:/i.test(card.textContent);
+    const unclear = /not clear on their page/i.test(card.textContent);
+    assert.ok(!(helps && unclear), card.getAttribute("data-id") + " has contradictory badges");
+  }
+});
+
+test("Korean wait times are fully translated (no mixed '2 weeks 미리')", () => {
+  const w = load();
+  w.win.__nav.setLang("ko");
+  const s = w.win.__nav.t("w_book_ahead", { v: w.win.__nav.t("dur_2_weeks") });
+  assert.doesNotMatch(s, /weeks/);
+  assert.match(s, /미리|전/);
+  assert.match(s, /2주/);
+});
+
+test("Arabic uses the same kilometre unit on the card and in the why line; language names stay native — English", () => {
+  const w = load();
+  w.win.__nav.setLang("ar");
+  run(w.win, { cat: "family", place: "3000" });
+  const card = w.doc.querySelector("#results article.service");
+  assert.ok(card);
+  const units = [...card.textContent.matchAll(/([\d.]+)\s+(\S+)/g)].filter((m) => /كم|km/i.test(m[2]));
+  const uniq = [...new Set(units.map((m) => m[2]))];
+  assert.ok(uniq.length <= 1, "mixed km units: " + uniq.join());
+  if (uniq.length) assert.equal(uniq[0], "كم");
+  const sel = w.doc.getElementById("lang-select");
+  assert.equal(sel.getAttribute("dir"), "ltr");
+  const arOpt = [...sel.options].find((o) => o.value === "ar");
+  assert.match(arOpt.textContent, /العربية\s+—\s+Arabic/);
+  const koOpt = [...sel.options].find((o) => o.value === "ko");
+  assert.match(koOpt.textContent, /한국어\s+—\s+Korean/);
 });

@@ -25,10 +25,6 @@
       "reason": "The official website could not be fetched in this check (connection closed / no HTTP response), so address and phone were not verified and are not displayed."
     },
     {
-      "name": "WEstjustice",
-      "reason": "The official website returned a shell page without a verifiable address or phone in this check, so it is not displayed."
-    },
-    {
       "name": "Mallee Family Care Community Legal Centre",
       "reason": "The official website returned HTTP 500 in this check, so address and phone were not verified and are not displayed."
     },
@@ -2005,6 +2001,78 @@
       "hours": null,
       "verified": true,
       "verifiedOn": "2026-12-03"
+    },
+    {
+      "kind": "clc",
+      "statewide": false,
+      "state": "VIC",
+      "catchmentPostcodes": null,
+      "audience": null,
+      "notes": "Advice by appointment only. Please call to book. Official contact details taken from westjustice.org.au/contact-us (public site data, 3 Dec 2026).",
+      "hours": null,
+      "verified": true,
+      "verifiedOn": "2026-12-03",
+      "org": "Westjustice",
+      "url": "https://www.westjustice.org.au/contact-us",
+      "sourceUrl": "https://www.westjustice.org.au/contact-us",
+      "phones": [
+        {
+          "label": "Office",
+          "number": "(03) 9749 7720",
+          "tel": "0397497720"
+        }
+      ],
+      "categories": [
+        "work",
+        "housing",
+        "money",
+        "family",
+        "injury"
+      ],
+      "coordSource": "OpenStreetMap Nominatim geocode of the official street address (checked 2026-12-03)",
+      "id": "westjustice-sunshine",
+      "name": "Westjustice — Sunshine office",
+      "address": "Level 7, 12 Clarke Street",
+      "suburb": "Sunshine",
+      "postcode": "3020",
+      "lat": -37.7861819,
+      "lng": 144.8333699
+    },
+    {
+      "kind": "clc",
+      "statewide": false,
+      "state": "VIC",
+      "catchmentPostcodes": null,
+      "audience": null,
+      "notes": "Advice by appointment only. Please call to book. Official contact details taken from westjustice.org.au/contact-us (public site data, 3 Dec 2026).",
+      "hours": null,
+      "verified": true,
+      "verifiedOn": "2026-12-03",
+      "org": "Westjustice",
+      "url": "https://www.westjustice.org.au/contact-us",
+      "sourceUrl": "https://www.westjustice.org.au/contact-us",
+      "phones": [
+        {
+          "label": "Office",
+          "number": "(03) 9749 7720",
+          "tel": "0397497720"
+        }
+      ],
+      "categories": [
+        "work",
+        "housing",
+        "money",
+        "family",
+        "injury"
+      ],
+      "coordSource": "OpenStreetMap Nominatim geocode of the official street address (checked 2026-12-03)",
+      "id": "westjustice-werribee",
+      "name": "Westjustice — Werribee office",
+      "address": "Shop 1/8 Watton St",
+      "suburb": "Werribee",
+      "postcode": "3030",
+      "lat": -37.9003071,
+      "lng": 144.6625438
     }
   ]
 }
