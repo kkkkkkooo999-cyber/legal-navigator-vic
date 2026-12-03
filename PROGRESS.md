@@ -1,15 +1,20 @@
-# Progress log — Victoria legal navigator overhaul (3 Dec 2026, MYT)
+# Progress log — Victoria legal navigator overhaul (3 Dec 2026, Asia/Kuala_Lumpur)
 
-## Phase 1 (ship first)
-- [x] Location: bundled postcode/suburb data (3,538 places, 749 postcodes), multi-suburb pick, geolocation accuracy rule (>5 km → postcode), km shown, statewide shown separately. Nominatim sample check: 60 suburbs, median 1.3 km, p90 4.1 km, max 10.1 km (data-src/crosscheck-nominatim.json).
-- [x] Clarity: urgent screen, 3 steps, big buttons, Call now, "what happens next", before-you-call checklist, say-this script, read-aloud, quick exit.
-- [x] Why chosen / eligibility / cost / expect / hours / official link on each card; no ratings.
-- [x] Error audit: sources.md table.
-- [x] Privacy by design + automated network test (test/browser.test.mjs).
-- [x] PWA (manifest, icons, service worker, install button, iOS/Android help).
-- [x] LawDepot affiliate link with disclosure; no Lawpath.
-- [x] Nightly verify workflow (.github/workflows/nightly-verify.yml).
-- [ ] Translations: building 39 languages with the Gemini API (free daily quota ran out on gemini-3.5-flash-lite; now rotating models). Only languages with >=95% coverage are shipped.
-## Phase 2
-- [x] Worker code for lawyer self-listing + moderated reviews (worker/, tests 5/5) and design (docs/LAWYER-LISTING-AND-REVIEWS.md).
-- [ ] Not live: Cloudflare signup needs a browser.
+## Phase 1 — SHIPPED (this pass)
+- [x] Location: bundled postcode/suburb data (3,538 places, 749 postcodes), multi-suburb pick, geolocation accuracy rule (>5 km → postcode), km shown, statewide shown separately. Nominatim sample (60 suburbs, 3 Dec 2026): median 1.3 km, p90 4.1 km, max 10.1 km. Two rural names over 5 km (Harston 3616 5.7 km; Bornes Hill 3379 10.1 km).
+- [x] Clarity: urgent screen, 3 steps, big buttons, Call now, “what happens next”, before-you-call checklist, say-this script, read-aloud, quick exit.
+- [x] Why chosen / eligibility / cost / expect / hours / official link on each card; no ratings or success rates.
+- [x] Error audit: sources.md table. Invented outbound URLs replaced with verified ones. Nightly dead-link check.
+- [x] Privacy by design + automated network test (`test/browser.test.mjs`): no off-origin request, no POST, no cookies, no storage, no typed value in any URL, strict CSP. 8/8 browser tests PASS.
+- [x] PWA: manifest, icons 192/512/maskable, service worker offline, install button, iOS/Android Add to Home Screen help. Install/offline tests PASS.
+- [x] LawDepot affiliate link with commission disclosure; Lawpath not present.
+- [x] Nightly verify workflow `.github/workflows/nightly-verify.yml` + tests.yml.
+- [x] Languages: 38 shipped (en + 37 translations at ≥95% coverage, including zh-Hans, zh-Hant, ko, ja, vi, ar). Serbian (sr) not shipped (~77%); listed as “more languages coming”; fallback English + TIS 131 450. Machine-translation note kept.
+- [x] 20-scenario self test: 20/20 PASS (docs/scenarios.md).
+- [x] Unit tests: navigator 54/54 PASS; worker rules 5/5 PASS.
+- [x] Closure checks: 47 services verified, 0 hidden, 0 dead outbound links. VLSB+C / discipline are link-out only.
+- [x] Private lawyers: LIV referral + directory + VLSB+C register links only; 0 individual lawyers listed (evidence tiers T1–T4 all 0).
+
+## Phase 2 — not live (no Cloudflare signup this pass)
+- [x] Design + Worker code for lawyer self-listing and moderated reviews (`worker/`, `docs/LAWYER-LISTING-AND-REVIEWS.md`). Unit tests 5/5.
+- [ ] Not deployed: Cloudflare account signup needs a browser. Bot email if later: hsgk0nry@mail.grokbot.com (no card, no phone).

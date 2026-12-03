@@ -152,7 +152,8 @@ def build():
         if cov >= min_cov:  # only ship a language when it is (almost) complete; missing strings fall back to English
             strings[code] = got
             langs.append({'code': code, 'label': label, 'native': native, 'rtl': bool(rtl), 'machineTranslated': True})
-    out = {'source': 'English is the original. Other languages are machine-translated drafts in plain language.', 'languages': langs, 'strings': strings}
+    coming = [{'code': c, 'label': lab, 'native': nat} for c, lab, nat, rtl, rx in LANGS if c != 'en' and c in report and report[c] < min_cov]
+    out = {'source': 'English is the original. Other languages are machine-translated drafts in plain language.', 'languages': langs, 'coming': coming, 'strings': strings}
     open(os.path.join(ROOT, 'data', 'i18n.json'), 'w').write(json.dumps(out, ensure_ascii=False))
     open(os.path.join(ROOT, 'data', 'i18n.js'), 'w').write('window.NAV_I18N = ' + json.dumps(out, ensure_ascii=False) + ';\n')
     json.dump(EN, open(os.path.join(ROOT, 'data', 'i18n-en.json'), 'w'), ensure_ascii=False, indent=1)

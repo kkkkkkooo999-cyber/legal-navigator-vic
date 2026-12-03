@@ -622,7 +622,8 @@
   function renderFooter() {
     var upd = (state.status && state.status.checkedOn) || DATA.verifiedOn;
     $("foot").innerHTML = "<p>" + esc(t("footer_ranking")) + "</p><p>" + esc(t("footer_affiliate")) + "</p><p>" + esc(t("footer_updated", { date: dateLabel(upd) })) + "</p><p>" + esc(t("footer_not_advice")) + " " + esc(t("footer_privacy")) + '</p><details class="privacy"><summary>' + esc(t("privacy_title")) + "</summary><p>" + esc(t("privacy_body")) + "</p><p>" + esc(t("privacy_location")) + "</p><p>" + esc(t("privacy_feedback")) + '</p></details><p><a href="' + REPO + '/blob/main/sources.md" rel="noopener" target="_blank">' + esc(t("footer_sources")) + '</a> · <a href="' + REPO + '/issues/new?labels=wrong-info&title=' + encodeURIComponent("Site mistake") + '" rel="noopener" target="_blank">' + esc(t("footer_feedback")) + "</a></p>" +
-      (state.hiddenCount ? "<p>" + esc(t("hidden_note", { n: nf(state.hiddenCount) })) + "</p>" : "");
+      (state.hiddenCount ? "<p>" + esc(t("hidden_note", { n: nf(state.hiddenCount) })) + "</p>" : "") +
+      (I18N.coming && I18N.coming.length ? "<p>" + esc(t("langs_coming", { list: I18N.coming.map(function (l) { return l.native || l.label; }).join(", ") })) + "</p>" : "");
   }
 
   /* ---------- live status ---------- */

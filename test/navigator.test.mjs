@@ -318,13 +318,15 @@ test("feedback ('Something wrong?') links contain only the service id and the to
 
 // ---------- languages ----------
 const RTL = ["ar", "ur", "fa", "prs", "ps"];
-test("language list: 39 languages including ko, ja, ne and the recent-arrival languages; RTL flags right", () => {
+test("language list: shipped languages include ko, ja and the recent-arrival set; RTL flags right; unshipped listed as coming", () => {
   const codes = I18N.languages.map((l) => l.code);
-  assert.equal(codes.length, 39);
-  for (const c of ["en", "zh-Hans", "zh-Hant", "ko", "ja", "ne", "id", "th", "fa", "prs", "ps", "gu", "te", "ml", "so", "bn", "mr", "sw", "pt", "fr"]) assert.ok(codes.includes(c), c);
+  for (const c of ["en", "zh-Hans", "zh-Hant", "ko", "ja", "vi", "ar", "ne", "id", "th", "fa", "prs", "ps", "gu", "te", "ml", "so", "bn", "mr", "sw", "pt", "fr", "hi", "pa"]) assert.ok(codes.includes(c), c);
+  assert.ok(codes.length >= 8, "at least the required set shipped");
   for (const l of I18N.languages) assert.equal(l.rtl, RTL.includes(l.code), l.code);
   assert.equal(I18N.languages.find((l) => l.code === "en").machineTranslated, false);
   assert.ok(I18N.languages.filter((l) => l.code !== "en").every((l) => l.machineTranslated));
+  const coming = (I18N.coming || []).map((l) => l.code);
+  for (const c of coming) assert.ok(!codes.includes(c), c + " should not be in the picker until coverage is >= 95%");
 });
 test("translations: placeholders match, no replacement characters, no leftover markdown; coverage per language >= 95%", () => {
   const keys = Object.keys(EN), ph = (s) => (s.match(/\{\w+\}/g) || []).sort().join();

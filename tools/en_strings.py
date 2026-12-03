@@ -3,6 +3,7 @@ EN = {
 "title": "Find free legal help in Victoria",
 "lede": "We show you who to call. We are not lawyers. This is not legal advice. We do not store what you choose.",
 "lang_label": "Language",
+"langs_coming": "More languages are coming: {list}. Until then, use English, or call TIS National on 131 450 for an interpreter.",
 "mt_note": "Machine translation. The English is the original. Need a spoken interpreter? Call 131 450 (free, 24 hours).",
 "quick_exit": "Quick exit",
 "listen": "Listen",
