@@ -336,6 +336,15 @@ test("language list covers Census languages plus simplified Chinese, and Arabic 
   assert.equal(win.document.documentElement.lang, "ar");
   assert.equal(win.document.getElementById("mt-note").hidden, false);
   assert.match(win.document.querySelector("h1").textContent, /مساعدة قانونية|فيكتوريا/);
+  sel.value = "ur";
+  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
+  assert.equal(win.document.documentElement.dir, "rtl");
+  assert.equal(win.document.documentElement.lang, "ur");
+  assert.match(win.document.querySelector("h1").textContent, /قانونی مدد|وکٹوریہ/);
+  sel.value = "it";
+  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
+  assert.equal(win.document.documentElement.dir, "ltr");
+  assert.match(win.document.querySelector("h1").textContent, /aiuto legale|Victoria/i);
   sel.value = "en";
   sel.dispatchEvent(new win.Event("change", { bubbles: true }));
   assert.equal(win.document.documentElement.dir, "ltr");
