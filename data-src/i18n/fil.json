@@ -800,8 +800,8 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Nasasakop ng postcode na ito ang higit sa isang suburb. Piliin ang sa iyo para sa mas tumpak na distansya:",
-"h": "250082f685"
+"v": "Maraming suburb ang sakop ng postcode na ito. I-tap ang iyong suburb para sa mas tamang layo.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Wala rito ang aking suburb",
@@ -1230,5 +1230,61 @@
 "w_up_to": {
 "v": "hanggang {v}",
 "h": "c518546113"
+},
+"langs_coming": {
+"v": "May darating pang ibang wika: {list}. Gamitin muna ang English, o tumawag sa TIS National sa 131 450 para sa interpreter.",
+"h": "b4161ae50d"
+},
+"place_pick_searched": {
+"v": "Hinahanap na namin ang {place}. I-tap ang iyong suburb sa ibaba para sa mas tamang layo.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Ipinapakita ang mga resulta para sa {place}. I-tap ang ibang suburb para magpalit.",
+"h": "b35555c692"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"dur_2_weeks": {
+"v": "2 linggo",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 linggo",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 araw na may trabaho",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 araw",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "I-type ang iyong suburb",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Wala ang iyong suburb sa listahan? I-type ito sa ibaba. Pwede ring postcode lang ang gamitin. Gagamitin namin ang gitna ng lugar ng postcode na iyon.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Gamitin ang suburb na ito",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Gamitin lang ang postcode",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Hindi namin mahanap ang suburb na iyon sa Victoria. Pakitingnan ang spelling, o gamitin na lang ang postcode.",
+"h": "a1a36097f9"
+},
+"h_westjustice_phone": {
+"v": "Tawagan ang opisina mula 9:30am–1:00pm at 2:00pm–4:30pm tuwing araw ng trabaho.",
+"h": "16e157672f"
 }
 }

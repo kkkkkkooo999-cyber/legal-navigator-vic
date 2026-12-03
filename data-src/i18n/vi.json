@@ -400,8 +400,8 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Mã bưu chính này có nhiều vùng. Hãy chọn vùng của bạn để biết khoảng cách chính xác hơn:",
-"h": "250082f685"
+"v": "Mã bưu chính này bao gồm nhiều vùng ngoại ô. Hãy nhấn vào vùng ngoại ô của bạn để biết khoảng cách chính xác hơn.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Vùng của tôi không có ở đây",
@@ -1230,5 +1230,61 @@
 "docs_lawdepot": {
 "v": "Mẫu LawDepot (chúng tôi có thể nhận hoa hồng)",
 "h": "fee45f1f02"
+},
+"langs_coming": {
+"v": "Sắp có thêm ngôn ngữ: {list}. Trong lúc chờ đợi, hãy dùng tiếng Anh hoặc gọi TIS National theo số 131 450 để có thông dịch viên.",
+"h": "b4161ae50d"
+},
+"place_pick_searched": {
+"v": "Chúng tôi đã bắt đầu tìm kiếm cho {place}. Hãy nhấn vào vùng ngoại ô của bạn bên dưới nếu bạn muốn biết khoảng cách chính xác hơn.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Đang hiển thị kết quả cho {place}. Nhấn vào một vùng ngoại ô khác để thay đổi.",
+"h": "b35555c692"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"dur_2_weeks": {
+"v": "2 tuần",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 tuần",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 ngày làm việc",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 ngày",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Nhập vùng ngoại ô của bạn",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Vùng ngoại ô của bạn không có trong danh sách? Hãy nhập vào bên dưới. Bạn cũng có thể tiếp tục chỉ với mã bưu chính. Chúng tôi sẽ dùng khu vực trung tâm của mã bưu chính đó.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Dùng vùng ngoại ô này",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Tiếp tục chỉ dùng mã bưu chính",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Chúng tôi không tìm thấy vùng ngoại ô đó ở Victoria. Hãy kiểm tra lại cách viết hoặc tiếp tục dùng mã bưu chính.",
+"h": "a1a36097f9"
+},
+"h_westjustice_phone": {
+"v": "Gọi văn phòng từ 9:30 sáng–1:00 chiều và 2:00 chiều–4:30 chiều vào các ngày trong tuần.",
+"h": "16e157672f"
 }
 }

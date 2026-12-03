@@ -36,16 +36,18 @@
         <p class="muted small" data-step="1"></p>
         <h2 data-i18n="q_urgent">Is it an emergency?</h2>
         <div class="choices" id="urgent-choices"></div>
+        <p class="small"><button type="button" class="linklike" id="see-all" data-i18n="see_all">See all services</button></p>
       </section>
       <section id="urgent-result" hidden></section>
       <section class="card" id="step-problem" hidden>
+        <div class="back-row"><button type="button" class="secondary back-btn" data-back="step-urgent"><span class="arrow" aria-hidden="true">←</span> <span data-i18n="back">Back</span></button></div>
         <p class="muted small" data-step="2"></p>
         <h2 data-i18n="q_problem">What is the problem about?</h2>
         <p class="muted" data-i18n="q_problem_hint"></p>
         <div class="tiles" id="problem-tiles"></div>
-        <div class="choices"><button type="button" class="secondary" data-back="step-urgent"><span aria-hidden="true">←</span> <span data-i18n="back">Back</span></button></div>
       </section>
       <section class="card" id="step-place" hidden>
+        <div class="back-row"><button type="button" class="secondary back-btn" data-back="step-problem"><span class="arrow" aria-hidden="true">←</span> <span data-i18n="back">Back</span></button></div>
         <p class="muted small" data-step="3"></p>
         <h2 data-i18n="q_place">Where are you?</h2>
         <p class="muted" data-i18n="q_place_hint"></p>
@@ -59,8 +61,22 @@
           <button type="button" id="use-location"><span class="ico" aria-hidden="true">🎯</span> <span data-i18n="use_location">Use my location</span></button>
           <p class="muted small" data-i18n="loc_privacy"></p>
           <button type="button" class="secondary" id="place-skip" data-i18n="place_skip">Skip</button>
-          <button type="button" class="secondary" data-back="step-problem"><span aria-hidden="true">←</span> <span data-i18n="back">Back</span></button>
         </div>
+      </section>
+      <section class="card" id="step-all" hidden>
+        <div class="back-row"><button type="button" class="secondary back-btn" data-back="step-urgent"><span class="arrow" aria-hidden="true">←</span> <span data-i18n="back">Back</span></button></div>
+        <h2 data-i18n="all_title">All services we list</h2>
+        <p class="muted" data-i18n="all_hint"></p>
+        <label for="all-q" class="muted small" data-i18n="all_search"></label>
+        <input type="search" id="all-q" autocomplete="off" inputmode="search" maxlength="60">
+        <div class="filters">
+          <label for="all-topic" class="muted small" data-i18n="all_topic"></label>
+          <select id="all-topic"></select>
+          <label for="all-area" class="muted small" data-i18n="all_area"></label>
+          <select id="all-area"></select>
+        </div>
+        <p class="muted small" id="all-count" role="status"></p>
+        <div id="all-list"></div>
       </section>
       <section id="results" hidden></section>
     </main>
@@ -68,7 +84,7 @@
       <h2><span aria-hidden="true">📲</span> <span data-i18n="install_title">Put this on your phone</span></h2>
       <p data-i18n="install_body"></p>
       <button type="button" class="primary" id="install-btn" hidden data-i18n="install_button"></button>
-      <details id="ios-help" hidden><summary data-i18n="ios_title"></summary><ol><li data-i18n="ios_step1"></li><li data-i18n="ios_step2"></li><li data-i18n="ios_step3"></li><li data-i18n="ios_step4"></li></ol></details>
+      <details id="ios-help" hidden open><summary data-i18n="ios_title"></summary><ol><li data-i18n="ios_step1"></li><li data-i18n="ios_step2"></li><li data-i18n="ios_step3"></li><li data-i18n="ios_step4"></li></ol></details>
       <details id="android-help" hidden><summary data-i18n="android_title"></summary><p data-i18n="android_step"></p></details>
     </section>
     <footer id="foot"></footer>

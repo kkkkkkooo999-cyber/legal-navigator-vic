@@ -174,3 +174,51 @@ test("read-aloud button exists in a browser with speech and the text language fo
   const has = await ev('typeof speechSynthesis!=="undefined" ? !!document.getElementById("r-listen") : true');
   assert.equal(has, true);
 });
+
+test("static pages (sources, about, privacy): load under their strict CSP, no off-site requests, no console errors, no sideways scroll at 360px", async () => {
+  for (const page of ["sources.html", "about.html", "privacy.html"]) {
+    await goto2(ORIGIN + "/" + page);
+    const all = reqs();
+    assert.deepEqual(bad(all).map((r) => r.url), [], page + " stays on its own origin");
+    assert.ok((await overflow()) <= 1, `${page}: horizontal overflow ${await overflow()}px`);
+    assert.match(await ev("document.querySelector('h1').innerText"), /./);
+    assert.equal(await ev("document.querySelector('a[href=\"./\"]') ? true : false"), true, page + " has a way back");
+    assert.deepEqual(consoleErrors(), [], page + " console errors");
+  }
+});
+async function goto2(url) { events.length = 0; await cdp("Page.navigate", { url }); await waitFor("document.readyState==='complete' && !!document.querySelector('h1')"); }
+
+test("See all services at 360px (LTR and RTL): no sideways scroll, big tap targets, no console errors", async () => {
+  for (const lang of ["en", "ar"]) {
+    await goto(ORIGIN + "/");
+    await ev(`document.getElementById("lang-select").value=${JSON.stringify(lang)}; document.getElementById("lang-select").dispatchEvent(new Event("change")); true`);
+    await click("#see-all");
+    await waitFor('document.querySelectorAll("#all-list .service").length > 20');
+    assert.ok((await overflow()) <= 1, `${lang}/all: overflow ${await overflow()}px`);
+    const small = await ev(`[...document.querySelectorAll("#step-all button,#step-all a.btn,#step-all select,#step-all input")].filter(e=>e.offsetParent).map(e=>({h:e.getBoundingClientRect().height,t:(e.innerText||e.id||"").slice(0,20)})).filter(x=>x.h<43)`);
+    assert.deepEqual(small, [], `${lang}/all: tap targets under 44px ` + JSON.stringify(small));
+  }
+  assert.deepEqual(consoleErrors(), []);
+});
+
+test("quick exit opens exactly one new tab and leaves the original tab on the site (no navigation, no extra history)", async () => {
+  await goto(ORIGIN + "/");
+  await click("#urgent-none"); await click('[data-cat="housing"]'); await click("#place-skip");
+  await waitFor('document.querySelector("#results:not([hidden]) .service")');
+  const before = ((await cdp("Target.getTargets")).targetInfos || []).filter((t) => t.type === "page").length;
+  const histBefore = await ev("history.length");
+  await cdp("Runtime.evaluate", { expression: 'document.getElementById("quick-exit").click()', userGesture: true });
+  await sleep(1500);
+  const after = ((await cdp("Target.getTargets")).targetInfos || []).filter((t) => t.type === "page");
+  assert.equal(after.length - before, 1, "exactly one new tab/window");
+  assert.equal(await ev("location.origin"), ORIGIN, "original tab did not navigate");
+  assert.equal(await ev("history.length"), histBefore, "original tab history untouched");
+  assert.equal(await ev('document.getElementById("results").innerHTML.trim()'), "", "the screen was cleared");
+  for (const t of after) if (!t.url.startsWith(ORIGIN) && t.url !== "about:blank" || /bom\.gov/.test(t.url)) { if (/bom\.gov|^chrome-error|about:blank/.test(t.url) || true) await cdp("Target.closeTarget", { targetId: t.targetId }).catch(() => {}); }
+});
+
+test("install help: iPhone steps are visible on a desktop browser too", async () => {
+  await goto(ORIGIN + "/");
+  assert.equal(await ev('!document.getElementById("ios-help").hidden && !document.getElementById("install-card").hidden'), true);
+  assert.match(await ev('document.getElementById("ios-help").textContent'), /Add to Home Screen/);
+});

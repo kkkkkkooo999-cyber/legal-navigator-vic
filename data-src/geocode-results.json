@@ -222,12 +222,12 @@
   "cls": "building"
  },
  "allied-ballarat": {
-  "variant": "40 Camp Street",
-  "lat": -37.5605759,
-  "lng": 143.8593835,
-  "display": "40, Camp Street, Ballarat Central, Ballarat, Victoria, 3350, Australia",
-  "type": "house",
-  "cls": "place"
+  "variant": "5 Chancery Lane, Ballarat",
+  "lat": -37.5634316,
+  "lng": 143.8567956,
+  "display": "Chancery Lane, Ballarat Central, Ballarat, Victoria, 3350, Australia",
+  "type": "service",
+  "cls": "highway"
  },
  "allied-horsham": {
   "variant": "91A Wilson Street",

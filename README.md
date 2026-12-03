@@ -28,11 +28,12 @@ Nothing the visitor chooses leaves the browser: no cookies, no storage, no analy
 ## Develop
 ```bash
 python3 -m http.server 8000
-python3 tools/build_places.py        # data/vic-postcodes.* from data-src/proctor-vic.csv
+python3 tools/build_places.py        # data/vic-postcodes.* from data-src/geonames-AU-vic.tsv (GeoNames, CC BY 4.0)
 python3 tools/build_services.py      # data/services.* from tools/services-base.json + audited facts
-python3 tools/build_i18n.py translate [lang…]   # draft translations with the Gemini CLI (free tier is slow), then build
+python3 tools/build_pages.py         # sources.html, about.html, privacy.html from data/services.json
+python3 tools/build_i18n.py translate [lang…]   # draft translations (machine; free tier is slow), then build
 python3 tools/legal-nav-verify.py    # live checks, writes data/status.json
 NODE_PATH=<jsdom dir> node --test test/navigator.test.mjs test/scenarios.test.mjs worker/test/rules.test.mjs
 node --test --test-timeout=60000 test/browser.test.mjs   # needs Google Chrome
 ```
-Data licence note: the postcode file is by Matthew Proctor (github.com/matthewproctor/australianpostcodes); its licence is not published, so it is attributed here and flagged in `sources.md`.
+Data licence note: postcode and suburb data is GeoNames (CC BY 4.0, credit GeoNames, geonames.org); a few outliers were corrected with OpenStreetMap (ODbL). See `sources.md` and the in-site Sources page.

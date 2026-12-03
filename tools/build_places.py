@@ -1,38 +1,47 @@
 #!/usr/bin/env python3
-"""Build data/vic-postcodes.{json,js} from data-src/proctor-vic.csv.
-Source: Matthew Proctor, Australian Postcodes (https://github.com/matthewproctor/australianpostcodes),
-community dataset that includes ABS ASGS 2021 fields; we use Lat_precise/Long_precise per locality and the LGA (lgaregion).
-Row = [postcode, Locality, lat, lng, kind, LGA]  kind: 0 delivery area, 1 PO box / large-volume only.
+"""Build data/vic-postcodes.{json,js} from data-src/geonames-AU-vic.tsv.
+Source: GeoNames postal codes for Australia (https://download.geonames.org/export/zip/AU.zip), licence CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/), credit: GeoNames, www.geonames.org. VIC rows only.
+Columns used: postcode, place name, latitude, longitude, admin name 2 (local government area).
+Row = [postcode, Locality, lat, lng, kind, LGA]  kind: 0 delivery area (3xxx), 1 PO box / large-volume only (8xxx).
+Quality rules (GeoNames sometimes matches a place name to a same-named place elsewhere):
+  - only real Victorian postcodes 3000-3999 and 8000-8999; coordinates must be inside Victoria;
+  - a locality more than 40 km from the median of its own postcode is replaced by an OpenStreetMap Nominatim result
+    within 40 km (data-src/geonames-outlier-fixes.json, (c) OpenStreetMap contributors, ODbL) or, if none, by the postcode centre.
 """
-import csv,json,re
+import json,math,re,statistics
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-def title(s):
-    s=s.strip().title()
-    s=re.sub(r"\bMc([a-z])",lambda m:"Mc"+m.group(1).upper(),s)
-    s=re.sub(r"'S\b","'s",s)
-    s=re.sub(r"\b(Vic|Nsw)\b",lambda m:m.group(1).upper(),s)
-    s=re.sub(r"\bSt\b","St",s)
-    return s
+LGA_RENAME={'Merri-bek':'Merri-bek'}
+def d(a,b): return 111*math.hypot(a[0]-b[0],(a[1]-b[1])*math.cos(math.radians(a[0])))
 VIC=(-39.3,-33.9,140.9,150.1)
 def ok(lat,lng): return VIC[0]<=lat<=VIC[1] and VIC[2]<=lng<=VIC[3]
-rows=[];skipped=[]
-for r in csv.DictReader(open(ROOT/'data-src/proctor-vic.csv')):
-    lat=lng=None
-    for a,b in (('Lat_precise','Long_precise'),('lat','long')):
-        try:
-            la,lo=float(r[a]),float(r[b])
-        except: continue
-        if ok(la,lo): lat,lng=la,lo;break
-    if lat is None: skipped.append(r['postcode']+' '+r['locality']);continue
-    kind=0 if r['type'] in ('Delivery Area','') else 1
-    rows.append([r['postcode'].zfill(4),title(r['locality']),round(lat,5),round(lng,5),kind,r['lgaregion'].strip()])
-seen=set();out=[]
-for x in sorted(rows,key=lambda x:(x[0],x[1])):
+fixes=json.load(open(ROOT/'data-src/geonames-outlier-fixes.json'))
+raw=[l.rstrip('\n').split('\t') for l in open(ROOT/'data-src/geonames-AU-vic.tsv') if l.strip()]
+skipped=[];by={}
+for r in raw:
+    pc,name,lga=r[1].strip(),r[2].strip(),r[5].strip()
+    if not re.fullmatch(r'[38]\d{3}',pc) or name.upper()=='NORTH POLE': skipped.append(pc+' '+name);continue
+    try: la,lo=float(r[9]),float(r[10])
+    except ValueError: skipped.append(pc+' '+name);continue
+    if not ok(la,lo): skipped.append(pc+' '+name);continue
+    by.setdefault(pc,[]).append([pc,name,la,lo,0 if pc[0]=='3' else 1,lga])
+out=[];replaced=[]
+for pc,rs in by.items():
+    c=(statistics.median(x[2] for x in rs),statistics.median(x[3] for x in rs))
+    peer=min(rs,key=lambda x:d((x[2],x[3]),c))
+    for x in rs:
+        if d((x[2],x[3]),c)>40:
+            f=(fixes.get(pc+'|'+x[1]) or {}).get('osm')
+            if f: x[2],x[3]=f[0],f[1]; replaced.append(pc+' '+x[1]+' -> OSM')
+            else: x[2],x[3],x[5]=c[0],c[1],peer[5]; replaced.append(pc+' '+x[1]+' -> postcode centre')
+        out.append([x[0],x[1],round(x[2],5),round(x[3],5),x[4],LGA_RENAME.get(x[5],x[5])])
+seen=set();final=[]
+for x in sorted(out,key=lambda x:(x[0],x[1])):
     k=(x[0],x[1].lower())
     if k in seen: continue
-    seen.add(k);out.append(x)
-meta={"state":"VIC","source":"Matthew Proctor, Australian Postcodes (github.com/matthewproctor/australianpostcodes), VIC rows, Lat_precise/Long_precise per locality; LGA from the same file. Cross-checked against OpenStreetMap Nominatim (see sources.md).","places":out}
+    seen.add(k);final.append(x)
+meta={"state":"VIC","source":"GeoNames postal codes (geonames.org), CC BY 4.0; a few outlier places corrected with OpenStreetMap Nominatim (ODbL).","places":final}
 (ROOT/'data/vic-postcodes.json').write_text(json.dumps(meta,ensure_ascii=False,separators=(',',':')))
-(ROOT/'data/vic-postcodes.js').write_text('window.NAV_POSTCODES='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
-print(len(out),'places;',len(set(x[0] for x in out)),'postcodes; skipped',skipped)
+(ROOT/'data/vic-postcodes.js').write_text('window.NAV_POSTCODES='+json.dumps(final,ensure_ascii=False,separators=(',',':'))+';\n')
+print(len(final),'places;',len(set(x[0] for x in final)),'postcodes; skipped',skipped,'; corrected',len(replaced))

@@ -29,6 +29,18 @@
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function langMeta(code) { return I18N.languages.filter(function (l) { return l.code === code; })[0]; }
+  function kmRound(km) { return km < 1 ? 1 : km < 10 ? Math.round(km) : km < 50 ? Math.round(km / 5) * 5 : Math.round(km / 10) * 10; }
+  function kmText(km) { // "about N km"; if a language has no translation yet, use "~N <its km unit>" rather than English
+    var L = I18N.strings[state.lang];
+    if (state.lang === "en" || (L && L.km_about)) return t("km_about", { km: nf(kmRound(km)) });
+    return "~" + nf(kmRound(km)) + " " + t("unit_km");
+  }
+  function whenWord(key, add, time, day) { // today/tomorrow: use the translation, else the browser's own word for the language
+    var L = I18N.strings[state.lang];
+    if (state.lang === "en" || (L && L[key])) return t(key, { time: time, day: day });
+    var w; try { w = new Intl.RelativeTimeFormat(loc(), { numeric: "auto" }).format(add, "day"); } catch (e) { w = ""; }
+    return w ? w + (add === 1 ? " (" + day + ") " : " ") + time : (add === 1 ? day + " " : "") + time;
+  }
   function nf(n, opts) { try { return new Intl.NumberFormat(state.lang === "prs" ? "fa-AF" : state.lang === "fil" ? "fil" : state.lang, opts).format(n); } catch (e) { return String(n); } }
   function loc() { return state.lang === "prs" ? "fa-AF" : state.lang === "en" ? "en-AU" : state.lang; }
   function dayName(d, style) { // d: 1=Mon..7=Sun
@@ -59,6 +71,7 @@
     renderUrgentChoices(); renderProblemTiles(); renderSteps(); renderFooter(); updateInstallUi();
     if (state.urgent) showUrgent(state.urgent);
     if (state.step === "results" && !silent) renderResults();
+    if (state.step === "step-all") { renderAllControls(); renderAllList(); }
     stopSpeech();
   }
   function populateLang() {
@@ -81,7 +94,7 @@
 
   /* ---------- steps ---------- */
   function show(id) {
-    ["step-urgent", "urgent-result", "step-problem", "step-place", "results"].forEach(function (x) { $(x).hidden = x !== id; });
+    ["step-urgent", "urgent-result", "step-problem", "step-place", "step-all", "results"].forEach(function (x) { $(x).hidden = x !== id; });
     state.step = id;
     renderSteps();
     var h = $(id).querySelector("h1,h2,h3");
@@ -138,6 +151,10 @@
     }
     return { open: false, next: null };
   }
+  function hoursDays(dl) {
+    var d = dl.slice().sort(), contiguous = d.every(function (x, i) { return i === 0 || x === d[i - 1] + 1; });
+    return d.length > 1 && contiguous ? dayName(d[0]) + "–" + dayName(d[d.length - 1]) : d.map(function (x) { return dayName(x); }).join(", ");
+  }
   function hoursText(hours) {
     if (!hours) return "";
     return hours.map(function (h) {
@@ -150,7 +167,7 @@
     var st = openStatus(hours);
     if (!st) return "";
     if (st.open) return '<span class="status open">' + esc(t("open_now")) + "</span>";
-    var when = st.next ? (st.next.add === 0 ? timeText(st.next.time) : dayName(st.next.dow) + " " + timeText(st.next.time)) : "";
+    var when = st.next ? (st.next.add === 0 ? whenWord("when_today", 0, timeText(st.next.time)) : st.next.add === 1 ? whenWord("when_tomorrow", 1, timeText(st.next.time), dayName(st.next.dow)) : dayName(st.next.dow) + " " + timeText(st.next.time)) : "";
     return '<span class="status closed">' + esc(t("closed_now")) + (when ? " · " + esc(t("opens_next", { when: when })) : "") + "</span>";
   }
 
@@ -183,7 +200,7 @@
       if (!rows) return { error: pcode.charAt(0) === "3" || pcode.charAt(0) === "8" ? "place_invalid" : "place_not_vic" };
       var c = centroid(rows), sub = c.rows.slice().sort(function (a, b) { return a[1] < b[1] ? -1 : 1; });
       var spread = 0; sub.forEach(function (r) { spread = Math.max(spread, hav(c.lat, c.lng, r[2], r[3])); });
-      return { kind: "postcode", label: pcode + (sub.length === 1 ? " " + sub[0][1] : ""), postcode: pcode, lat: c.lat, lng: c.lng, lgas: lgasOf(c.rows), suburbs: sub.map(function (r) { return { name: r[1], lat: r[2], lng: r[3], lga: r[5], postcode: r[0] }; }), spreadKm: spread, exactSuburb: sub.length === 1 };
+      return { kind: "postcode", name: sub.length === 1 ? sub[0][1] : null, label: pcode + (sub.length === 1 ? " " + sub[0][1] : ""), postcode: pcode, lat: c.lat, lng: c.lng, lgas: lgasOf(c.rows), suburbs: sub.map(function (r) { return { name: r[1], lat: r[2], lng: r[3], lga: r[5], postcode: r[0] }; }), spreadKm: spread, exactSuburb: sub.length === 1 };
     }
     var key = norm(q.replace(/\bvic(toria)?\b/i, "").replace(/\b\d{4}\b/, ""));
     var hits = bySuburb[key];
@@ -195,7 +212,7 @@
     var dh = hits.filter(function (r) { return r[4] === 0; }); if (dh.length) hits = dh;
     if (m) { var pm = hits.filter(function (r) { return r[0] === m[1]; }); if (pm.length) hits = pm; }
     var cc = centroid(hits);
-    return { kind: "suburb", label: hits[0][1] + (hits.length === 1 ? " " + hits[0][0] : ""), lat: cc.lat, lng: cc.lng, lgas: lgasOf(hits), postcode: hits[0][0], suburbs: [], exactSuburb: true, ambiguous: hits.length > 1 ? hits.map(function (r) { return { name: r[1], postcode: r[0], lat: r[2], lng: r[3], lga: r[5] }; }) : null };
+    return { kind: "suburb", name: hits.length === 1 ? hits[0][1] : null, label: hits[0][1] + (hits.length === 1 ? " " + hits[0][0] : ""), lat: cc.lat, lng: cc.lng, lgas: lgasOf(hits), postcode: hits[0][0], suburbs: [], exactSuburb: true, ambiguous: hits.length > 1 ? hits.map(function (r) { return { name: r[1], postcode: r[0], lat: r[2], lng: r[3], lga: r[5] }; }) : null };
   }
   function nearestRow(lat, lng) {
     var best = null, bd = 1e9;
@@ -231,6 +248,17 @@
   }
   var CATCH_BUFFER_KM = 12; // the postcode file gives one council per suburb; suburbs on a border can be wrong, so keep close services with a warning
   function lgaOk(s, place, km) {
+    if (s.catchSuburbs && s.catchSuburbs.length) {
+      if (!place) return { ok: true, unknown: true, check: true };
+      var names = place.name ? [place.name] : ((place.suburbs || []).map(function (x) { return x.name; }));
+      var inside = names.filter(function (n) { return s.catchSuburbs.indexOf(n) >= 0; });
+      if (place.name) {
+        if (inside.length) return { ok: true, hit: true };
+      } else if (names.length && inside.length === names.length) return { ok: true, hit: true };
+      else if (inside.length) return { ok: true, check: true };
+      if (km != null && km <= CATCH_BUFFER_KM) return { ok: true, check: true };
+      return { ok: false };
+    }
     if (!s.lgas || !s.lgas.length) return { ok: true };
     var hit = place && place.lgas && place.lgas.some(function (l) { return s.lgas.indexOf(l) >= 0; });
     if (s.lgaMode === "must") {
@@ -245,6 +273,18 @@
     if (!s.closedUntil) return false;
     var today = window.__NAV_TODAY || new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Melbourne" }).format(new Date());
     return today < s.closedUntil;
+  }
+  // Same organisation, same phone number (e.g. two offices of one centre): one card, with the other offices named.
+  function collapseSamePhone(arr) {
+    var seen = {}, out = [];
+    arr.forEach(function (r) {
+      var k = r.s.phones && r.s.phones[0] && r.s.phones[0].tel;
+      r.others = [];
+      if (k && !r.s.statewide && r.s.org && seen[k + "|" + r.s.org]) { seen[k + "|" + r.s.org].others.push(r); return; }
+      if (k && !r.s.statewide && r.s.org) seen[k + "|" + r.s.org] = r;
+      out.push(r);
+    });
+    return out;
   }
   function buildResults() {
     var place = state.place, cat = state.cat || "unsure";
@@ -263,7 +303,10 @@
     });
     var phone = rows.filter(function (r) { return r.s.statewide || r.s.viaPhone; });
     var local = rows.filter(function (r) { return !r.s.statewide && !r.s.viaPhone; });
-    var direct = local.filter(function (r) { return !r.closed && r.s.access !== "referral"; });
+    var directAll = local.filter(function (r) { return !r.closed && r.s.access !== "referral"; });
+    // Eligibility is an exclusion rule: a service whose area we cannot confirm for this place is never a main result.
+    var direct = directAll.filter(function (r) { return !r.lg.check; });
+    var directCheck = directAll.filter(function (r) { return r.lg.check && r.cm !== "general"; });
     var LOCAL_KM = NEAR_KM, FAR_GAP_KM = 100;
     var order = function (a, b) {
       var ka = a.km, kb = b.km;
@@ -282,15 +325,18 @@
       return ka - kb;
     };
     direct.sort(order);
+    direct = collapseSamePhone(direct);
     var nearEligible = direct.filter(function (r) { return place ? r.km <= NEAR_KM || r.lg.hit : true; });
     var nearby = (place ? nearEligible : direct.slice()).slice(0, 3);
     var far = false;
     if (place && !nearby.length) {
-      nearby = direct.filter(function (r) { return r.km <= 250; }).slice(0, 2);
+      nearby = direct.filter(function (r) { return r.km <= 150; }).slice(0, 2);
+      if (!nearby.length) nearby = direct.filter(function (r) { return r.km <= 250; }).slice(0, 2);
       far = nearby.length > 0;
     }
-    var specialist = phone.filter(function (r) { return r.cm === "yes" && !r.closed && !r.s.viaPhone; }).sort(function (a, b) { return a.s.name < b.s.name ? -1 : 1; });
-    var maybeList = direct.filter(function (r) { return r.cm === "maybe" && nearby.indexOf(r) < 0 && (!place || r.km <= NEAR_KM * 1.5); }).slice(0, 2);
+    var specialist = phone.filter(function (r) { return r.cm === "yes" && !r.closed && !r.s.viaPhone; }).sort(function (a, b) { var na = (a.s.categories || []).length, nb = (b.s.categories || []).length; return na - nb || (a.s.name < b.s.name ? -1 : 1); }); // most specific specialist first
+    var maybeList = direct.filter(function (r) { return r.cm === "maybe" && nearby.indexOf(r) < 0 && (!place || r.km <= NEAR_KM * 1.5); }).slice(0, 2)
+      .concat(directCheck.filter(function (r) { return !place || r.km <= NEAR_KM; }).sort(function (a, b) { return (a.km || 0) - (b.km || 0); }).slice(0, 2));
     var closedList = local.filter(function (r) { return r.closed && (!place || r.km <= NEAR_KM * 2); }).concat(phone.filter(function (r) { return r.closed; }));
     var referral = local.filter(function (r) { return !r.closed && r.s.access === "referral" && r.cm !== "maybe" && (place ? r.km <= NEAR_KM : true); }).slice(0, 1);
     return { place: place, cat: cat, far: far, nearby: nearby, specialist: specialist, maybe: maybeList, closed: closedList, referral: referral };
@@ -308,7 +354,7 @@
     else if (r.cm === "maybe") L.push(t("why_maybe", { problem: pn }));
     else L.push(t("why_general"));
     if (s.statewide) L.push(t("why_statewide"));
-    else if (r.km != null && state.place) L.push(t("why_distance", { km: nf(r.km, { maximumFractionDigits: 1, minimumFractionDigits: r.km < 10 ? 1 : 0 }), place: state.place.label }));
+    else if (r.km != null && state.place) L.push(t("why_distance", { km: nf(kmRound(r.km)), place: state.place.label }));
     if (s.audience && userFit(s)) L.push(t("why_audience", { who: t("fit_" + s.audience) }));
     if (s.lgas && r.lg.hit) L.push(t("why_catchment", { lga: s.lgas.map(lgaName).join(", ") }));
     return '<ul class="why">' + L.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
@@ -323,7 +369,15 @@
     var out = [];
     (s.badges || []).forEach(function (b) {
       if (b === "wheelchair") return;
-      out.push('<li><a class="badge' + (b === "free" ? " free" : "") + '" href="' + esc(s.scopeUrl || s.sourceUrl || s.url) + '" rel="noopener" target="_blank" title="' + esc(t("badge_source")) + '">' + esc(t("b_" + b)) + "</a></li>");
+      var label = t("b_" + b);
+      if (b === "after_hours" || b === "night") {
+        var late = null;
+        (s.hours || []).forEach(function (h) { if (toMin(h.c) > 18 * 60 && (!late || toMin(h.c) > toMin(late.c))) late = h; });
+        if (b === "night" && s.night) label = t("b_night_at", { when: s.night });
+        else if (late) label = t("b_late_day", { day: hoursDays(late.d), time: timeText(late.c) });
+        else return; // never show a vague "open late" badge without a day and time
+      }
+      out.push('<li><a class="badge' + (b === "free" ? " free" : "") + '" href="' + esc(s.scopeUrl || s.sourceUrl || s.url) + '" rel="noopener" target="_blank" title="' + esc(t("badge_source")) + '">' + esc(label) + "</a></li>");
     });
     if (s.wheelchair && (s.badges || []).indexOf("wheelchair") < 0) out.push('<li><a class="badge" href="' + esc(s.sourceUrl || s.url) + '" rel="noopener" target="_blank">' + esc(t("b_wheelchair")) + "</a></li>");
     if (s.nrs && (s.badges || []).indexOf("nrs") < 0) out.push('<li><span class="badge">' + esc(t("b_nrs")) + "</span></li>");
@@ -347,9 +401,9 @@
   }
   function expectBlock(s) {
     var L = [];
-    (s.expect || []).forEach(function (c) { if (c === "x_wait") return; L.push(t(c)); });
+    (s.expect || []).forEach(function (c) { if (c === "x_wait" || (c === "x_book_two_weeks" && s.wait)) return; L.push(t(c)); });
     if (s.wait) L.push(waitText(s.wait));
-    if (s.bestTimes) L.push(t("bt_new_appts", { v: s.bestTimes.map(function (b) { return dayName(b.d) + " " + timeText(b.t); }).join(", ") }));
+    if (s.bestTimes) L.push(t("bt_new_appts_dated", { v: s.bestTimes.map(function (b) { return dayName(b.d) + " " + timeText(b.t); }).join(", "), date: dateLabel(s.verifiedOn) }));
     if (s.dutyNote) L.push(t(s.dutyNote));
     if (!L.length) L.push(t("expect_default"));
     return '<div class="next"><strong>' + esc(t("expect_title")) + '</strong><ul class="lines">' + L.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
@@ -359,26 +413,34 @@
     if (!L.length) return "";
     return '<p class="small muted">' + esc(t("n_label_not_for", { v: L.join(", ") })) + "</p>";
   }
+  var REPORT_EMAIL = "hsgk0nry@mail.grokbot.com";
+  function mailtoReport(id, field) {
+    // Only the service id (and optionally the field) goes in the mail. No case text is ever added by the site.
+    var subject = "Mistake report: " + id + (field ? " (" + field + ")" : "");
+    var body = "Service ID: " + id + (field ? "\nField: " + field : "") + "\n\n(Please write only about the service. Do not write your own story or personal details.)";
+    return "mailto:" + REPORT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  }
   function reportLinks(s) {
     var fields = [["phone", "wrong_phone"], ["address", "wrong_address"], ["hours", "wrong_hours"], ["closed", "wrong_closed"], ["notmatch", "wrong_notmatch"], ["other", "wrong_other"]];
-    return '<details class="report"><summary>' + esc(t("wrong_info")) + '</summary><p class="small muted">' + esc(t("wrong_note")) + "</p>" + fields.map(function (f) {
-      var url = REPO + "/issues/new?labels=wrong-info&title=" + encodeURIComponent("Wrong info: " + s.id + " (" + f[0] + ")") + "&body=" + encodeURIComponent("Service: " + s.id + "\nField: " + f[0] + "\n\n(Please do not write any personal details or your story.)");
-      return '<a href="' + esc(url) + '" rel="noopener" target="_blank">' + esc(t(f[1])) + "</a>";
-    }).join("") + "</details>";
+    var gh = REPO + "/issues/new?labels=wrong-info&title=" + encodeURIComponent("Wrong info: " + s.id) + "&body=" + encodeURIComponent("Service: " + s.id + "\n\n(Please do not write any personal details or your story.)");
+    return '<details class="report"><summary>' + esc(t("wrong_info")) + '</summary><p class="small muted">' + esc(t("wrong_note_mail")) + "</p>" + fields.map(function (f) {
+      return '<a href="' + esc(mailtoReport(s.id, f[0])) + '">' + esc(t(f[1])) + "</a>";
+    }).join("") + '<p class="small"><a href="' + esc(gh) + '" rel="noopener" target="_blank">' + esc(t("report_github")) + "</a></p></details>";
   }
   function serviceCard(r, opts) {
     opts = opts || {};
     var s = r.s;
     var call = s.noDirectCall || s.viaPhone ? { number: "1300 792 387", tel: "1300792387", via: true } : { number: s.phones[0].number, tel: s.phones[0].tel };
-    var kmTxt = r.km != null && !s.statewide ? nf(r.km, { maximumFractionDigits: 1, minimumFractionDigits: r.km < 10 ? 1 : 0 }) + " " + t("unit_km") : "";
+    var kmTxt = r.km != null && !s.statewide ? kmText(r.km) : "";
     var h = '<article class="service' + (opts.best ? " best" : "") + (r.closed ? " dim" : "") + '" data-id="' + esc(s.id) + '">';
     h += "<h3>" + esc(s.name) + "</h3>";
-    h += '<p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 " + esc(s.suburb) + (kmTxt ? " · " + esc(kmTxt) : "")) + " " + statusChip(s.hours) + "</p>";
+    h += '<p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 <bdi>" + esc(s.suburb) + "</bdi>" + (kmTxt ? ' · <bdi class="km">' + esc(kmTxt) + "</bdi>" : "")) + " " + statusChip(s.hours) + "</p>";
     if (r.closed) h += '<p class="warn">' + esc(t("closed_until", { date: dateLabel(s.closedUntil) })) + "</p>";
     if (s.addressConflict) h += '<p class="warn">' + esc(t("addr_conflict")) + "</p>";
     var mapped = (s.categories && s.categories.length) || (s.categoriesMaybe && s.categoriesMaybe.length);
     if (s.scopeUnverified && !mapped) h += '<p class="warn">' + esc(t("scope_unverified")) + "</p>";
     h += whyLines(r);
+    if (r.others && r.others.length) h += '<p class="small others">' + esc(t("other_offices", { list: r.others.map(function (o) { return o.s.suburb + (o.km != null ? " (" + kmText(o.km) + ")" : ""); }).join(", ") })) + "</p>";
     if (r.lg.check && s.lgas) h += '<p class="warn">' + esc(t("catchment_check", { v: s.lgas.map(lgaName).join(", ") })) + "</p>";
     if (s.noDirectCall) h += '<p class="warn">' + esc(t("e_referral_only")) + "</p>";
     if (s.access === "form" && s.accessUrl && !s.noDirectCall) {
@@ -409,7 +471,7 @@
     var en = ["Hello. I need free legal help.", "My problem is about: " + I18N.strings.en["cat_name_" + cat] + ".", state.place ? "I live in " + state.place.label + "." : ""];
     var mine = [t("say_line1"), t("say_line2", { problem: t("cat_name_" + cat) }), state.place ? t("say_line3", { place: state.place.label }) : ""];
     var interp = state.fit.interpreter;
-    if (interp) { var ln = langMeta(state.lang); en.push("I need an interpreter. My language is " + ln.label + "."); mine.push(t("say_line4_interp", { language: ln.native })); }
+    if (interp && state.lang !== "en") { var ln = langMeta(state.lang); en.push("I need an interpreter. My language is " + ln.label + "."); mine.push(t("say_line4_interp", { language: ln.native })); }
     var h = '<div class="card"><h2>' + esc(t("say_title")) + '</h2><div class="script"><p class="small muted">' + esc(t("say_line_english")) + '</p>' + en.filter(Boolean).map(function (x) { return '<p class="en" lang="en" dir="ltr">' + esc(x) + "</p>"; }).join("");
     if (state.lang !== "en") h += '<p class="small muted">' + esc(t("say_line_yours")) + "</p>" + mine.filter(Boolean).map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("");
     return h + "</div></div>";
@@ -417,7 +479,7 @@
   function privateBlock(prominent) {
     var cat = state.cat || "unsure";
     var area = I18N.strings.en["cat_name_" + cat];
-    var h = '<section class="card" id="private-lawyers"><h2>' + esc(t("private_title")) + "</h2>";
+    var h = '<section class="card" id="private-lawyers"><h2>' + esc(t("private_title")) + "</h2>" + (prominent ? '<p class="small muted">' + esc(t("private_after_free")) + "</p>" : "");
     if (cat === "wills") h += "<p>" + esc(t("wills_info")) + "</p>";
     if (cat === "injury") h += "<p>" + esc(t("injury_info")) + "</p>";
     h += "<p>" + esc(t("private_body")) + "</p>";
@@ -467,9 +529,9 @@
     var R = buildResults(), h = "";
     var pnName = t("cat_name_" + R.cat);
     h += '<div class="card"><p class="small muted">' + esc(t("cat_selected", { problem: t("cat_" + R.cat) })) + (R.place ? " · " + esc(t("place_using", { place: R.place.label })) : "") + "</p>";
-    h += '<div class="choices"><button type="button" class="secondary" id="r-change"><span aria-hidden="true">←</span> ' + esc(t("change")) + '</button>';
-    if (window.speechSynthesis && window.SpeechSynthesisUtterance) h += '<button type="button" id="r-listen"><span class="ico" aria-hidden="true">🔊</span> <span>' + esc(t("listen")) + "</span></button>";
-    h += "</div></div>";
+    h += '<div class="choices"><button type="button" class="secondary" id="r-change"><span class="arrow" aria-hidden="true">←</span> ' + esc(t("change")) + '</button>';
+    h += '<button type="button" id="r-listen" aria-pressed="false"><span class="ico" aria-hidden="true">🔊</span> <span>' + esc(t("listen")) + "</span></button>";
+    h += '</div><p class="small listen-msg" id="listen-msg" role="status" hidden></p></div>';
     if (R.place && R.place.suburbs && R.place.suburbs.length > 1) {
       var subs = R.place.suburbs, chosen = R.place.suburbChosen || R.place.autoSuburb;
       var prompt = chosen ? t("place_pick_change", { place: R.place.label }) : t("place_pick_searched", { place: R.place.label });
@@ -478,7 +540,8 @@
       h += '<div class="choices">' + subs.slice(0, 30).map(function (s, i) {
         var on = chosen && R.place.label.indexOf(s.name) === 0;
         return '<button type="button" class="secondary' + (on ? " on" : "") + '" data-sub="' + i + '" aria-pressed="' + (on ? "true" : "false") + '">' + esc(s.name + (s.postcode ? " " + s.postcode : "")) + "</button>";
-      }).join("") + '<button type="button" class="secondary" id="sub-none">' + esc(t("place_pick_none")) + "</button></div></div>";
+      }).join("") + '<button type="button" class="secondary" id="sub-none" aria-expanded="false" aria-controls="sub-manual">' + esc(t("place_pick_none")) + "</button></div>"
+        + '<div id="sub-manual" hidden><p>' + esc(t("place_manual_hint")) + '</p><label for="sub-input">' + esc(t("place_manual_title")) + '</label><input id="sub-input" type="text" autocomplete="off" inputmode="text" maxlength="40"><div class="choices"><button type="button" class="primary" id="sub-use">' + esc(t("place_manual_btn")) + '</button><button type="button" class="secondary" id="sub-keep">' + esc(t("place_manual_keep")) + '</button></div><p id="sub-msg" class="warn" role="status" hidden></p></div></div>';
     }
     if (R.place && R.place.accuracyNote) h += '<p class="small muted">' + esc(R.place.accuracyNote) + "</p>";
     h += '<section id="results-top">';
@@ -490,10 +553,9 @@
     var other = R.specialist.filter(function (r) { return aud.indexOf(r) < 0; });
     aud.forEach(add);
     if (R.cat === "wills" || R.cat === "injury") { R.nearby.forEach(add); other.forEach(add); }
-    else if (R.far) { R.nearby.forEach(add); other.forEach(add); }
+    else if (R.far) { other.forEach(add); R.nearby.forEach(add); }
     else { add(R.nearby[0]); add(other[0]); R.nearby.slice(1).forEach(add); other.slice(1).forEach(add); }
     var priv = (R.cat === "wills" || R.cat === "injury" || state.fit.can_pay);
-    if (priv) h += privateBlock(true);
     var shown = list.slice(0, 3);
     shown.forEach(function (x, i) { h += serviceCard(x.r, { best: i === 0 && !priv }); });
     var synthetic = !shown.length && !priv;
@@ -504,6 +566,7 @@
     if (shown.length && R.far) h += '<p class="warn">' + esc(t("far_note")) + "</p>";
     // always-visible VLA phone fallback
     if (!synthetic) h += '<section class="card"><h2>' + esc(t("fallback_title")) + "</h2><p>" + esc(t("fallback_body")) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { label: t("call_now") }) + '<p class="small muted">' + esc(t("urgent_after_hours")) + " " + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p></section>";
+    if (priv) h += privateBlock(true); // free services (and the free Legal Help phone line) first, paid information after them
     h += "</section>";
     var more = R.maybe.concat(R.referral);
     if (more.length) { h += "<h2>" + esc(t("also_title")) + "</h2>"; more.forEach(function (r) { h += serviceCard(r); }); }
@@ -522,15 +585,36 @@
       qsa("[data-sub]", $("suburb-refine")).forEach(function (b) {
         b.onclick = function () { var s = list[+b.getAttribute("data-sub")]; usePlace(placeFromSuburb(s, base)); };
       });
-      if ($("sub-none")) $("sub-none").onclick = function () {
-        usePlace({ kind: "postcode", label: base.postcode || base.label, postcode: base.postcode, lat: base.centroidLat != null ? base.centroidLat : base.lat, lng: base.centroidLng != null ? base.centroidLng : base.lng, lgas: base.lgas, suburbs: list, suburbChosen: false, spreadKm: base.spreadKm });
+      var keepPostcode = function () {
+        usePlace({ kind: "postcode", name: null, label: base.postcode || base.label, postcode: base.postcode, lat: base.centroidLat != null ? base.centroidLat : base.lat, lng: base.centroidLng != null ? base.centroidLng : base.lng, lgas: base.lgas, suburbs: list, suburbChosen: false, spreadKm: base.spreadKm });
       };
+      if ($("sub-none")) $("sub-none").onclick = function () {
+        var m = $("sub-manual"); m.hidden = !m.hidden; $("sub-none").setAttribute("aria-expanded", m.hidden ? "false" : "true");
+        if (!m.hidden && $("sub-input")) $("sub-input").focus();
+      };
+      if ($("sub-keep")) $("sub-keep").onclick = keepPostcode;
+      if ($("sub-use")) $("sub-use").onclick = function () {
+        var q = norm($("sub-input").value), hits = q ? bySuburb[q] : null, msg = $("sub-msg");
+        if (!hits) { msg.textContent = t("place_manual_notfound"); msg.hidden = false; return; }
+        var best = hits.filter(function (r) { return r[0] === base.postcode; })[0] || hits.filter(function (r) { return r[4] === 0; })[0] || hits[0];
+        usePlace(placeFromSuburb({ name: best[1], postcode: best[0], lat: best[2], lng: best[3], lga: best[5] }, base));
+      };
+      if ($("sub-input")) $("sub-input").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("sub-use").click(); } });
     }
     var lb = $("r-listen"); if (lb) lb.onclick = toggleSpeech;
     window.__lastResults = { nearby: R.nearby.map(function (r) { return r.s.id; }), shown: shown.map(function (x) { return x.r.s.id; }), specialist: R.specialist.map(function (r) { return r.s.id; }) };
   }
 
-  function restart() { state.cat = null; state.place = null; state.urgent = null; state.fit = {}; $("place-input").value = ""; $("suburb-pick").hidden = true; $("place-note").hidden = true; $("urgent-result").innerHTML = ""; show("step-urgent"); }
+  function restart() {
+    state.cat = null; state.place = null; state.urgent = null; state.fit = {};
+    $("place-input").value = ""; validatePostcodeTyped(""); $("place-suggest").hidden = true; $("place-suggest").innerHTML = "";
+    $("suburb-pick").hidden = true; $("suburb-pick").innerHTML = "";
+    $("place-note").hidden = true; $("urgent-result").innerHTML = ""; $("results").innerHTML = "";
+    qsa("[data-fit]").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+    if ($("all-q")) { $("all-q").value = ""; $("all-topic").value = "any"; $("all-area").value = "any"; }
+    stopSpeech && stopSpeech();
+    show("step-urgent");
+  }
 
   /* ---------- urgent ---------- */
   function showUrgent(kind) {
@@ -538,14 +622,20 @@
     var el = $("urgent-result"), h = "";
     if (kind === "danger") {
       h += '<div class="danger-box"><h2>' + esc(t("urgent_danger_title")) + "</h2><p><strong>" + esc(t("call_000_name")) + "</strong></p>" + telBtn("000", "000", { emergency: true, label: t("call_word") }) + "<p></p><p><strong>" + esc(t("safe_steps_name")) + "</strong></p>" + telBtn("1800 015 188", "1800015188", { label: t("call_word") }) + '<p class="small">' + esc(t("safe_steps_hours")) + "</p></div>";
+    } else if (kind === "arrest") {
+      h += '<div class="danger-box" id="custody-panel"><h2>' + esc(t("urgent_arrest_title")) + "</h2><p>" + esc(t("urgent_arrest_body")) + '</p><ul class="lines"><li>' + esc(t("custody_calls")) + "</li><li>" + esc(t("custody_lawyer")) + "</li><li>" + esc(t("custody_interp")) + "</li><li>" + esc(t("custody_first_nations")) + "</li></ul>"
+        + telBtn("1800 064 865", "1800064865", { emergency: true, label: t("custody_call_vals") })
+        + "<p></p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { emergency: true, label: t("call_now") }) + "<p>" + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + '</p><p class="small">' + esc(t("custody_vla_note")) + '</p><p class="small"><a href="https://www.legalaid.vic.gov.au/being-arrested" rel="noopener" target="_blank">' + esc(t("custody_source")) + "</a></p></div>";
+    } else if (kind === "evict") {
+      h += '<div class="danger-box" id="evict-panel"><h2>' + esc(t("urgent_evict_title")) + "</h2><p>" + esc(t("urgent_evict_body")) + "</p>"
+        + '<p class="small">' + esc(t("evict_tv_who")) + "</p>" + telBtn("(03) 9416 2577", "0394162577", { emergency: true, label: t("tenants_private") })
+        + "<p></p>" + telBtn("1800 068 860", "1800068860", { emergency: true, label: t("tenants_social") })
+        + '<p class="small">' + esc(t("evict_vla_who")) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { emergency: true, label: t("call_now") }) + "<p>" + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p>"
+        + (!openStatus([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]).open ? '<p class="warn">' + esc(t("urgent_after_hours")) + "</p>" : "") + "</div>";
     } else {
-      var title = kind === "court" ? "urgent_court_title" : kind === "evict" ? "urgent_evict_title" : "urgent_arrest_title";
-      var body = kind === "court" ? "urgent_court_body" : kind === "evict" ? "urgent_evict_body" : "urgent_arrest_body";
-      h += '<div class="danger-box"><h2>' + esc(t(title)) + "</h2><p>" + esc(t(body)) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { emergency: true, label: t("call_now") }) + "<p>" + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p>";
+      h += '<div class="danger-box"><h2>' + esc(t("urgent_court_title")) + "</h2><p>" + esc(t("urgent_court_body")) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { emergency: true, label: t("call_now") }) + "<p>" + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p>";
       if (!openStatus([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]).open) h += '<p class="warn">' + esc(t("urgent_after_hours")) + "</p>";
-      if (kind === "court") h += '<p class="small">' + esc(t("urgent_court_hint")) + "</p>";
-      if (kind === "evict") h += '<ul class="lines"><li><a href="tel:0394162577">' + esc(t("tenants_private")) + '</a></li><li><a href="tel:1800068860">' + esc(t("tenants_social")) + "</a></li></ul>";
-      h += "</div>";
+      h += '<p class="small">' + esc(t("urgent_court_hint")) + "</p></div>";
     }
     h += '<div class="choices"><button type="button" class="primary" id="urgent-continue">' + esc(t("urgent_continue")) + '</button><button type="button" class="secondary" id="urgent-back">' + esc(t("back")) + "</button></div>";
     h += '<p class="small muted">' + esc(t("tis_body")) + "</p>";
@@ -569,7 +659,7 @@
     return hits.length === 1 ? hits[0] : null;
   }
   function placeFromSuburb(s, base) {
-    return { kind: "suburb", label: s.name + " " + (s.postcode || base.postcode), postcode: s.postcode || base.postcode, lat: s.lat, lng: s.lng, lgas: s.lga ? [s.lga] : (base.lgas || []), suburbs: base.suburbs && base.suburbs.length ? base.suburbs : (base.ambiguous || []), suburbChosen: true, exactSuburb: true };
+    return { kind: "suburb", name: s.name, label: s.name + " " + (s.postcode || base.postcode), postcode: s.postcode || base.postcode, lat: s.lat, lng: s.lng, lgas: s.lga ? [s.lga] : (base.lgas || []), suburbs: base.suburbs && base.suburbs.length ? base.suburbs : (base.ambiguous || []), suburbChosen: true, exactSuburb: true };
   }
   function submitPlace() {
     var res = resolvePlace($("place-input").value);
@@ -600,12 +690,22 @@
       if (!(acc >= 0) || acc > GEO_MAX_ACC_M) { setPlaceNote("loc_inaccurate", { m: nf(acc) }); return; }
       var near = nearestRow(c.latitude, c.longitude);
       var r = near.row;
-      usePlace({ kind: "geo", label: r[1] + " " + r[0], postcode: r[0], lat: c.latitude, lng: c.longitude, lgas: r[5] ? [r[5]] : [], suburbs: [], exactSuburb: true, accuracyM: acc, accuracyNote: t("loc_found", { m: nf(acc) }) });
+      usePlace({ kind: "geo", name: r[1], label: r[1] + " " + r[0], postcode: r[0], lat: c.latitude, lng: c.longitude, lgas: r[5] ? [r[5]] : [], suburbs: [], exactSuburb: true, accuracyM: acc, accuracyNote: t("loc_found", { m: nf(acc) }) });
     }, function () { setPlaceNote("loc_denied"); }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 });
+  }
+  // A complete 4-digit postcode that is not a Victorian postcode switches the button off and says why (no silent default).
+  var placeNoteIsValidation = false;
+  function validatePostcodeTyped(v) {
+    var b = $("place-use"); v = String(v || "").trim();
+    var bad = null;
+    if (/^\d{4}$/.test(v)) { var r = resolvePlace(v); if (r.error) bad = r.error; }
+    if (bad) { b.disabled = true; b.setAttribute("aria-disabled", "true"); setPlaceNote(bad); placeNoteIsValidation = true; }
+    else { b.disabled = false; b.removeAttribute("aria-disabled"); if (placeNoteIsValidation) { setPlaceNote(null); placeNoteIsValidation = false; } }
   }
   function bindPlace() {
     var input = $("place-input"), ul = $("place-suggest");
     input.addEventListener("input", function () {
+      validatePostcodeTyped(input.value);
       var s = suggestions(input.value);
       if (!s.length) { ul.hidden = true; ul.innerHTML = ""; return; }
       ul.innerHTML = s.map(function (x, i) { return '<li><button type="button" data-v="' + esc(x.value) + '">' + esc(x.text) + "</button></li>"; }).join("");
@@ -628,17 +728,71 @@
     qsa("[data-fit]", chips).forEach(function (b) { b.onclick = function () { var k = b.getAttribute("data-fit"); state.fit[k] = !state.fit[k]; b.setAttribute("aria-pressed", state.fit[k] ? "true" : "false"); }; });
   }
 
+  /* ---------- all services (search + filters, not tied to a place) ---------- */
+  function renderAllControls() {
+    var tsel = $("all-topic"), asel = $("all-area"), cur = tsel.value || "any", cura = asel.value || "any";
+    tsel.innerHTML = '<option value="any">' + esc(t("all_topic_any")) + "</option>" + CATS.filter(function (c) { return c[0] !== "unsure"; }).map(function (c) { return '<option value="' + c[0] + '">' + esc(t("cat_" + c[0])) + "</option>"; }).join("");
+    asel.innerHTML = '<option value="any">' + esc(t("all_area_any")) + '</option><option value="statewide">' + esc(t("all_area_statewide")) + '</option><option value="local">' + esc(t("all_area_local")) + "</option>";
+    tsel.value = cur; asel.value = cura;
+  }
+  function allMatches() {
+    var q = norm($("all-q").value), topic = $("all-topic").value, area = $("all-area").value;
+    return SERVICES.filter(function (s) {
+      if (state.hidden[s.id]) return false;
+      if (area === "statewide" && !s.statewide) return false;
+      if (area === "local" && s.statewide) return false;
+      if (topic !== "any") { var cm = catMatch(s, topic); if (!cm || cm === "general") return false; }
+      if (q) {
+        var hay = norm([s.name, s.org, s.suburb, s.postcode, s.address, (s.phones || []).map(function (p) { return p.number; }).join(" "), s.notes].join(" "));
+        return q.split(" ").every(function (w) { return hay.indexOf(w) >= 0; });
+      }
+      return true;
+    }).sort(function (a, b) { return (a.statewide ? 1 : 0) - (b.statewide ? 1 : 0) || (a.name < b.name ? -1 : 1); });
+  }
+  function renderAllList() {
+    var list = allMatches();
+    $("all-count").textContent = t("all_count", { n: nf(list.length) });
+    var seen = {}, out = [];
+    list.forEach(function (s) {
+      var k = s.phones && s.phones[0] && s.phones[0].tel;
+      if (k && !s.statewide && s.org && seen[k + "|" + s.org]) { seen[k + "|" + s.org].others.push(s); return; }
+      var row = { s: s, others: [] }; if (k && !s.statewide && s.org) seen[k + "|" + s.org] = row; out.push(row);
+    });
+    $("all-list").innerHTML = out.length ? out.map(function (row) {
+      var s = row.s, ph = s.phones && s.phones[0];
+      return '<article class="service" data-id="' + esc(s.id) + '"><h3>' + esc(s.name) + '</h3><p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 <bdi>" + esc([s.address, s.suburb, s.postcode].filter(Boolean).join(", ")) + "</bdi>") + " " + statusChip(s.hours) + "</p>"
+        + (row.others.length ? '<p class="small others">' + esc(t("other_offices", { list: row.others.map(function (o) { return o.suburb; }).join(", ") })) + "</p>" : "")
+        + (ph && !s.noDirectCall ? telBtn(ph.number, ph.tel, { label: t("call_word") }) : "")
+        + '<p class="small"><a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(t("website")) + '</a> · <a href="' + esc(s.scopeUrl || s.sourceUrl || s.url) + '" rel="noopener" target="_blank">' + esc(t("scope_page")) + "</a></p></article>";
+    }).join("") : '<p class="warn">' + esc(t("all_none")) + "</p>";
+  }
+  function openAll() { renderAllControls(); renderAllList(); show("step-all"); }
+  function bindAll() {
+    $("see-all").onclick = openAll;
+    $("all-q").addEventListener("input", renderAllList);
+    $("all-topic").addEventListener("change", renderAllList);
+    $("all-area").addEventListener("change", renderAllList);
+  }
+
   /* ---------- speech ---------- */
-  function stopSpeech() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} state.speaking = false; var b = $("r-listen"); if (b) b.lastElementChild.textContent = t("listen"); }
+  function setListenUi(on) {
+    var b = $("r-listen"); if (!b) return;
+    b.lastElementChild.textContent = on ? t("stop_listen") : t("listen");
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    var m = $("listen-msg"); if (m) { if (on) { m.textContent = t("listen_playing"); m.hidden = false; } else if (!m.getAttribute("data-err")) m.hidden = true; }
+  }
+  function stopSpeech() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} state.speaking = false; setListenUi(false); }
   function toggleSpeech() {
+    var m = $("listen-msg");
+    if (!(window.speechSynthesis && window.SpeechSynthesisUtterance)) { if (m) { m.textContent = t("listen_unsupported"); m.setAttribute("data-err", "1"); m.hidden = false; } return; }
     if (state.speaking) { stopSpeech(); return; }
     var src = $("results-top"); if (!src) return;
     var first = src.querySelector(".service") || src;
     var text = (first.innerText || first.textContent || "").replace(/\s+/g, " ").trim();
     var u = new window.SpeechSynthesisUtterance(text);
     u.lang = SPEECH[state.lang] || "en-AU";
-    u.onend = u.onerror = function () { state.speaking = false; var b = $("r-listen"); if (b) b.lastElementChild.textContent = t("listen"); };
-    state.speaking = true; $("r-listen").lastElementChild.textContent = t("stop_listen");
+    u.onend = u.onerror = function () { state.speaking = false; setListenUi(false); };
+    state.speaking = true; setListenUi(true);
     window.speechSynthesis.speak(u);
   }
 
@@ -650,8 +804,8 @@
     var card = $("install-card");
     if (isStandalone()) { card.hidden = true; return; }
     $("install-btn").hidden = !deferredPrompt;
-    $("ios-help").hidden = !isIOS();
-    $("android-help").hidden = isIOS() || !!deferredPrompt;
+    $("ios-help").hidden = false; $("ios-help").open = isIOS();
+    $("android-help").hidden = !!deferredPrompt && !isIOS(); $("android-help").open = !isIOS() && !deferredPrompt;
     card.hidden = false;
   }
   function initInstall() {
@@ -668,9 +822,11 @@
   /* ---------- footer ---------- */
   function renderFooter() {
     var upd = (state.status && state.status.checkedOn) || DATA.verifiedOn;
-    $("foot").innerHTML = "<p>" + esc(t("footer_ranking")) + "</p><p>" + esc(t("footer_affiliate")) + "</p><p>" + esc(t("footer_updated", { date: dateLabel(upd) })) + "</p><p>" + esc(t("footer_not_advice")) + " " + esc(t("footer_privacy")) + '</p><details class="privacy"><summary>' + esc(t("privacy_title")) + "</summary><p>" + esc(t("privacy_body")) + "</p><p>" + esc(t("privacy_location")) + "</p><p>" + esc(t("privacy_feedback")) + '</p></details><p><a href="' + REPO + '/blob/main/sources.md" rel="noopener" target="_blank">' + esc(t("footer_sources")) + '</a> · <a href="' + REPO + '/issues/new?labels=wrong-info&title=' + encodeURIComponent("Site mistake") + '" rel="noopener" target="_blank">' + esc(t("footer_feedback")) + "</a></p>" +
-      (state.hiddenCount ? "<p>" + esc(t("hidden_note", { n: nf(state.hiddenCount) })) + "</p>" : "") +
-      (I18N.coming && I18N.coming.length ? "<p>" + esc(t("langs_coming", { list: I18N.coming.map(function (l) { return l.native || l.label; }).join(", ") })) + "</p>" : "");
+    $("foot").innerHTML = "<p>" + esc(t("footer_operator")) + "</p><p>" + esc(t("footer_ranking")) + "</p><p>" + esc(t("footer_affiliate")) + "</p><p>" + esc(t("footer_updated", { date: dateLabel(upd) })) + " " + esc(t("footer_auto")) + "</p><p>" + esc(t("footer_not_advice")) + " " + esc(t("footer_privacy")) + "</p><p>" + esc(t("footer_mt")) + "</p>"
+      + '<details class="privacy"><summary>' + esc(t("privacy_title")) + "</summary><p>" + esc(t("privacy_body")) + "</p><p>" + esc(t("privacy_location")) + "</p><p>" + esc(t("privacy_feedback")) + "</p></details>"
+      + '<p class="footlinks"><a href="sources.html">' + esc(t("footer_sources")) + '</a> · <a href="about.html">' + esc(t("footer_about")) + '</a> · <a href="privacy.html">' + esc(t("footer_privacy_page")) + '</a></p>'
+      + '<p class="footlinks"><a href="' + esc(mailtoReport("site", null)) + '">' + esc(t("footer_feedback")) + '</a> · <a href="' + REPO + '/issues/new?labels=wrong-info&title=' + encodeURIComponent("Site mistake") + '" rel="noopener" target="_blank">' + esc(t("report_github")) + "</a></p>" +
+      (state.hiddenCount ? "<p>" + esc(t("hidden_note", { n: nf(state.hiddenCount) })) + "</p>" : "");
   }
 
   /* ---------- live status ---------- */
@@ -692,11 +848,23 @@
   }
 
   /* ---------- init ---------- */
+  // Quick exit: open exactly ONE new tab on a neutral site (window.open only; the original tab's history is not touched).
+  // Then clear what is on screen in the original tab. If the browser blocks the new tab, leave in this tab instead.
+  var QUICK_EXIT_URL = "https://www.bom.gov.au/";
+  function quickExit() {
+    var now = Date.now();
+    if (state._qe && now - state._qe < 1500) return;
+    state._qe = now;
+    var w = null;
+    try { w = window.open(QUICK_EXIT_URL, "_blank"); if (w) { try { w.opener = null; } catch (e2) {} } } catch (e) { w = null; } // (the noopener feature would make open() return null even on success)
+    try { restart(); } catch (e) {}
+    if (!w) { try { window.location.replace(QUICK_EXIT_URL); } catch (e) {} }
+  }
   function init() {
     populateLang();
-    $("quick-exit").onclick = function () { try { window.open("https://www.bom.gov.au/", "_blank", "noopener"); } catch (e) {} window.location.replace("https://www.bom.gov.au/"); };
+    $("quick-exit").onclick = quickExit;
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (e.repeat) return; var now = Date.now(); if (state._esc && now - state._esc < 700) $("quick-exit").click(); state._esc = now; } });
-    bindPlace(); renderFitChips();
+    bindPlace(); renderFitChips(); bindAll();
     var lang = pickInitialLang(); $("lang-select").value = lang;
     setLang(lang, true);
     loadStatus(); initInstall();

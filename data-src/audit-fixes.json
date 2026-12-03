@@ -5,7 +5,7 @@
  "GEO imcl-north-melbourne: old suburb-centroid pin was 1.5 km from the street address",
  "GEO smls-narre-warren: old suburb-centroid pin was 1.7 km from the street address",
  "FIX Southside Justice: no direct enquiries; referral from a support worker or via VLA 1300 792 387 only.",
- "GEO allied-ballarat: old suburb-centroid pin was 1.1 km from the street address",
+ "FIX Allied Justice Ballarat: address 5 Chancery Lane (official site); old record said 40 Camp Street.",
  "FIX HRCLS Wodonga: postcode 3689 (PO box code) -> 3690 (street address).",
  "FIX commUnity+: Keilor Downs address was the POSTAL address; official legal office is 30 East Esplanade, St Albans 3021; phone (03) 8592 9077.",
  "GEO communityplus-st-albans: old suburb-centroid pin was 2.2 km from the street address",

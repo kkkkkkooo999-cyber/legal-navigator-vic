@@ -1,6 +1,6 @@
 # Verified official numbers, addresses and URLs
 
-Checked on 3 December 2026 (Asia/Kuala_Lumpur). Only phone numbers and addresses that appeared on these official pages are shown in the tool. Coordinates are suburb or postcode centroids used only to sort “nearby” results; they are not surveyed door positions.
+Checked on 3 December 2026 (Asia/Kuala_Lumpur). Only phone numbers and addresses that appeared on these official pages are shown in the tool. Service locations are street-level map points: each service address was geocoded once, ahead of time, with OpenStreetMap Nominatim (so a service pin is near its street address). The person’s own place is only the middle of their postcode or suburb, so every distance shown is a rough straight-line **estimate** and is rounded (for example “about 5 km”).
 
 The dataset is static and can go stale. The results screen links to the official live finders and shows a last-verified date. Re-check weekly with:
 
@@ -102,12 +102,12 @@ The old check script reported 43 of 47 services as failed. All 43 were false ala
 
 ## Postcode and suburb data (location accuracy)
 
-- File: **Australian Postcodes** by Matthew Proctor, https://github.com/matthewproctor/australianpostcodes (VIC rows, `Lat_precise` / `Long_precise`, which come from ABS data). 3,538 places in 749 postcodes. The repository does not publish a licence file (the licence URL returned 404), so the data is **attributed and the licence is unconfirmed**. If the owner wants to be strict, replace it with the ABS ASGS 2021 postcode (POA) / locality files, which are CC BY 4.0.
-- The plain `lat` / `long` columns in that file are coarse or wrong in places (the Wodonga 3689 PO-box row), so only the `precise` columns are used, and each point must fall inside the Victoria bounding box.
-- One postcode can have many suburbs. The tool asks the person to pick a suburb. If they do not, it uses the middle of the delivery-area suburbs and says distances can be off by up to X km.
+- File: **GeoNames postal codes, Australia** (https://download.geonames.org/export/zip/AU.zip), licence **Creative Commons Attribution 4.0** (credit: GeoNames, www.geonames.org). Victorian rows only (`data-src/geonames-AU-vic.tsv`): 3,537 places in 749 postcodes, with coordinates and council area (LGA). This replaced the earlier Matthew Proctor file on 4 December 2026 because that file had **no published licence**, its precise coordinates came from the Google Maps API, and it contained a joke row (9999 NORTH POLE) that the site accepted as a real postcode.
+- Only real Victorian postcodes (3000–3999, 8000–8999) are kept, with coordinates inside Victoria. Anything else (for example 9999, 2000, 0000, 3999) is refused with a message; the site never defaults to Melbourne CBD.
+- GeoNames sometimes matches a place name to a same-named place elsewhere. 88 localities were more than 40 km from the median of their own postcode. Five were corrected with OpenStreetMap Nominatim results (© OpenStreetMap contributors, ODbL, `data-src/geonames-outlier-fixes.json`); the other 83 use the postcode centre. No other correction is applied.
+- One postcode can have many suburbs. The tool asks the person to pick a suburb, or to type their suburb, or to keep using the postcode only (then it uses the middle of the postcode area and says distances can be off).
 - “Use my location”: the accuracy is shown. If the accuracy is worse than 5 km, or the point is outside Victoria, it is **not used** and the person is asked for a postcode.
-- Council area (LGA) comes from the same file and is one value per suburb. Border suburbs can be wrong. So a “must live in this council” service is kept, with a warning, if it is within 12 km of the person; it is hidden only when the council is known and the service is farther away.
-- Cross-check against Nominatim on a seeded random sample of 60 delivery-area suburbs: result (3 Dec 2026): 60 of 60 found; median 1.3 km, 90th percentile 4.1 km, maximum 10.1 km. Two rural localities were over 5 km (Harston 3616, 5.7 km; Bornes Hill 3379, 10.1 km): OpenStreetMap places those names at a different point than the locality centroid; both are small places and the 12 km catchment buffer covers the difference. Details: `data-src/crosscheck-nominatim.json`.
+- Council area (LGA) is one value per suburb from GeoNames (the council now named Merri-bek is called that). Border suburbs can be wrong. Rules for services that only help people in an area (“must live, work or study in …”): the service is shown as a main result only if the place is in the area; if the place is within 12 km of the area but not in it, the service is moved to “Not sure these match” and is never first; farther away it is hidden. Moonee Valley Legal Service also uses the council’s official suburb list (https://www.vic.gov.au/know-your-council-moonee-valley-city-council).
 - All lookups run in the browser against `data/vic-postcodes.js`. No geocoding service is called while the site is used.
 
 ## Language ranking (recent data, not only the 2021 Census)
@@ -164,7 +164,7 @@ Ranking of the languages offered, by DSS FY2025-26 Victorian settlers whose main
 
 Not offered, and why: **Karen** (529 settlers), **Hazaragi** (no standard written form; Dari is offered), **Tigrinya** (203), **Amharic** (144), **Rohingya** and the Chin languages (very low MT quality). For these, and any other language, the tool shows the free **TIS National 131 450** interpreter line and Victoria Legal Aid’s own translated pages. English is always the original; every other language shows a machine-translation note.
 
-Total languages in the picker = those with a complete (95% or more) machine-translated pack in `data-src/i18n-coverage.json`. Packs are drafted with the Gemini CLI, validated by script (same `{placeholders}`, right script, no markup), and cached by the hash of the English text, so only changed strings are re-translated (`python3 tools/build_i18n.py translate`).
+Total languages in the picker = those with a complete (95% or more) machine-translated pack in `data-src/i18n-coverage.json`. Packs are drafted by a machine-translation model (no person reviews them), validated by script (same `{placeholders}`, right script, no markup), and cached by the hash of the English text, so only changed strings are re-translated (`python3 tools/build_i18n.py translate`).
 
 
 ## Westjustice (added 3 December 2026, Asia/Kuala_Lumpur)
@@ -220,3 +220,17 @@ The postcode or suburb, the problem chosen, and (if used) the device location ar
 
 ## Languages shipped in this build
 English plus 37 machine-translated interfaces (308 UI keys, ship threshold 95% coverage). Shipped: zh-Hans, zh-Hant, vi, el, pa, it, ar, hi, si, es, ur, tr, ta, mk, fil, ko, ja, ne, gu, te, ml, id, th, fa, prs, ps, bn, mr, km, my, so, pt, fr, ru, hr, de, sw. Serbian (sr) is not shipped yet (about 77% coverage); the picker lists it under “more languages are coming”, and the page falls back to English plus TIS National 131 450. Machine-translation note is shown on every non-English language.
+
+
+## Added and corrected on 4 December 2026 (owner desktop test)
+
+- **Allied Justice (Ballarat)**: official address is 5 Chancery Lane, Ballarat VIC 3350 (not 40 Camp Street). Phone (03) 5331 5999 and 1800 466 488, Monday to Friday 9am–5pm, serving the Central Highlands and Wimmera. Its “What we do” page lists family violence, family law and renting/tenancy; its “What we don’t do” page lists crime, debt and employment, so only family and housing are mapped. Source: https://www.alliedjustice.org.au/what-we-do
+- **Westjustice**: eligibility is for people in the western suburbs; we read this as the councils Maribyrnong, Brimbank, Wyndham, Hobsons Bay and Melton (**our reading; unconfirmed**). Hours Monday–Friday 9am–1pm and 2pm–5pm (closed 1–2pm); the phone is answered 9:30am–1pm and 2pm–4:30pm. Housing and money are mapped; work and family are “maybe”. The phone number is not on the public page the automatic check can read (the page is built by script), so the check flags it.
+- **Tenants Victoria** added (it had been left out earlier). Renter Support Line (03) 9416 2577 and Social Housing and Rooming House Priority Line 1800 068 860, weekdays 9:30am–12:30pm and 2:30pm–4:30pm, Tuesdays until 6:30pm. Source: https://tenantsvic.org.au/contact-us/ and https://tenantsvic.org.au/eligibility/
+- **Gippsland CLS** now only helps people in Gippsland (its site: “all areas of Gippsland”); it was ranking for Melbourne.
+- **Hume Riverina CLS**: street address Level 1, 9 Stanley Street, Wodonga **3690**; the earlier note that said 3689 was removed.
+- **commUnity+ Legal (St Albans)**: (03) 8592 9077 and 1800 266 675; the (03) 8312 2020 number in an old note was removed. https://www.comm-unityplus.org.au/home/legal-services/contact-legal/
+- **Help Before Court** needs a court date 14 days or more away: confirmed on https://www.legalaid.vic.gov.au/help-before-court-criminal-charges and /speak-to-us.
+- **LIV referral service**: up to 3 referral letters; each gives a free consultation of up to 30 minutes in which no legal advice is offered; any advice or work after that is at standard fees; show the letter. Phone (03) 9607 9550, 9am–12:30pm and 1:30pm–4pm on business days. https://www.liv.asn.au/referral
+- **Police custody** panel: two phone calls (lawyer and friend/relative) with a private space, a qualified interpreter paid by police, police must tell VALS (24-hour custody service). https://www.legalaid.vic.gov.au/being-arrested and https://www.vals.org.au/community-justice-programs/custody-notification-officers/
+- **Fair Work** link used on the site: https://www.fwc.gov.au/timeframe-lodgment (21 days for a dismissal dispute). It opens in a browser; the Fair Work Commission blocks command-line fetches with HTTP 403.

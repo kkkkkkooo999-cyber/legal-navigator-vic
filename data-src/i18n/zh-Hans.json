@@ -80,8 +80,8 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "此邮编涵盖多个郊区。请选择你的郊区以获取更准确的距离：",
-"h": "250082f685"
+"v": "这个邮编对应多个地区。请点击您的具体地区，这样距离会更准。",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "这里没有我的郊区",
@@ -1230,5 +1230,61 @@
 "legal_help_label": {
 "v": "Victoria Legal Aid 的 Legal Help",
 "h": "e0907d059e"
+},
+"langs_coming": {
+"v": "更多语言即将推出: {list}。现在请使用英语，或者拨打 TIS National 131 450 请翻译帮忙。",
+"h": "b4161ae50d"
+},
+"place_pick_searched": {
+"v": "我们正在搜索 {place}。如果您想要更准的距离，请点击下面的具体地区。",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "正在显示 {place} 的结果。点击其他地区可以更改。",
+"h": "b35555c692"
+},
+"unit_km": {
+"v": "公里",
+"h": "08ec69f5be"
+},
+"dur_2_weeks": {
+"v": "2 周",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 周",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 个工作日",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 天",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "输入您的地区",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "找不到您的地区？请在下面输入。您也可以只用邮编。我们会按邮编区域的中心来算。",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "使用这个地区",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "只用邮编",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "在维多利亚州找不到这个地区。请检查拼写，或者只用邮编。",
+"h": "a1a36097f9"
+},
+"h_westjustice_phone": {
+"v": "工作日请在 9:30am–1:00pm 和 2:00pm–4:30pm 之间打电话。",
+"h": "16e157672f"
 }
 }

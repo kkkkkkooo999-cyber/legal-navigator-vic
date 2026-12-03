@@ -29,10 +29,6 @@
       "reason": "The official website returned HTTP 500 in this check, so address and phone were not verified and are not displayed."
     },
     {
-      "name": "Tenants Victoria",
-      "reason": "A clear public intake phone and street address could not be verified on the official pages fetched in this check, so it is not displayed."
-    },
-    {
       "name": "inTouch Women’s Legal Centre",
       "reason": "The official website returned HTTP 520 in this check, so it is not displayed."
     },
@@ -2073,6 +2069,43 @@
       "postcode": "3030",
       "lat": -37.9003071,
       "lng": 144.6625438
+    },
+    {
+      "id": "tenants-victoria",
+      "name": "Tenants Victoria",
+      "org": "Tenants Victoria",
+      "kind": "specialist",
+      "statewide": true,
+      "address": null,
+      "suburb": null,
+      "postcode": null,
+      "state": "VIC",
+      "lat": null,
+      "lng": null,
+      "coordSource": null,
+      "phones": [
+        {
+          "label": "Renter Support Line (all Victorian renters)",
+          "number": "(03) 9416 2577",
+          "tel": "0394162577"
+        },
+        {
+          "label": "Social Housing and Rooming House Priority Line",
+          "number": "1800 068 860",
+          "tel": "1800068860"
+        }
+      ],
+      "url": "https://tenantsvic.org.au/contact-us/",
+      "sourceUrl": "https://tenantsvic.org.au/contact-us/",
+      "categories": [
+        "housing"
+      ],
+      "catchmentPostcodes": null,
+      "audience": null,
+      "notes": "Free community legal centre for renters in private rentals, public and community housing, rooming houses and caravan parks. Free legal information for all renters; legal advice (a 30-minute phone appointment) if eligible, after the help line assesses the situation. Waiting time can be more than 30 minutes.",
+      "hours": "9:30am–12:30pm and 2:30pm–4:30pm, Monday to Friday. Tuesdays open until 6:30pm.",
+      "verified": true,
+      "verifiedOn": "2026-12-03"
     }
   ]
 }

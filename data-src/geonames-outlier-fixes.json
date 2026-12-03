@@ -1,0 +1,638 @@
+{
+ "3691|Coral Bank": {
+  "median": [
+   -36.238,
+   147.0373
+  ],
+  "osm": null
+ },
+ "3691|Thologolong": {
+  "median": [
+   -36.238,
+   147.0373
+  ],
+  "osm": null
+ },
+ "3691|Berringama": {
+  "median": [
+   -36.238,
+   147.0373
+  ],
+  "osm": null
+ },
+ "3691|Lucyvale": {
+  "median": [
+   -36.238,
+   147.0373
+  ],
+  "osm": null
+ },
+ "3691|Mount Alfred": {
+  "median": [
+   -36.238,
+   147.0373
+  ],
+  "osm": null
+ },
+ "3351|Streatham": {
+  "median": [
+   -37.6747,
+   143.6283
+  ],
+  "osm": null
+ },
+ "3351|Lake Bolac": {
+  "median": [
+   -37.6747,
+   143.6283
+  ],
+  "osm": null
+ },
+ "3351|Mininera": {
+  "median": [
+   -37.6747,
+   143.6283
+  ],
+  "osm": null
+ },
+ "3351|Nerrin Nerrin": {
+  "median": [
+   -37.6747,
+   143.6283
+  ],
+  "osm": null
+ },
+ "3351|Westmere": {
+  "median": [
+   -37.6747,
+   143.6283
+  ],
+  "osm": null
+ },
+ "3381|Bellfield": {
+  "median": [
+   -37.0167,
+   142.8
+  ],
+  "osm": [
+   -37.2264815,
+   142.4843201,
+   "Bellfield, Victoria, Australia"
+  ]
+ },
+ "3381|Rostron": {
+  "median": [
+   -37.0167,
+   142.8
+  ],
+  "osm": null
+ },
+ "3352|Werneth": {
+  "median": [
+   -37.5276,
+   143.84615000000002
+  ],
+  "osm": null
+ },
+ "3352|Lamplough": {
+  "median": [
+   -37.5276,
+   143.84615000000002
+  ],
+  "osm": null
+ },
+ "3352|Lexton": {
+  "median": [
+   -37.5276,
+   143.84615000000002
+  ],
+  "osm": null
+ },
+ "3825|Aberfeldy": {
+  "median": [
+   -38.0569,
+   146.263
+  ],
+  "osm": null
+ },
+ "3825|Thomson": {
+  "median": [
+   -38.0569,
+   146.263
+  ],
+  "osm": [
+   -37.7637415,
+   146.3358934,
+   "Thomson, Victoria, Australia"
+  ]
+ },
+ "3875|Ryans": {
+  "median": [
+   -37.7731,
+   147.5434
+  ],
+  "osm": [
+   -37.552031,
+   147.4701754,
+   "Ryans, Victoria, Australia"
+  ]
+ },
+ "3478|Percydale": {
+  "median": [
+   -36.649100000000004,
+   143.2134
+  ],
+  "osm": null
+ },
+ "3478|Tanwood": {
+  "median": [
+   -36.649100000000004,
+   143.2134
+  ],
+  "osm": null
+ },
+ "3478|Warrenmang": {
+  "median": [
+   -36.649100000000004,
+   143.2134
+  ],
+  "osm": null
+ },
+ "3480|Lake Buloke": {
+  "median": [
+   -36.35,
+   142.8932
+  ],
+  "osm": null
+ },
+ "3531|Springfield": {
+  "median": [
+   -35.6391,
+   142.9798
+  ],
+  "osm": null
+ },
+ "3551|Cornella": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Tarnagulla": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Waanyarra": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Painswick": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Murphys Creek": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Llanelly": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Arnold": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3551|Arnold West": {
+  "median": [
+   -36.764,
+   144.3215
+  ],
+  "osm": null
+ },
+ "3221|Wye River": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3221|Wongarra": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3221|Grey River": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3221|Kennett River": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3221|Separation Creek": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3221|Sugarloaf": {
+  "median": [
+   -38.1658,
+   144.25
+  ],
+  "osm": null
+ },
+ "3862|Wongungarra": {
+  "median": [
+   -37.783,
+   147.2266
+  ],
+  "osm": null
+ },
+ "3862|Crooked River": {
+  "median": [
+   -37.783,
+   147.2266
+  ],
+  "osm": null
+ },
+ "3885|Mossiface": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3885|Bruthen": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3885|Wulgulmerang": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3885|Wiseleigh": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3885|Tambo Upper": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3885|Suggan Buggan": {
+  "median": [
+   -37.3989,
+   148.1737
+  ],
+  "osm": null
+ },
+ "3888|Tubbut": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Tostaree": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Delegate River": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Deddick Valley": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Cape Conran": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Bendoc": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Dellicknora": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Delegate River East": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3888|Omeo Valley": {
+  "median": [
+   -37.4468,
+   148.4846
+  ],
+  "osm": null
+ },
+ "3895|Reedy Creek": {
+  "median": [
+   -37.3076,
+   147.8331
+  ],
+  "osm": null
+ },
+ "3301|Broadwater": {
+  "median": [
+   -37.7534,
+   142.0671
+  ],
+  "osm": null
+ },
+ "3304|Bessiebelle": {
+  "median": [
+   -38.008849999999995,
+   141.5124
+  ],
+  "osm": null
+ },
+ "3312|Poolaijelo": {
+  "median": [
+   -37.51135,
+   141.35739999999998
+  ],
+  "osm": null
+ },
+ "3401|Murra Warra": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Kanagulk": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Blackheath": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Zumsteins": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Rocklands": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Douglas": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Karnak": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Miga Lake": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Wombelano": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Gymbowen": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3401|Nurcoung": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": [
+   -36.6588065,
+   141.6925354,
+   "Nurcoung, Victoria, 3401, Australia"
+  ]
+ },
+ "3401|Wallup": {
+  "median": [
+   -36.8083,
+   142.0976
+  ],
+  "osm": null
+ },
+ "3723|Woods Point": {
+  "median": [
+   -37.16955,
+   146.1682
+  ],
+  "osm": null
+ },
+ "3723|Matlock": {
+  "median": [
+   -37.16955,
+   146.1682
+  ],
+  "osm": null
+ },
+ "3490|Big Desert": {
+  "median": [
+   -35.16455,
+   141.77165
+  ],
+  "osm": null
+ },
+ "3490|Kulwin": {
+  "median": [
+   -35.16455,
+   141.77165
+  ],
+  "osm": null
+ },
+ "3490|Mittyack": {
+  "median": [
+   -35.16455,
+   141.77165
+  ],
+  "osm": null
+ },
+ "3490|Murray-Sunset": {
+  "median": [
+   -35.16455,
+   141.77165
+  ],
+  "osm": null
+ },
+ "3490|Ouyen": {
+  "median": [
+   -35.16455,
+   141.77165
+  ],
+  "osm": null
+ },
+ "3496|Red Cliffs": {
+  "median": [
+   -34.290800000000004,
+   141.6131
+  ],
+  "osm": null
+ },
+ "3496|Lindsay Point": {
+  "median": [
+   -34.290800000000004,
+   141.6131
+  ],
+  "osm": null
+ },
+ "3496|Cardross": {
+  "median": [
+   -34.290800000000004,
+   141.6131
+  ],
+  "osm": null
+ },
+ "3314|Grampians": {
+  "median": [
+   -37.367000000000004,
+   142.1409
+  ],
+  "osm": [
+   -37.3732495,
+   142.2788917,
+   "Grampians, Victoria, Australia"
+  ]
+ },
+ "3960|Tidal River": {
+  "median": [
+   -38.63265,
+   146.2531
+  ],
+  "osm": null
+ },
+ "3971|Baromi": {
+  "median": [
+   -38.56255,
+   146.63475
+  ],
+  "osm": null
+ },
+ "3678|Cheshunt": {
+  "median": [
+   -36.4106,
+   146.3866
+  ],
+  "osm": null
+ },
+ "3678|Rose River": {
+  "median": [
+   -36.4106,
+   146.3866
+  ],
+  "osm": null
+ },
+ "3678|Whitlands": {
+  "median": [
+   -36.4106,
+   146.3866
+  ],
+  "osm": null
+ },
+ "3851|Loch Sport": {
+  "median": [
+   -38.1792,
+   147.1543
+  ],
+  "osm": null
+ },
+ "3858|Licola North": {
+  "median": [
+   -37.9294,
+   146.737
+  ],
+  "osm": null
+ }
+}
