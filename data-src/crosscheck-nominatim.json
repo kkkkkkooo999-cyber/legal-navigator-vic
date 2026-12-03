@@ -1,0 +1,20 @@
+{
+ "sample": 60,
+ "found": 60,
+ "median_km": 1.3,
+ "p90_km": 4.12,
+ "max_km": 10.13,
+ "over_5km": [
+  {
+   "postcode": "3616",
+   "name": "Harston",
+   "km": 5.74
+  },
+  {
+   "postcode": "3379",
+   "name": "Bornes Hill",
+   "km": 10.13
+  }
+ ],
+ "not_found": []
+}

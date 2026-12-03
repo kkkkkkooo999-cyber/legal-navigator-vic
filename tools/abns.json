@@ -1,0 +1,112 @@
+{
+ "ARC Justice": {
+  "abn": "23 082 541 240",
+  "name": "ARC Justice",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Barwon Community Legal Service": {
+  "abn": "75 659 039 490",
+  "name": "BARWON COMMUNITY LEGAL SERVICE INC",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Djirra": {
+  "abn": "47 125 370 108",
+  "name": "Djirra",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Fitzroy Legal Service": {
+  "abn": "13 421 440 211",
+  "name": "FITZROY LEGAL SERVICE INC",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Inner Melbourne Community Legal": {
+  "abn": "23 513 362 759",
+  "name": "Inner Melbourne Community Legal Inc",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Justice Connect": {
+  "abn": "54 206 789 276",
+  "name": "Justice Connect",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Moonee Valley Legal Service": {
+  "abn": "99 238 552 414",
+  "name": "MOONEE VALLEY LEGAL SERVICE INC.",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Northern Community Legal Centre": {
+  "abn": "50 570 314 348",
+  "name": "Northern Community Legal Centre",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Peninsula Community Legal Centre": {
+  "abn": "23 591 244 622",
+  "name": "PENINSULA COMMUNITY LEGAL CENTRE INC.",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Refugee Legal": {
+  "abn": "94 806 293 897",
+  "name": "Refugee Legal",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "South-East Monash Legal Service": {
+  "abn": "96 206 448 228",
+  "name": "SOUTH-EAST MONASH LEGAL SERVICE INC.",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Southside Justice": {
+  "abn": "83 519 420 198",
+  "name": "SOUTHSIDE JUSTICE INC",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Victoria Legal Aid": {
+  "abn": "42 335 622 126",
+  "name": "VICTORIA LEGAL AID",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Victorian Aboriginal Legal Service": {
+  "abn": "45 926 675 900",
+  "name": "VICTORIAN ABORIGINAL LEGAL SERVICE",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Whittlesea Community Connections": {
+  "abn": "49 881 724 827",
+  "name": "WHITTLESEA COMMUNITY CONNECTIONS INC",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Women’s Legal Service Victoria": {
+  "abn": "49 158 531 102",
+  "name": "WOMEN'S LEGAL SERVICE VICTORIA",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "commUnity+": {
+  "abn": "63 346 421 167",
+  "name": "Community",
+  "note": "normalised exact entity-name match, VIC (check by hand)"
+ },
+ "Allied Justice (Ballarat & Grampians Community Legal Service)": {
+  "abn": "64 680 414 789",
+  "name": "Ballarat & Grampians Community Legal Service Inc. (trading as Allied Justice)",
+  "note": "matched by hand from ABN Lookup name search"
+ },
+ "Gippsland Community Legal Service": {
+  "abn": "97 397 067 466",
+  "name": "GIPPSLAND COMMUNITY LEGAL SERVICE",
+  "note": "matched by hand from ABN Lookup name search"
+ },
+ "Hume Riverina Community Legal Service": {
+  "abn": "99 081 624 768",
+  "name": "HUME RIVERINA COMMUNITY LEGAL SERVICE (ABN registered in NSW)",
+  "note": "matched by hand from ABN Lookup name search"
+ },
+ "JobWatch": {
+  "abn": "74 615 132 361",
+  "name": "JOB WATCH INC",
+  "note": "matched by hand from ABN Lookup name search"
+ },
+ "Youthlaw": {
+  "abn": "12 794 935 230",
+  "name": "YOUNG PEOPLE'S LEGAL RIGHTS CENTRE INC (trading as Youthlaw)",
+  "note": "matched by hand from ABN Lookup name search"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "au.vic.legalnavigator",
+  "appName": "Legal help VIC",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

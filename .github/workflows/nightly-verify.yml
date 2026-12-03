@@ -1,0 +1,30 @@
+name: nightly-verify
+# Re-checks every service against its official pages (website, phone, ABN Lookup) and commits data/status.json.
+# The site reads data/status.json at load and hides services that failed on 2 nights in a row.
+on:
+  schedule:
+    - cron: "17 17 * * *"   # 03:17 Melbourne (AEDT), every night
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: nightly-verify
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run live checks
+        run: python3 tools/legal-nav-verify.py
+      - name: Commit status.json if it changed
+        run: |
+          git config user.name "legal-nav-verify[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/status.json
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "nightly verify: $(date -u +%F)"; git push; fi

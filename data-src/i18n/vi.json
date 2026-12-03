@@ -1,0 +1,1234 @@
+{
+"title": {
+"v": "Tìm trợ giúp pháp lý miễn phí ở Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Chúng tôi cho bạn biết phải gọi cho ai. Chúng tôi không phải là luật sư. Đây không phải là tư vấn pháp lý. Chúng tôi không lưu giữ những gì bạn chọn.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Ngôn ngữ",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Bản dịch máy. Tiếng Anh là bản gốc. Cần thông dịch viên? Gọi 131 450 (miễn phí, 24 giờ).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Thoát nhanh",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Nghe",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Dừng",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Quay lại",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Bắt đầu lại",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Tiếp theo",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Bước {n} của {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Có phải là trường hợp khẩn cấp không?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Ai đó đang gặp nguy hiểm ngay bây giờ",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Tôi có lịch hầu tòa trong 7 ngày hoặc ít hơn",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Tôi nhận được thư phải rời khỏi nhà của mình",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Tôi đang bị cảnh sát giữ, hoặc người quen của tôi đang bị giữ",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Không khẩn cấp. Tìm trợ giúp.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Gọi ngay",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Gọi 000 (cảnh sát, xe cứu thương)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Gọi Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps mở cửa 24 giờ mỗi ngày.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Gọi Legal Help ngay",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Sắp đến lịch hầu tòa. Hãy gọi sớm trong ngày. Luật sư trực miễn phí giúp đỡ tại nhiều tòa án. VLA cho biết tốt nhất là gọi trước khi bạn đến tòa.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Đối với tội danh hình sự, Trợ giúp Trước khi Tòa án cần 14 ngày trở lên. Nếu ít hơn, hãy hỏi luật sư trực tại tòa.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Nhận tư vấn ngay",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Gọi Legal Help. Các đường dây tư vấn người thuê nhà này do Fitzroy Legal Service cung cấp:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Thuê nhà tư nhân: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Nhà ở xã hội hoặc nhà trọ: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Gọi Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Gọi Legal Help. Người thân trong gia đình hoặc nhân viên có thể gọi thay bạn. Legal Help mở cửa từ 8 giờ sáng đến 6 giờ chiều các ngày trong tuần.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help hiện đã đóng cửa. Hãy gọi vào giờ mở cửa tiếp theo. Nếu ai đó đang gặp nguy hiểm, hãy gọi 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Tôi cũng muốn tìm trợ giúp ở địa phương",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Vấn đề liên quan đến điều gì?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Chọn mục gần nhất. Không chắc? Chọn mục cuối cùng.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Gia đình, con cái hoặc bạo lực gia đình",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Cảnh sát, cáo buộc, tiền phạt hoặc tòa án",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Thuê nhà hoặc chủ nhà",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Công việc hoặc sếp",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Tiền bạc, nợ nần hoặc hóa đơn",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink hoặc quyết định của chính phủ",
+"h": "f9a9a941a9"
+},
+"free": {
+"v": "Miễn phí",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Lý do chọn mục này",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Giúp giải quyết: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Có thể giúp: {problem}. Hãy gọi để kiểm tra.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Trợ giúp pháp lý chung. Họ có thể chỉ cho bạn đến đúng nơi.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Cách khoảng {km} km từ {place} (đường thẳng)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Dịch vụ điện thoại cho toàn bộ Victoria",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Phù hợp với bạn: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Phù hợp với khu vực của bạn: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Ai có thể sử dụng",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Bất kỳ ai cũng có thể gọi để lấy thông tin pháp lý miễn phí. Tư vấn miễn phí dành cho người cần nhất.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Miễn phí cho người không đủ tiền thuê luật sư.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Miễn phí cho người gặp khó khăn về tiền bạc hoặc trở ngại khác.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Bạn phải sống, làm việc hoặc học tập tại: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Mở cửa cho tất cả. Họ ưu tiên người ở các khu vực này đến trước: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Dành cho người ở: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Họ giúp người gặp nhiều khó khăn nhất trước. Họ không thể giúp tất cả mọi người.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Họ giúp người có thu nhập thấp trước.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Không nhận khách đến trực tiếp hoặc gọi trực tiếp. Nhân viên hỗ trợ hoặc Legal Help sẽ gửi thông tin của bạn.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Dành cho người dưới 25 tuổi.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Dành cho người thổ dân và đảo Torres Strait.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Dành cho phụ nữ thổ dân, trẻ em và người đa dạng giới.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Dành cho phụ nữ và người phi nhị nguyên giới.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Dành cho người từ 60 tuổi trở lên (hoặc từ 45 tuổi trở lên nếu là người thổ dân hoặc đảo Torres Strait). Nội dung này nói về lạm dụng người cao tuổi.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Họ kiểm tra tiền bạc và vụ việc của bạn trước.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Dành cho vấn đề visa, tị nạn.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Dành cho người lao động tại Victoria, Queensland và Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Dành cho người sống ở Victoria. Vấn đề về Centrelink và tiền trợ cấp gia đình.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Bạn nộp đơn trực tuyến. Họ kiểm tra xem bạn có đủ điều kiện không.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Chi phí",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Miễn phí",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Tư vấn miễn phí. Để có luật sư cho toàn bộ vụ việc, bạn phải vượt qua bài kiểm tra.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Cách nhận trợ giúp",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Gọi cho họ.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Gọi Legal Help để đặt lịch. Các văn phòng VLA làm việc theo lịch hẹn.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Điền vào mẫu đơn trực tuyến của họ.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Sử dụng mẫu đơn trực tuyến hoặc gọi điện.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Gọi Victoria Legal Aid. Nếu bạn đủ điều kiện, VLA sẽ gửi thông tin của bạn cho họ.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Gọi điện hoặc sử dụng mẫu đơn trực tuyến.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Mở mẫu đơn",
+"h": "5ec377a120"
+},
+"cat_migration": {
+"v": "Visa hoặc di trú",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Bị thương hoặc tai nạn xe",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Người lớn tuổi bị tổn thương hoặc bị đối xử tệ",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Di chúc hoặc người thân qua đời",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Tôi không chắc chắn",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Bạn đang ở đâu?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Nhập mã bưu chính (như 3000) hoặc tên vùng. Chúng tôi chỉ dùng trên trang này.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Mã bưu chính hoặc tên vùng",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Tìm trợ giúp ở gần đây",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Dùng vị trí của tôi",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Đang tìm vị trí của bạn…",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Không thể lấy vị trí của bạn. Hãy nhập mã bưu chính.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Vị trí điện thoại của bạn chưa đủ chính xác (lệch khoảng {m} mét). Vui lòng nhập mã bưu chính.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Vị trí của bạn ngoài Victoria. Hãy nhập mã bưu chính ở Victoria, hoặc chọn “Bỏ qua”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Đã tìm thấy vị trí. Chính xác khoảng {m} mét.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Vị trí của bạn chỉ ở trên trang này. Không bao giờ được gửi đi.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Bỏ qua. Chỉ hiện trợ giúp qua điện thoại.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Không tìm thấy địa điểm đó ở Victoria. Hãy thử mã bưu chính Victoria như 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Mã bưu chính đó không thuộc Victoria. Công cụ này chỉ dành cho Victoria.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Đang dùng {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Mã bưu chính này có nhiều vùng. Hãy chọn vùng của bạn để biết khoảng cách chính xác hơn:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Vùng của tôi không có ở đây",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Khoảng cách tính từ trung tâm {place}. Có thể lệch đến {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Điều nào sau đây đúng với bạn? (tùy chọn)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Tôi dưới 25 tuổi",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Tôi là người thổ dân hoặc đảo Torres Strait",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Tôi là phụ nữ thổ dân",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Tôi là phụ nữ hoặc người phi nhị nguyên giới",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Tôi từ 60 tuổi trở lên",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Tôi cần thông dịch viên",
+"h": "ffb5bd4ac6"
+},
+"fit_can_pay": {
+"v": "Tôi có thể trả tiền cho luật sư",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Bước tiếp theo tốt nhất cho bạn",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Gọi ngay",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Gọi {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Đang mở cửa",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Đã đóng cửa",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Mở cửa {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Ngày lễ có thể thay đổi giờ.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Chưa có giờ làm việc. Hãy gọi để kiểm tra.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Giờ làm việc",
+"h": "9e25a34e63"
+},
+"expect_title": {
+"v": "Điều gì xảy ra tiếp theo",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Họ hỏi chuyện gì đã xảy ra và người kia là ai. Sau đó, họ cho biết có giúp được không hoặc giới thiệu bạn cho người khác.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Họ hỏi tên của người kia hoặc công ty. Việc này để kiểm tra xem có xung đột lợi ích không.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Đường dây bận. Hãy gọi sớm trong ngày.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Nếu đủ điều kiện, họ sẽ đặt lịch hẹn tại văn phòng.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Chỉ tư vấn khi có lịch hẹn trước.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Bạn được một buổi hẹn 45 phút.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Bạn có thể chọn gọi điện, gọi video hoặc gặp trực tiếp.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Lịch hẹn được đặt trước khoảng 2 tuần.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Điện thoại hoặc trực tiếp.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Thời gian chờ trên trang của họ: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Họ trả lời trong khoảng 2 ngày.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Trực tiếp hoặc qua điện thoại.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Họ có thể giúp về VCAT (tòa án giải quyết tranh chấp thuê nhà).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Lần đầu tiên, bạn cung cấp giấy tờ chứng minh bạn là người thổ dân hoặc đảo Torres Strait.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Họ cung cấp thông tin pháp lý, không phải tư vấn pháp lý. Họ có thể giới thiệu bạn đi tiếp.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Trong cuộc gọi đầu tiên, họ đặt câu hỏi. Họ chưa đưa ra tư vấn lúc đó.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Hỏi nhân viên hỗ trợ hoặc gọi VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Nộp đơn trên trang web của họ.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "lên đến {v}",
+"h": "c518546113"
+},
+"w_about": {
+"v": "khoảng {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "trước {v}",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "trả lời trong {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Trước khi gọi",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Thư từ, giấy tờ tòa án, tiền phạt, hợp đồng, email",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Danh sách câu hỏi của bạn",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Tên của người kia hoặc công ty",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Thẻ chăm sóc sức khỏe, giấy tờ chứng minh thu nhập",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Bút và giấy",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Từ trang VLA về cách chuẩn bị gặp luật sư.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Cần nói gì",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Xin chào. Tôi cần trợ giúp pháp lý miễn phí.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Vấn đề của tôi là về: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Tôi sống ở {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Tôi cần thông dịch viên. Ngôn ngữ của tôi là {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Hãy nói điều này bằng tiếng Anh khi họ trả lời:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Bằng ngôn ngữ của bạn:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Không dành cho",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "di chúc và di sản",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "khiếu nại thương tật",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "khiếu nại thương tật",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "vấn đề kinh doanh",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "vấn đề người tiêu dùng",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "vấn đề việc làm (trừ phân biệt đối xử)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "vấn đề việc làm",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "hàng rào và cây cối",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "tranh chấp hàng xóm",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "vấn đề dành cho chủ nhà",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "visa kinh doanh, tay nghề hoặc du học",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "visa",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "mua hoặc bán nhà đất",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "khiếu nại WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "bảo vệ trẻ em",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Miễn phí",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Có thông dịch viên miễn phí",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Kiểm tra để có luật sư trọn gói",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Lịch hẹn buổi tối",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Biểu mẫu trực tuyến",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Chỉ nhận chuyển tuyến",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Lối đi cho xe lăn",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Chuyển tiếp nghe/nói (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Dịch vụ cho người Thổ dân",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Dưới 25 tuổi",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Chỉ cung cấp thông tin, không phải tư vấn",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Mở cửa muộn một đêm trong tuần",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Luật sư trực tại tòa",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Cả vùng biên giới NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Có nút Thoát nhanh trên trang web của họ",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Nguồn: trang chính thức của họ",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Không nhận người mới cho đến {date}. Gọi VLA 1300 792 387 để được giúp đỡ khẩn cấp.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Trang web của họ hiển thị hai địa chỉ. Hãy gọi trước để kiểm tra.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Họ giúp gì thì không rõ ràng trên trang của họ. Hãy gọi để kiểm tra.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Gần bạn",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Dịch vụ điện thoại cho toàn bộ Victoria",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Các lựa chọn khác",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Nếu họ không thể giúp",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Gọi Legal Help theo số 1300 792 387. Họ có thể giới thiệu bạn đến nơi khác.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Không chắc những mục này phù hợp",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Xem thêm chi tiết",
+"h": "473710d327"
+},
+"address": {
+"v": "Địa chỉ",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Mở bản đồ",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Trang web chính thức",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Đã kiểm tra {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Đã kiểm tra trực tiếp trang web và điện thoại: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Có gì không đúng?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Điều gì không đúng?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Điện thoại",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Địa chỉ",
+"h": "d70f93df5e"
+},
+"wrong_hours": {
+"v": "Giờ mở cửa",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Họ đã đóng cửa",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Họ không thể giúp về việc này",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Vấn đề khác",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Mở báo cáo (không có thông tin cá nhân)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Thao tác này mở một trang GitHub công khai chỉ có tên dịch vụ và trường thông tin. Đừng viết câu chuyện của bạn lên đây.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Chúng tôi không tìm thấy văn phòng nào gần bạn cho vấn đề này. Hãy sử dụng các dịch vụ điện thoại bên dưới.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Bạn chưa nhập địa điểm. Đang hiển thị các dịch vụ điện thoại.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Văn phòng gần nhất ở khá xa. Hãy gọi điện trước.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Thuê luật sư riêng (có trả phí)",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Law Institute of Victoria (LIV) miễn phí 30 phút đầu. Không có tư vấn trong thời gian đó. Sau đó luật sư cho biết giá tiền.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Khi tìm trên LIV, bạn có thể chọn: ngôn ngữ, ngoài giờ, miễn phí, không thắng không lấy tiền, và chuyên gia được công nhận.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Tìm kiếm: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Mở trang Tìm luật sư của LIV",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "Chuyên gia của LIV",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "Số điện thoại LIV: 9 giờ sáng đến 12 giờ 30 trưa và 1 giờ 30 chiều đến 4 giờ chiều vào các ngày làm việc.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Hỏi luật sư cách tính phí: giá cố định, tính theo giờ, hoặc không thắng không lấy tiền. Hỏi trước khi bắt đầu.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Nói tên của người kia cho họ sớm. Điều này giúp họ kiểm tra xem có xung đột lợi ích không.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Hỏi xem họ có nhận trợ giúp pháp lý không.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Chúng tôi không liệt kê từng luật sư riêng lẻ hoặc đánh giá họ. Chỉ có các sổ đăng ký chính thức mới cho bạn biết luật sư có giấy phép hay không.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Kiểm tra xem luật sư có thật không",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Chỉ luật sư có chứng chỉ hành nghề còn hiệu lực mới có thể đại diện cho bạn. Kiểm tra họ trên sổ đăng ký chính thức.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Mở sổ đăng ký chính thức (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Để biết luật sư có bị kỷ luật không, hãy đọc trang VLSB+C.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Tránh lừa đảo",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Dịch vụ pháp lý thật không yêu cầu bạn trả bằng thẻ quà tặng hoặc tiền mã hóa. Đừng trả tiền cho người lạ gọi điện cho bạn. Hãy gọi các số trên trang này.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Thời hạn có thể rất ngắn",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Bị sa thải khỏi công việc? Bạn thường chỉ có 21 ngày để yêu cầu Fair Work Commission xem xét việc sa thải bất công.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: sa thải bất công",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Tiền phạt có hạn chót. Kiểm tra ngày trên giấy phạt và hỏi giúp đỡ trước khi quá hạn.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Đây chỉ là lời nhắc nhở. Đây không phải là tư vấn về vụ việc của bạn.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Các nơi khác giải quyết một số vấn đề",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Thứ Hai đến Thứ Sáu 8 giờ sáng đến 5 giờ 30 chiều)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Tòa án luật gia đình: Federal Circuit and Family Court of Australia (luật gia đình là luật quốc gia)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Nếu vấn đề của bạn ở New South Wales, hãy dùng Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Bạn sống gần biên giới NSW? Hume Riverina Community Legal Service (Wodonga) phục vụ cả hai bên.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Cần thông dịch viên không?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National là dịch vụ thông dịch viên qua điện thoại. Hoạt động 24 giờ mỗi ngày. Khi bạn gọi Victoria Legal Aid, hãy yêu cầu thông dịch viên miễn phí.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "Trang TIS National",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Cách chúng tôi sắp xếp: đầu tiên theo vấn đề khớp, sau đó theo khoảng cách. Không ai trả tiền để được liệt kê. Không luật sư nào trả tiền cho chúng tôi. Chúng tôi không chia sẻ phí.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Một liên kết trên trang này, đến LawDepot, là liên kết giới thiệu. Chúng tôi có thể nhận hoa hồng nếu bạn mua. Nó không làm thay đổi thứ tự trong danh sách.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Dữ liệu kiểm tra lần cuối: {date}. Kiểm tra trực tiếp chạy mỗi đêm.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Đây không phải là tư vấn pháp lý. Trang web này không phải là công ty luật.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Chúng tôi không lưu những gì bạn gõ hoặc chọn. Không có cookie. Nơi ở của bạn ở trong trình duyệt của bạn.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Nguồn chính thức và cách chúng tôi kiểm tra chúng",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Báo cáo lỗi",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Phiên bản mới đã sẵn sàng.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Tải lại",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Bạn đang ngoại tuyến. Đây là danh sách được lưu lần cuối.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} dịch vụ đã bị ẩn sau khi kiểm tra trực tiếp phát hiện sự cố.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "gia đình",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "cảnh sát hoặc tòa án",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "thuê nhà",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "công việc",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "tiền bạc hoặc nợ",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink hoặc chính phủ",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "visa hoặc di trú",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "thương tích hoặc tai nạn",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "bạo hành người cao tuổi",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "di chúc hoặc di sản",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "vấn đề pháp lý",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid không tư vấn về di chúc và di sản. Dịch vụ này hướng dẫn mọi người đến dịch vụ giới thiệu LIV, State Trustees và Văn phòng Di chúc Tòa án Tối cao.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid không tư vấn về yêu cầu bồi thường thương tích. Dịch vụ giới thiệu LIV có thể tìm luật sư riêng cho bạn.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Các văn phòng VLA làm việc theo lịch hẹn. Đường dây điện thoại Legal Help mở từ 8 giờ sáng đến 6 giờ chiều các ngày trong tuần.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Thời gian gọi điện và lịch hẹn từ trang chính thức của họ.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Đây là thời gian đường dây tư vấn.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Luật sư trực vụ bạo lực gia đình tại Tòa sơ thẩm Broadmeadows vào các ngày Thứ Hai, Thứ Tư và Thứ Năm. Tòa án sẽ giới thiệu bạn gặp họ.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Lịch hẹn mới vào ngày: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Toàn bộ bang Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Điều này có hợp với bạn không? (tùy chọn)",
+"h": "e64af7e35f"
+},
+"n_label_not_for": {
+"v": "Họ không giúp về vấn đề: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Vấn đề: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Thay đổi",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Những gì họ giúp đỡ (trang chính thức)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Gọi",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (bạo lực gia đình, 24 giờ)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Cảnh sát, cứu hỏa, xe cứu thương",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Quyền riêng tư của bạn",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Trang này chạy trong trình duyệt của bạn. Mã bưu chính, địa điểm và lựa chọn của bạn không bao giờ được gửi đi đâu cả. Chúng tôi không lưu trữ gì cả. Chúng tôi không dùng cookie hay trình theo dõi. Tìm kiếm địa điểm dùng một danh sách bên trong trang này.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Nếu bạn cho phép dùng vị trí điện thoại, máy chỉ dùng trên trang này. Không bao giờ được gửi đi.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Nếu bạn bấm “Something wrong?”, trang GitHub sẽ mở ra. Trang đó chỉ có tên dịch vụ và chủ đề. Đừng viết câu chuyện của bạn ở đó. GitHub do công ty khác vận hành.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Cài lên điện thoại của bạn",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Thêm vào màn hình chính. Máy vẫn dùng được khi không có mạng.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Cài ứng dụng",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Đã cài xong. Mở từ màn hình chính.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone hoặc iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Mở trang này trong Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Bấm nút Chia sẻ (hình ô vuông có mũi tên).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Bấm “Thêm vào màn hình chính”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Bấm “Thêm”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Bấm vào menu (ba dấu chấm). Sau đó bấm “Cài ứng dụng” hoặc “Thêm vào màn hình chính”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Kiểm tra trước: bạn phải sống, làm việc hoặc học tập tại {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Tài liệu pháp lý (không phải lời khuyên)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Cần tài liệu đơn giản như di chúc hay giấy thuê nhà? Một số trang web có bán mẫu. Bản mẫu không phải là lời khuyên pháp lý. Nó có thể không hợp với vụ việc của bạn.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Chúng tôi có thể nhận hoa hồng nếu bạn mua qua liên kết này. Nó không làm thay đổi danh sách ở trên.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "Mẫu LawDepot (chúng tôi có thể nhận hoa hồng)",
+"h": "fee45f1f02"
+}
+}

@@ -1,0 +1,1230 @@
+{
+"cat_migration": {
+"v": "簽證或移民",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "受傷或車禍",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "有長者受傷或被欺負",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "遺囑或有人過世",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "我不確定",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "您在哪裡？",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "輸入郵遞區號（例如 3000）或地區。我們只在本頁使用。",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "郵遞區號或地區",
+"h": "913285c767"
+},
+"place_use": {
+"v": "尋找這裡附近的幫助",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "使用我的位置",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "正在找您…",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "我們無法取得您的位置。請改為輸入郵遞區號。",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "您的手機位置不夠精確（誤差約 {m} 公尺）。請輸入您的郵遞區號。",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "您的位置不在維多利亞州。請輸入維州郵遞區號，或選擇「略過」。",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "已找到位置。精確度約為 {m} 公尺。",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "您的位置只留在本頁。絕不會傳送出去。",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "略過。僅顯示電話求助。",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "我們在維州找不到這個地點。請試試維州郵遞區號，例如 3000。",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "該郵遞區號不在維州。此工具僅適用於維州。",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "正在使用 {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "這個郵遞區號涵蓋多個地區。請選擇您的地區以取得更準確的距離：",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "這裡沒有我的地區",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "距離是以 {place} 中央為起點。可能會有最多 {km} km 的誤差。",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "以下哪項符合您的情況？（選填）",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "我未滿 25 歲",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "我是原住民或托雷斯海峽島民",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "我是原住民女性",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "我是女性或非二元性別者",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "我滿 60 歲或以上",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "我需要口譯員",
+"h": "ffb5bd4ac6"
+},
+"fit_can_pay": {
+"v": "我付得起律師費",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "您下一步的最佳選擇",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "立即致電",
+"h": "3c225c963e"
+},
+"call": {
+"v": "致電 {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "現正營業",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "現已關閉",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "將於 {when} 開門",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "公眾假期時間可能會不同。",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "營業時間未公佈。請打電話查詢。",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "營業時間",
+"h": "9e25a34e63"
+},
+"expect_title": {
+"v": "接下來會發生什麼",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "他們會問發生了什麼事，以及對方是誰。然後他們會告訴你能不能幫忙，或是把你轉給其他人。",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "他們會問對方或公司的名字。這是為了檢查有沒有利益衝突。",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "電話線路很忙。請早點打電話。",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "如果你符合資格，他們會幫你約時間去辦公室。",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "諮詢必須先預約。",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "你可以有一次 45 分鐘的會面。",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "你可以選電話、視訊或當面談。",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "預約大約要提前 2 星期。",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "電話或當面。",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "他們網頁上的等候時間：{v}。",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "他們大約 2 天內會回覆。",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "當面或電話。",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "他們可以幫忙處理 VCAT 的事。",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "第一次去的時候，你要證明你是原住民或托雷斯海峽島民。",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "他們提供法律資訊，不提供法律意見。他們可以把你轉介給別人。",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "第一次打電話時他們會問問題。那時候他們不會給意見。",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "請問問你的社工，或打電話給 VLA 1300 792 387。",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "在他們的網站上申請。",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "最多 {v}",
+"h": "c518546113"
+},
+"w_about": {
+"v": "大約 {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "提前 {v}",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "{v} 內回覆",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "打電話之前",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "信件、法院文件、罰單、合約、電子郵件",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "你的問題清單",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "對方或公司的名字",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "醫療卡、收入證明",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "紙和筆",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "來自 VLA 關於準備見律師的網頁。",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "該說什麼",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "你好。我需要免費的法律協助。",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "我的問題是關於：{problem}。",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "我住在 {place}。",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "我需要口譯員。我的語言是 {language}。",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "接通時請用英文這樣說：",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "用你的語言：",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "不適用於",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "遺囑與遺產",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "傷害求償",
+"h": "92f4f566c8"
+},
+"free": {
+"v": "免費",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "為什麼選這個",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "可以幫忙：{problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "可能可以幫忙：{problem}。請打電話確認。",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "提供一般法律協助。他們能告訴你該去哪裡。",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "距離 {place} 約 {km} 公里（直線距離）",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "全維多利亞州的電話服務",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "適合你：{who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "符合你的地區：{lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "誰可以使用",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "任何人都可以打電話來問免費法律資訊。免費建議是給最需要的人。",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "付不起律師費的人免費。",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "給面臨金錢或其他困難的人免費。",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "你必須在以下地方居住、工作或讀書：{v}。",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "對所有人開放。他們請這些地區的人先來：{v}。",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "給這些地方的人：{v}。",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "他們優先幫忙困難最多的人。他們無法幫每個人。",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "他們優先幫收入低的人。",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "不能直接去或直接打電話。需要社工或 Legal Help 幫你轉交資料。",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "給 25 歲以下的人。",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "給原住民與托雷斯海峽島民。",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "給原住民婦女、她們的孩子和多元性別者。",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "給婦女與非二元性別者。",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "給 60 歲或以上的人（如果是原住民或托雷斯海峽島民則是 45 歲或以上）。這是關於虐老問題。",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "他們會先檢查你的錢財和案子。",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "處理簽證、難民和庇護的事情。",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "給維多利亞州、昆士蘭州和塔斯馬尼亞州的工人。",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "給住在維多利亞州的人。處理 Centrelink 和家庭補助金問題。",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "你在網上申請。他們會檢查你合不合資格。",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "費用",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "免費",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "免費諮詢。如果要找律師處理你的整個案子，你必須通過審查。",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "如何尋求幫助",
+"h": "6900061211"
+},
+"a_call": {
+"v": "打電話給他們。",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "打電話給 Legal Help 預約。VLA 辦公室需要預約。",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "填寫他們的線上表格。",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "填寫線上表格或打電話。",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "打電話給 Victoria Legal Aid。如果你符合資格，VLA 會把你的資料傳給他們。",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "打電話或使用線上表格。",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "開啟表單",
+"h": "5ec377a120"
+},
+"deadline_none": {
+"v": "這只是一個提醒。這不是關於你案件的建議。",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "其他可以處理某些問題的地方",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94（週一至週五上午 8 點至下午 5:30）",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "家事法庭：Federal Circuit and Family Court of Australia（家事法是全國性的）",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "如果你的問題在新南威爾斯州，請使用 Legal Aid NSW LawAccess 1300 888 529。",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "你住在 NSW 邊境附近嗎？Hume Riverina Community Legal Service（Wodonga）服務兩側。",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "需要口譯員嗎？",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National 是電話口譯服務。它每天 24 小時運作。當你打電話給 Victoria Legal Aid 時，請要求免費口譯員。",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "TIS National 頁面",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "我們如何排序：先按問題匹配度，再按距離。沒有人付費上榜。沒有律師付錢給我們。我們不分潤。",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "這頁面有一個連到 LawDepot 的分潤連結。如果您購買，我們可能會拿到佣金。這不會改變清單的順序。",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "資料最後檢查時間：{date}。每晚執行即時檢查。",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "這不是法律建議。本網站不是律師事務所。",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "我們不會儲存你輸入或選擇的內容。沒有 cookies。你的地點只留在你的瀏覽器中。",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "官方來源以及我們如何檢查它們",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "回報錯誤",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "新版本已準備好。",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "重新載入",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "你目前離線。這是最後儲存的清單。",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "經過即時檢查發現問題後，隱藏了 {n} 個服務。",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "家庭",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "警察或法院",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "租屋",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "工作",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "金錢或債務",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink 或政府",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "簽證或移民",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "受傷或意外",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "長者虐待",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "遺囑或遺產",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "法律問題",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid 不提供有關遺囑和遺產的建議。它引導人們尋找 LIV 轉介服務、State Trustees 和最高法院遺囑認證處。",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid 不提供有關人身傷害索賠的建議。LIV 轉介服務可以幫忙找私人律師。",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "VLA 辦公室採預約制。Legal Help 電話專線在平日上午 8 點至下午 6 點開放。",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "電話與預約時間請參閱其官方網頁。",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "這些是法律諮詢專線的時間。",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "星期一、星期三和星期四在 Broadmeadows 地方法院提供家庭暴力值班律師服務。法院會將你轉介給他們。",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "新預約時間為：{v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "全維多利亞州",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "以下情況有符合你的嗎？（選填）",
+"h": "e64af7e35f"
+},
+"n_personal_injury": {
+"v": "受傷索賠",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "生意事務",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "消費問題",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "工作問題（歧視除外）",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "工作問題",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "圍欄與樹木",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "鄰居糾紛",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "房東問題",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "商業、技術或學生簽證",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "簽證",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "買賣房產",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "WorkCover 索賠",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "兒童保護",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "免費",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "免費口譯員",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "評估是否能找律師",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "夜間預約",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "線上表格",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "僅限轉介",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "輪椅出入",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "聽力或言語轉接 (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "原住民服務",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "25 歲以下",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "僅提供資訊，非法律意見",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "某天晚上會營業到較晚",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "法庭值班律師",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "也服務新州邊境地區",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "網站上有快速離開按鈕",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "來源：官方網頁",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "在 {date} 之前不接受新案件。如有緊急需要，請撥打 VLA 1300 792 387。",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "他們的網站顯示兩個地址。請先打電話確認。",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "他們網頁上寫的服務範圍不太清楚。請打電話確認。",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "鄰近您的地點",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "全維多利亞的電話服務",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "其他選擇",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "如果他們無法幫忙",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "請撥打 Legal Help 電話 1300 792 387。他們可以幫您轉介到其他地方。",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "不確定這些是否符合",
+"h": "57b6ecefeb"
+},
+"check_title": {
+"v": "檢查律師是否真實",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "只有持有有效執業證書的律師才能幫你。請在官方名冊上檢查他們。",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "開啟官方名冊 (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "想知道律師有沒有被懲處，請看 VLSB+C 的相關網頁。",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "慎防詐騙",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "真正的法律服務不會要求你用禮物卡或加密貨幣付款。不要付錢給打電話給你的陌生人。請撥打此頁面上的電話號碼。",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "期限可能很短",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "被公司解僱了嗎？你通常只有 21 天的時間向 Fair Work Commission 詢問不當解僱的事。",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission：不當解僱",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "罰單有截止日期。請檢查罰單上的日期，並在過期前尋求協助。",
+"h": "7aa4e52354"
+},
+"n_label_not_for": {
+"v": "他們不協助處理：{v}。",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "問題：{problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "變更",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "他們協助的範圍（官方網頁）",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "打電話",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps（家庭暴力，24 小時）",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "警察、消防、救護車",
+"h": "eeec6ea69d"
+},
+"privacy_title": {
+"v": "你的隱私",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "此頁面在你的瀏覽器中運行。你的郵遞區號、地點和選擇絕不會傳送到任何地方。我們不儲存任何東西。我們不使用 cookies 和追蹤器。地點搜尋使用的是此頁面內的清單。",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "如果你允許使用手機定位，它只會用在此頁面上。絕不會傳送出去。",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "如果你點擊「有問題嗎？」，會開啟一個 GitHub 頁面。上面只有服務名稱和主題。請不要在那裡輸入你的故事。GitHub 是由其他公司營運的。",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "安裝到你的手機上",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "將它加入你的主畫面。沒有網路也能使用。",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "安裝應用程式",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "已安裝。請從主畫面開啟。",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone 或 iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "在 Safari 中開啟此頁面。",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "點擊分享按鈕（帶有箭頭的正方形）。",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "點擊「加入主畫面」。",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "點擊「加入」。",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "點擊選單（三個點）。然後點擊「安裝應用程式」或「加入主畫面」。",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "先確認：你必須在 {v} 居住、工作或讀書。",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "法律文件（不是法律建議）",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "需要簡單的文件，像遺囑或租約嗎？有些網站有賣範本。範本不是法律建議。它可能不適合您的案件。",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "如果您透過此連結購買，我們可能會獲得佣金。這不會改變上面的清單。",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "LawDepot 範本（我們可能會獲得佣金）",
+"h": "fee45f1f02"
+},
+"title": {
+"v": "在維多利亞州尋找免費法律協助",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "我們告訴你該打給誰。我們不是律師。這不是法律建議。我們不會儲存你選擇的內容。",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "語言",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "機器翻譯。英文是原文。需要口語口譯員嗎？請打 131 450（免費，24 小時）。",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "快速離開",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "聆聽",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "停止",
+"h": "9e253470c8"
+},
+"back": {
+"v": "返回",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "重新開始",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "下一步",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "第 {n} 步，共 {total} 步",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "這是緊急情況嗎？",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "有人現在有危險",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "我要在 7 天之內上法庭",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "我收到要搬出住所的信件",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "我被警察扣留，或者我認識的人被扣留",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "沒有緊急情況。尋找協助。",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "立即打電話",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "打 000（警察、救護車）",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "打 Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps 每天 24 小時營業。",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "立即打給 Legal Help",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "快要上法庭了。請早點打電話。許多法庭都有免費值班律師協助。VLA 表示，最好在去法庭之前先打電話。",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "對於刑事指控，「法庭前協助」需要 14 天或以上。如果少於這個時間，請在法庭上尋求值班律師協助。",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "立即取得建議",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "打給 Legal Help。以下是 Fitzroy Legal Service 列出的租客諮詢專線：",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "私人租屋：(03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "公共房屋或分租房：1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "打給 Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "打給 Legal Help。家人或工作人員可以幫你打。Legal Help 平日上午 8 點至下午 6 點開放。",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help 現已關閉。請在下次開門時打電話。如果有人有危險，請打 000。",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "我也想找當地的協助",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "問題是什麼？",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "選擇最接近的一個。不確定？選擇最後一個。",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "家庭、兒童或家庭暴力",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "警察、指控、罰款或法庭",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "租屋或房東",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "工作或老闆",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "金錢、債務或帳單",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink 或政府決定",
+"h": "f9a9a941a9"
+},
+"more_details": {
+"v": "更多詳細資料",
+"h": "473710d327"
+},
+"address": {
+"v": "地址",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "開啟地圖",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "官方網頁",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "已檢查 {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "即時檢查網站與電話：{date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "資料有誤？",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "哪裡有錯？",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "電話",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "地址",
+"h": "d70f93df5e"
+},
+"wrong_hours": {
+"v": "營業時間",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "他們已關閉",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "他們無法協助處理這個問題",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "其他問題",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "開啟回報（無個人詳細資料）",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "這會開啟一個公開的 GitHub 頁面，其中只有服務名稱和欄位。請勿寫入你的故事。",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "我們找不到你附近有辦公室可以處理這個問題。請使用下方的電話服務。",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "你略過了地點。正在顯示電話服務。",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "最近的辦公室距離很遠。請先打電話。",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "付費請私人律師",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "維多利亞律師協會 (LIV) 提供前 30 分鐘免費。這段時間內不提供法律建議。之後律師會說明費用。",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "在 LIV 搜尋中，你可以選擇：語言、非營業時間、免費或公益服務、無贏訴訟不收費，以及認可專家。",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "搜尋：{place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "開啟 LIV 尋找你的律師",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV 認可專家",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "LIV 電話服務時間：營業日上午 9 點至下午 12:30，以及下午 1:30 至下午 4 點。",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "詢問律師如何收費：固定費用、按時計費，或無贏訴訟不收費。請在開始之前詢問。",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "提早告訴他們對方的名字。這能讓他們檢查是否有利益衝突。",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "詢問他們是否接受法律援助。",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "我們不會列出個別律師或給予評分。只有官方名冊才能告訴你律師是否有執照。",
+"h": "6faacfd232"
+}
+}

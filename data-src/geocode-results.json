@@ -1,0 +1,340 @@
+{
+ "vla-melbourne": {
+  "variant": "570 Bourke St",
+  "lat": -37.8155649,
+  "lng": 144.9567846,
+  "display": "570 Bourke Street, 570, Bourke Street, Koreatown, Melbourne, Victoria, 3000, Australia",
+  "type": "company",
+  "cls": "office"
+ },
+ "vla-broadmeadows": {
+  "variant": "1100 Pascoe Vale Rd",
+  "lat": -37.6831124,
+  "lng": 144.9191397,
+  "display": "1100, Pascoe Vale Road, Broadmeadows, Melbourne, Victoria, 3047, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-dandenong": {
+  "variant": "14 Mason Street",
+  "lat": -37.9877464,
+  "lng": 145.2114942,
+  "display": "14, Mason Street, Dandenong, Melbourne, Victoria, 3175, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-frankston": {
+  "variant": "405 Nepean Highway",
+  "lat": -38.1398506,
+  "lng": 145.1231786,
+  "display": "405, Nepean Highway, Frankston, Melbourne, Victoria, 3199, Australia",
+  "type": "office",
+  "cls": "building"
+ },
+ "vla-ringwood": {
+  "variant": "23 Ringwood St",
+  "lat": -37.8138292,
+  "lng": 145.2269664,
+  "display": "23, Ringwood Street, Ringwood, Melbourne, Victoria, 3134, Australia",
+  "type": "office",
+  "cls": "building"
+ },
+ "vla-sunshine": {
+  "variant": "12 Clarke St",
+  "lat": -37.7861819,
+  "lng": 144.8333699,
+  "display": "12, Clarke Street, Southern Village, Sunshine, Melbourne, Victoria, 3020, Australia",
+  "type": "yes",
+  "cls": "building"
+ },
+ "vla-ballarat": {
+  "variant": "106 Market Street",
+  "lat": -37.5578741,
+  "lng": 143.8566951,
+  "display": "106, Market Street, Ballarat Central, Ballarat, Victoria, 3350, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-bairnsdale": {
+  "variant": "87A Main St",
+  "lat": -37.8258423,
+  "lng": 147.633441,
+  "display": "87A-87E, Main Street, Central Business District, Bairnsdale, Victoria, 3875, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-bendigo": {
+  "variant": "424 Hargreaves St",
+  "lat": -36.762266,
+  "lng": 144.2768186,
+  "display": "424, Hargreaves Street, Bendigo, Victoria, 3550, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-geelong": {
+  "variant": "199 Moorabool St",
+  "lat": -38.1505533,
+  "lng": 144.3595921,
+  "display": "199-203, Moorabool Street, Geelong, Victoria, 3220, Australia",
+  "type": "office",
+  "cls": "building"
+ },
+ "vla-horsham": {
+  "variant": "29 Darlot St",
+  "lat": -36.7159487,
+  "lng": 142.197514,
+  "display": "29, Darlot Street, Horsham, Victoria, 3400, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-mildura": {
+  "variant": "125 Ninth St",
+  "lat": -34.1895426,
+  "lng": 142.1643975,
+  "display": "Ninth Street, Mildura, Victoria, 3500, Australia",
+  "type": "residential",
+  "cls": "highway"
+ },
+ "vla-morwell": {
+  "variant": "4 Chapel St",
+  "lat": -38.2385612,
+  "lng": 146.3997865,
+  "display": "4, Chapel Street, Morwell, Victoria, 3840, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-shepparton": {
+  "variant": "320–322 Wyndham St",
+  "lat": -36.3803272,
+  "lng": 145.3992263,
+  "display": "320-322, Wyndham Street, Shepparton, Victoria, 3630, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "vla-warrnambool": {
+  "variant": "185 Fairy St",
+  "lat": -38.3785973,
+  "lng": 142.480961,
+  "display": "185, Fairy Street, Warrnambool, Victoria, 3280, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "imcl-north-melbourne": {
+  "variant": "508 Queensberry Street",
+  "lat": -37.8029742,
+  "lng": 144.9503774,
+  "display": "508, Queensberry Street, North Melbourne, Melbourne, Victoria, 3051, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "imcl-kensington": {
+  "variant": "22 Bellair Street",
+  "lat": -37.7891513,
+  "lng": 144.9286708,
+  "display": "Flemington & Kensington Community Legal Service, 22, Bellair Street, Kensington, Melbourne, Victoria, 3031, Australia",
+  "type": "lawyer",
+  "cls": "office"
+ },
+ "fls-fitzroy": {
+  "variant": "201 Napier Street",
+  "lat": -37.8020945,
+  "lng": 144.9797156,
+  "display": "Fitzroy Town Hall, 201, Napier Street, Fitzroy"
+ },
+ "nclc-broadmeadows": {
+  "variant": "1100 Pascoe Vale Road",
+  "lat": -37.6831124,
+  "lng": 144.9191397,
+  "display": "1100, Pascoe Vale Road, Broadmeadows, Melbourne, Victoria, 3047, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "nclc-wallan": {
+  "variant": "80 Bentinck Street",
+  "lat": -37.4135273,
+  "lng": 144.9815516,
+  "display": "42-80, Bentinck Street, Melbourne, Victoria, 3756, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "pclc-frankston": {
+  "variant": "441 Nepean Highway",
+  "lat": -38.142619,
+  "lng": 145.1215629,
+  "display": "441, Nepean Highway, Frankston, Melbourne, Victoria, 3199, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "pclc-bentleigh": {
+  "variant": "751 Centre Road",
+  "lat": -37.9206077,
+  "lng": 145.057089,
+  "display": "Commonwealth Bank, 751, Centre Road, Bentleigh East, Melbourne, Victoria, 3165, Australia",
+  "type": "bank",
+  "cls": "amenity"
+ },
+ "pclc-cranbourne": {
+  "variant": "65 Berwick-Cranbourne Road",
+  "lat": -38.1143487,
+  "lng": 145.2952806,
+  "display": "65, Berwick - Cranbourne Road, Cranbourne East, Melbourne, Victoria, 3977, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "pclc-rosebud": {
+  "variant": "16 Ninth Avenue",
+  "lat": -38.3568897,
+  "lng": 144.9038,
+  "display": "14-16, Ninth Avenue, Rosebud Central Shopping Centre, Rosebud, Melbourne, Victoria, 3939, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "smls-springvale": {
+  "variant": "5 Osborne Avenue",
+  "lat": -37.9461992,
+  "lng": 145.1423953,
+  "display": "Osborne Avenue, Springvale, Melbourne, Victoria, 3171, Australia",
+  "type": "secondary",
+  "cls": "highway"
+ },
+ "smls-narre-warren": {
+  "variant": "64 Victor Crescent",
+  "lat": -38.0229344,
+  "lng": 145.3135503,
+  "display": "64 on victor, 64, Victor Crescent, Narre Warren, Melbourne, Victoria, 3805, Australia",
+  "type": "office",
+  "cls": "building"
+ },
+ "southside-stkilda": {
+  "variant": "118A Carlisle St",
+  "lat": -37.8678289,
+  "lng": 144.9879468,
+  "display": "118A, Carlisle Street, St Kilda, Melbourne, Victoria, 3182, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "barwon-belmont": {
+  "variant": "63 Thomson Street",
+  "lat": -38.1745142,
+  "lng": 144.3422586,
+  "display": "63, Thomson Street, Belmont, Geelong, Victoria, 3216, Australia",
+  "type": "yes",
+  "cls": "building"
+ },
+ "allied-ballarat": {
+  "variant": "40 Camp Street",
+  "lat": -37.5605759,
+  "lng": 143.8593835,
+  "display": "40, Camp Street, Ballarat Central, Ballarat, Victoria, 3350, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "allied-horsham": {
+  "variant": "91A Wilson Street",
+  "lat": -36.7168511,
+  "lng": 142.1974259,
+  "display": "91A, Wilson Street, Horsham, Victoria, 3400, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "lcclc-bendigo": {
+  "variant": "171 Hargreaves St",
+  "lat": -36.7575037,
+  "lng": 144.28431,
+  "display": "Loddon Campaspe Community Legal Centre, 171, Hargreaves Street, Bendigo, Victoria, 3550, Australia",
+  "type": "lawyer",
+  "cls": "office"
+ },
+ "gvclc-shepparton": {
+  "variant": "1 High Street",
+  "lat": -36.3807205,
+  "lng": 145.3982115,
+  "display": "1-11, High Street, Shepparton"
+ },
+ "housing-justice-bendigo": {
+  "variant": "171 Hargreaves St",
+  "lat": -36.7575037,
+  "lng": 144.28431,
+  "display": "Loddon Campaspe Community Legal Centre, 171, Hargreaves Street, Bendigo, Victoria, 3550, Australia",
+  "type": "lawyer",
+  "cls": "office"
+ },
+ "gcls-morwell": {
+  "variant": "190 Commercial Road",
+  "lat": -38.2374245,
+  "lng": 146.3969549,
+  "display": "188-190, Commercial Road, Morwell, Victoria, 3840, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "hrcls-wodonga": {
+  "variant": "9 Stanley Street",
+  "lat": -36.1224918,
+  "lng": 146.8868246,
+  "display": "9, Stanley Street, Wodonga, Victoria, 3690, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "communityplus-keilor": {
+  "variant": "90 Taylors Road",
+  "lat": -37.7279667,
+  "lng": 144.8046892,
+  "display": "Brimbank Aquatic and Wellness Centre, 90, Taylors Road, Keilor Downs, Melbourne, Victoria, 3038, Australia",
+  "type": "sports_centre",
+  "cls": "leisure"
+ },
+ "mvls-ascot-vale": {
+  "variant": "13A Wingate Ave",
+  "lat": -37.7794985,
+  "lng": 144.9194245,
+  "display": "Wingate Avenue Community Centre, 13A, Wingate Avenue, Ascot Vale, Melbourne, Victoria, 3032, Australia",
+  "type": "community_centre",
+  "cls": "amenity"
+ },
+ "wcc-epping": {
+  "variant": "571–583 High Street",
+  "lat": -37.6538214,
+  "lng": 145.0167213,
+  "display": "571-583, High Street, Epping, Melbourne, Victoria, 3076, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "youthlaw-carlton": {
+  "variant": "106 Victoria St",
+  "lat": -37.806461,
+  "lng": 144.9638825,
+  "display": "Building 97, 106-108, Victoria Street, Carlton, Melbourne, Victoria, 3053, Australia",
+  "type": "university",
+  "cls": "building"
+ },
+ "vals-preston": {
+  "variant": "273 High St",
+  "lat": -37.7437653,
+  "lng": 145.00285,
+  "display": "273-279, High Street, Preston, Melbourne, Victoria, 3072, Australia",
+  "type": "house",
+  "cls": "place"
+ },
+ "djirra-abbotsford": {
+  "variant": "292 Hoddle St",
+  "lat": -37.7975765,
+  "lng": 144.9938461,
+  "display": "Aboriginal Family Violence Prevention & Legal Service Victoria, 292, Hoddle Street, Abbotsford, Melbourne, Victoria, 3067, Australia",
+  "type": "lawyer",
+  "cls": "office"
+ },
+ "refugee-legal-melbourne": {
+  "variant": "333 Exhibition Street",
+  "lat": -37.8106183,
+  "lng": 144.9699527,
+  "display": "Exhibition Street, East End Theatre District, Melbourne, Victoria, 3000, Australia",
+  "type": "tertiary",
+  "cls": "highway"
+ },
+ "communityplus-st-albans": {
+  "variant": "30 East Esplanade",
+  "lat": -37.7412756,
+  "lng": 144.7987822,
+  "display": "30-32, East Esplanade, St Albans, Melbourne, Victoria, 3021, Australia"
+ }
+}

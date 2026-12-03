@@ -1,0 +1,8 @@
+name = "legal-nav-api"
+main = "index.js"
+compatibility_date = "2026-11-01"
+# [[d1_databases]] binding = "DB", database_name = "legal-nav", database_id = "<filled in after the account exists>"
+# [[kv_namespaces]] binding = "RL", id = "<filled in after the account exists>"
+[vars]
+ALLOWED_ORIGIN = "https://kkkkkkooo999-cyber.github.io"
+# secret (not stored in git): wrangler secret put LIMITER_SALT

@@ -1,0 +1,190 @@
+{
+ "vla-melbourne": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-broadmeadows": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-dandenong": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-frankston": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-ringwood": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-sunshine": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-ballarat": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-bairnsdale": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-bendigo": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-geelong": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-horsham": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-mildura": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-morwell": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-shepparton": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "vla-warrnambool": {
+  "latestYear": 2026,
+  "n": 4
+ },
+ "imcl-north-melbourne": {
+  "latestYear": 2025,
+  "n": 4
+ },
+ "imcl-kensington": {
+  "latestYear": 2025,
+  "n": 4
+ },
+ "fls-fitzroy": {
+  "latestYear": null,
+  "n": 0
+ },
+ "nclc-broadmeadows": {
+  "latestYear": null,
+  "n": 0
+ },
+ "nclc-wallan": {
+  "latestYear": null,
+  "n": 0
+ },
+ "pclc-frankston": {
+  "latestYear": null,
+  "n": 0
+ },
+ "pclc-bentleigh": {
+  "latestYear": null,
+  "n": 0
+ },
+ "pclc-cranbourne": {
+  "latestYear": null,
+  "n": 0
+ },
+ "pclc-rosebud": {
+  "latestYear": null,
+  "n": 0
+ },
+ "smls-springvale": {
+  "latestYear": 2026,
+  "n": 9
+ },
+ "smls-narre-warren": {
+  "latestYear": 2026,
+  "n": 9
+ },
+ "southside-stkilda": {
+  "latestYear": 2026,
+  "n": 2
+ },
+ "barwon-belmont": {
+  "latestYear": null,
+  "n": 0
+ },
+ "allied-ballarat": {
+  "latestYear": 2026,
+  "n": 3
+ },
+ "allied-horsham": {
+  "latestYear": 2026,
+  "n": 3
+ },
+ "lcclc-bendigo": {
+  "latestYear": 2026,
+  "n": 6
+ },
+ "gvclc-shepparton": {
+  "latestYear": 2026,
+  "n": 6
+ },
+ "housing-justice-bendigo": {
+  "latestYear": 2026,
+  "n": 6
+ },
+ "gcls-morwell": {
+  "latestYear": 2025,
+  "n": 13
+ },
+ "hrcls-wodonga": {
+  "latestYear": null,
+  "n": 0
+ },
+ "communityplus-st-albans": {
+  "latestYear": null,
+  "n": 0
+ },
+ "mvls-ascot-vale": {
+  "latestYear": 2026,
+  "n": 2
+ },
+ "wcc-epping": {
+  "latestYear": null,
+  "n": 0
+ },
+ "youthlaw-carlton": {
+  "latestYear": null,
+  "n": 0
+ },
+ "vals-preston": {
+  "latestYear": 2025,
+  "n": 2
+ },
+ "djirra-abbotsford": {
+  "latestYear": 2026,
+  "n": 5
+ },
+ "refugee-legal-melbourne": {
+  "latestYear": null,
+  "n": 0
+ },
+ "wlsv-statewide": {
+  "latestYear": 2026,
+  "n": 3
+ },
+ "jobwatch-statewide": {
+  "latestYear": 2026,
+  "n": 3
+ },
+ "ssrv-statewide": {
+  "latestYear": null,
+  "n": 0
+ },
+ "seniors-rights-statewide": {
+  "latestYear": 2026,
+  "n": 20
+ },
+ "justice-connect-statewide": {
+  "latestYear": null,
+  "n": 0
+ }
+}

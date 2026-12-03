@@ -1,0 +1,26 @@
+# 20-scenario user simulation
+
+Run on 2026-12-03 against the built site. Expected results were hand-checked against the official pages (evidence column).
+
+| # | Scenario | Lang | Postcode | Result | Top results shown | Official-page evidence (hand check) |
+|---|---|---|---|---|---|---|
+| 1 | Renter facing eviction, Melbourne CBD | en | 3000 | **PASS** | vla-melbourne, justice-connect-statewide, imcl-north-melbourne | “…You will only be able to take part if you or the other parent in the dispute is eligible to get a lawyer to run your case…” (vla-melbourne) |
+| 2 | Family violence, Broadmeadows | en | 3047 | **PASS** | vla-broadmeadows, nclc-broadmeadows, imcl-kensington | “…If you are going through a separation or divorce that involves family dispute, you may be able to use our Family Dispute Resolution Service …” (vla-broadmeadows)<br>“…au/rise] Family violence support [https://www…” (nclc-broadmeadows) |
+| 3 | Criminal charge, Dandenong, Punjabi speaker | pa | 3175 | **FAIL** — language pa not shipped yet |  | “…er Affairs Victoria on 1300 66 15 11 [#] Our consumer complaints [/consumer-complaints] topic Employment law (except discrimination matters …” (vla-dandenong) |
+| 4 | Fines and debt, Frankston | en | 3199 | **PASS** | pclc-frankston, justice-connect-statewide, pclc-cranbourne | “…] Legal Advice [/services#legal-advice] Duty Lawyer [/services#duty-lawyer] Family Violence [/services#family-violence] Fines & Traffic [/se…” (pclc-frankston) |
+| 5 | Family/children matter, Ballarat | en | 3350 | **PASS** | vla-ballarat | “…If you are going through a separation or divorce that involves family dispute, you may be able to use our Family Dispute Resolution Service …” (vla-ballarat) |
+| 6 | Criminal charge, Mildura, Arabic (RTL) | ar | 3500 | **FAIL** — language ar not shipped yet |  | “…er Affairs Victoria on 1300 66 15 11 [#] Our consumer complaints [/consumer-complaints] topic Employment law (except discrimination matters …” (vla-mildura) |
+| 7 | Family matter, Wodonga (NSW border) | en | 3690 | **PASS** | hrcls-wodonga | “…au/hrcls-publications/] OFFICE Address: Level 1, 9 Stanley Street, Wodonga, Victoria Postal address: PO Box 31, Wodonga, Vic 3689 Contact: P…” (hrcls-wodonga) |
+| 8 | Criminal charge, Swan Hill (very far from any office) | en | 3585 | **PASS** | vla-bendigo, vla-mildura | “…er Affairs Victoria on 1300 66 15 11 [#] Our consumer complaints [/consumer-complaints] topic Employment law (except discrimination matters …” (vla-bendigo) |
+| 9 | Tenancy problem, Warrnambool | en | 3280 | **PASS** | vla-warrnambool, justice-connect-statewide, justice-connect-statewide | “…You will only be able to take part if you or the other parent in the dispute is eligible to get a lawyer to run your case…” (vla-warrnambool) |
+| 10 | Aboriginal woman, family violence, Bairnsdale | en | 3875 | **PASS** | djirra-abbotsford, vals-preston, vla-bairnsdale | “…au/news/]Urgent Action needed to save Aboriginal Women’s Lives [https://djirra…” (djirra-abbotsford) |
+| 11 | Sacked from work, Shepparton | en | 3630 | **PASS** | fls-fitzroy, gcls-morwell, jobwatch-statewide | “…au/jobwatch] Call [tel:0396621933] Internship Program A unique opportunity for law students to engage with employment law [https://jobwatch…” (jobwatch-statewide) |
+| 12 | Tenancy problem, Geelong, Korean speaker | ko | 3220 | **FAIL** — language ko not shipped yet |  | “…You will only be able to take part if you or the other parent in the dispute is eligible to get a lawyer to run your case…” (vla-geelong) |
+| 13 | Aboriginal man, criminal charge, Preston | en | 3072 | **PASS** | vals-preston, fls-fitzroy, imcl-kensington | “…au/legal-client-services/balit-ngulu/] Criminal [https://www…” (vals-preston) |
+| 14 | Visa/refugee matter, Springvale, Japanese speaker | ja | 3171 | **FAIL** — language ja not shipped yet |  | “…URL: https://refugeelegal…” (refugee-legal-melbourne) |
+| 15 | Young person (under 25) with a fine, Carlton | en | 3053 | **PASS** | fls-fitzroy, justice-connect-statewide, youthlaw-carlton | “…au] Search How can we helpWhat do you need help with? Please selectAge range Free, confidential legal support for young people under 25…” (youthlaw-carlton) |
+| 16 | Woman needing family-violence legal help; WLSV intake is closed (to 4 Jan 2027) | en | 3000 | **PASS** | vla-melbourne, imcl-north-melbourne, fls-fitzroy | “…com/company/womens-legal-service-victoria]Subscribe to our updates [/subscribe] Applications for legal help are closed until Jan 4, 2027 Pro…” (wlsv-statewide) |
+| 17 | Older person (60+) being pressured by family, Box Hill | en | 3128 | **PASS** | seniors-rights-statewide, pclc-bentleigh, justice-connect-statewide | “…au/ HTTP: 200 Seniors Rights Victoria / Elder abuse prevention and intervention Quick exit Skip to content If you are, or someone you know i…” (seniors-rights-statewide) |
+| 18 | Will for a relative who died, Bendigo | en | 3550 | **PASS** |  | “…au/] Wills and estatesPrivate lawyer referral from the Law Institute of Victoria [https://www…” (vla-bendigo) |
+| 19 | Danger now, Hindi speaker (emergency screen) | hi | — | **FAIL** — language hi not shipped yet |  | — |
+| 20 | Low-literacy path: not sure what the problem is, skips place, reaches a Call button in 3 taps, can listen | en | — | **PASS** |  | — |

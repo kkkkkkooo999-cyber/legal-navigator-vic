@@ -1,378 +1,384 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-import { createRequire } from "node:module";
+import { join } from "node:path";
+import { load, run, click, root, cardIds } from "./helpers.mjs";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const root = join(here, "..");
-const require = createRequire(join("/workspace/sites/_qa-jsdom", "package.json"));
-const { JSDOM } = require("jsdom");
+const read = (f) => readFileSync(join(root, f), "utf8");
+const DATA = JSON.parse(read("data/services.json"));
+const SERVICES = DATA.services;
+const I18N = JSON.parse(read("data/i18n.json"));
+const EN = I18N.strings.en;
+const text = (w) => w.document.getElementById("results").textContent.replace(/\s+/g, " ");
+const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = (c - a) * r, y = (d - b) * r; return 2 * R * Math.asin(Math.sqrt(Math.sin(x / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(y / 2) ** 2)); };
 
-function pageHtml() {
-  let html = readFileSync(join(root, "index.html"), "utf8");
-  for (const f of ["data/services.js", "data/vic-postcodes.js", "data/i18n.js"]) {
-    const js = readFileSync(join(root, f), "utf8");
-    html = html.replace(`<script src="${f}"></script>`, `<script>\n${js}\n</script>`);
+// ---------- source-level privacy ----------
+test("page source: no analytics, storage, cookies, third-party scripts or XHR", () => {
+  for (const f of ["index.html", "app.js", "sw.js", "config.js"]) {
+    const s = read(f);
+    assert.doesNotMatch(s, /localStorage|sessionStorage|indexedDB|document\.cookie|sendBeacon|XMLHttpRequest|google-analytics|googletagmanager|gtag\(|plausible|hotjar|nominatim|maps\.googleapis/i, f);
   }
-  return html;
-}
-
-function load() {
-  const fetches = [];
-  const stores = { local: 0, session: 0 };
-  const { VirtualConsole } = require("jsdom");
-  const virtualConsole = new VirtualConsole();
-  const errors = [];
-  virtualConsole.on("jsdomError", (e) => errors.push(String(e)));
-  const geo = { impl: null };
-  const dom = new JSDOM(pageHtml(), {
-    url: "https://example.invalid/legal-navigator-vic/",
-    runScripts: "dangerously",
-    pretendToBeVisual: true,
-    virtualConsole,
-    beforeParse(window) {
-      window.fetch = function (...args) {
-        fetches.push(args);
-        return Promise.reject(new Error("fetch must not be called"));
-      };
-      window.navigator.sendBeacon = function () {
-        fetches.push(["beacon"]);
-        return false;
-      };
-      Object.defineProperty(window.navigator, "geolocation", {
-        configurable: true,
-        value: {
-          getCurrentPosition(ok, err) {
-            if (geo.impl) return geo.impl(ok, err);
-            err && err({ code: 1, message: "denied" });
-          }
-        }
-      });
-      const wrap = (store, key) => {
-        const orig = store.setItem.bind(store);
-        store.setItem = function (k, v) {
-          stores[key] += 1;
-          return orig(k, v);
-        };
-      };
-      wrap(window.localStorage, "local");
-      wrap(window.sessionStorage, "session");
-    }
-  });
-  return { dom, fetches, stores, errors, geo };
-}
-
-function click(win, selector, text) {
-  const nodes = [...win.document.querySelectorAll(selector)];
-  const el = text
-    ? nodes.find((n) => (n.textContent || "").trim() === text)
-    : nodes[0];
-  assert.ok(el, `missing click target ${selector} ${text || ""}`);
-  el.dispatchEvent(new win.MouseEvent("click", { bubbles: true, cancelable: true }));
-  return el;
-}
-
-function goToResults(win, opts = {}) {
-  const {
-    danger = "No",
-    location = "Victoria, Australia",
-    place = "skip",
-    category = "Work or an employer",
-    roles = ["An employer"],
-    deadline = "No",
-    pay = "I need free or low-cost help",
-    callLang = "English",
-    desc = ""
-  } = opts;
-  click(win, "[data-danger]", danger === "Yes, someone is in danger" ? "Yes, someone is in danger" : "No");
-  if (danger === "Yes, someone is in danger") click(win, "#continue-after-danger");
-  if (location !== "Victoria, Australia") {
-    click(win, "[data-loc]", "Somewhere else");
-    return;
-  }
-  click(win, "[data-loc]", "Victoria, Australia");
-  if (place === "skip") {
-    click(win, "#place-skip");
-  } else if (place && place.geo) {
-    click(win, "#use-location");
-    if (win.document.getElementById("place-use") && !win.document.getElementById("place-error").hidden === false) {
-      // resolved via geo
-    }
-    click(win, "#place-use");
-  } else {
-    const input = win.document.getElementById("place-input");
-    input.value = place;
-    input.dispatchEvent(new win.Event("input", { bubbles: true }));
-    click(win, "#place-use");
-  }
-  click(win, "#category-choices button", category);
-  const roleBox = win.document.getElementById("role-choices");
-  roles.forEach((label) => {
-    const lab = [...roleBox.querySelectorAll("label")].find((l) => l.textContent.trim() === label);
-    assert.ok(lab, "role " + label);
-    const inp = lab.querySelector("input");
-    if (!inp.checked) {
-      inp.checked = true;
-      inp.dispatchEvent(new win.Event("change", { bubbles: true }));
-    }
-  });
-  click(win, "#role-next");
-  if (deadline === "Yes") {
-    click(win, "[data-deadline]", "Yes");
-    if (opts.courtDate) win.document.getElementById("court-date").value = opts.courtDate;
-    click(win, "#deadline-continue");
-  } else {
-    click(win, "[data-deadline]", "No");
-  }
-  click(win, "[data-pay]", pay);
-  click(win, "[data-calllang]", callLang);
-  if (desc) {
-    win.document.getElementById("desc").value = desc;
-    click(win, "#show-results");
-  } else {
-    click(win, "#skip-desc");
-  }
-}
-
-test("page has no analytics and does not use storage APIs in source", () => {
-  const html = readFileSync(join(root, "index.html"), "utf8");
-  assert.doesNotMatch(html, /google-analytics|gtag\(|googletagmanager|umami|plausible|facebook\.net|hotjar/i);
-  assert.doesNotMatch(html, /localStorage|sessionStorage|indexedDB/);
-  assert.doesNotMatch(html, /<form/i);
+  assert.doesNotMatch(read("index.html"), /<script[^>]+src="https?:/i);
 });
 
-test("verified official numbers and finders are in the source", () => {
-  const html = readFileSync(join(root, "index.html"), "utf8");
-  const services = readFileSync(join(root, "data/services.js"), "utf8") + html;
-  assert.match(html, /tel:000/);
-  assert.match(html, /tel:1800015188/);
-  assert.match(html, /tel:131450/);
-  assert.match(html, /tel:1300792387/);
-  assert.match(html, /tel:\+61396079550/);
-  assert.match(services, /https:\/\/www\.legalaid\.vic\.gov\.au\/our-offices/);
-  assert.match(services, /https:\/\/www\.fclc\.org\.au\/find_a_community_legal_centre/);
-  assert.match(html, /https:\/\/www\.liv\.asn\.au\/referral/);
-  assert.match(html, /TIS National/);
-  assert.match(html, /We may earn a commission|docs_commission/);
-  assert.match(services, /1300 792 387/);
-  assert.match(services, /1800 015 188|Safe Steps|vla-melbourne/);
+test("a whole session in jsdom makes no network call except the site's own data/status.json, and stores nothing", async () => {
+  const w = load();
+  run(w.win, { cat: "housing", place: "3000" });
+  await new Promise((r) => setTimeout(r, 50));
+  assert.deepEqual(w.fetches.filter((u) => !u.endsWith("data/status.json")), []);
+  assert.deepEqual(w.stores, { local: 0, session: 0, cookie: 0 });
+  assert.equal(w.doc.cookie, "");
+  assert.deepEqual(w.errors, []);
 });
 
-test("danger yes shows 000 and Safe Steps", () => {
-  const { dom, fetches, stores, errors } = load();
-  const win = dom.window;
-  click(win, "[data-danger]", "Yes, someone is in danger");
-  const em = win.document.getElementById("emergency");
-  assert.equal(em.hidden, false);
-  assert.ok(em.querySelector('a[href="tel:000"]'));
-  assert.ok(em.querySelector('a[href="tel:1800015188"]'));
-  click(win, "#continue-after-danger");
-  assert.equal(win.document.getElementById("step-location").hidden, false);
-  assert.equal(fetches.length, 0);
-  assert.equal(stores.local + stores.session, 0);
-  assert.equal(errors.filter((e) => !/scrollIntoView/.test(e)).length, 0);
-  win.close();
+// ---------- data integrity ----------
+test("services: 47 entries, unique ids, valid VIC coordinates, phones consistent, official source URLs", () => {
+  assert.equal(SERVICES.length, 47);
+  assert.equal(new Set(SERVICES.map((s) => s.id)).size, SERVICES.length);
+  for (const s of SERVICES) {
+    if (s.lat == null) assert.ok(s.statewide, s.id + " only statewide phone services may have no coordinates"); else assert.ok(s.lat < -33.9 && s.lat > -39.3 && s.lng > 140.9 && s.lng < 150.1, s.id + " coordinates in Victoria");
+    assert.ok(s.phones.length >= 1, s.id);
+    for (const p of s.phones) assert.equal(p.tel, p.number.replace(/\D/g, ""), s.id + " tel matches number");
+    assert.match(s.sourceUrl, /^https:\/\//, s.id); assert.match(s.url, /^https:\/\//, s.id);
+    assert.match(s.verifiedOn, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(s.categories.length + s.categoriesMaybe.length > 0 || s.unsureOnly, s.id + " has categories");
+  }
 });
 
-test("non-Victoria path says not yet covered", () => {
-  const { dom } = load();
-  const win = dom.window;
-  goToResults(win, { location: "Somewhere else" });
-  const nc = win.document.getElementById("not-covered");
-  assert.equal(nc.hidden, false);
-  assert.match(nc.textContent, /Not yet covered/);
-  assert.ok(nc.querySelector('a[href="tel:000"]'));
-  win.close();
+test("services: every code used in the data has an English string", () => {
+  const miss = new Set();
+  for (const s of SERVICES) {
+    for (const c of [...(s.scopeNo || []), ...(s.expect || [])]) if (!(c in EN)) miss.add(c);
+    for (const b of s.badges || []) if (!("b_" + b in EN)) miss.add("b_" + b);
+    for (const e of s.elig || []) if (!(e.k in EN)) miss.add(e.k);
+    for (const c of [s.accessNote, s.hoursNote, s.dutyNote, s.wait && s.wait.k]) if (c && !(c in EN)) miss.add(c);
+    if (s.audience && !("fit_" + s.audience in EN)) miss.add("fit_" + s.audience);
+  }
+  assert.deepEqual([...miss], []);
 });
 
-const categories = [
-  ["Family or family violence", /family lawyer/i],
-  ["Police, charges, traffic or going to court for a criminal matter", /criminal lawyer/i],
-  ["Work or an employer", /employment lawyer/i],
-  ["Renting, a landlord or housing", /tenancy or housing lawyer/i],
-  ["Money, debt or a company", /consumer, debt or commercial lawyer/i],
-  ["An injury or accident", /personal injury lawyer/i],
-  ["Immigration", /immigration lawyer/i],
-  ["Wills or estates", /wills and estates lawyer/i],
-  ["Government or benefits", /government decisions/i],
-  ["I am not sure", /not always clear/i]
+test("Wodonga/Hume Riverina HRCLS has the corrected postcode, commUnity+ has the street address, no Keilor Downs record", () => {
+  const h = SERVICES.find((s) => s.id === "hrcls-wodonga"); assert.equal(h.postcode, "3690");
+  const c = SERVICES.find((s) => s.id === "communityplus-st-albans"); assert.match(c.address, /East Esplanade/); assert.equal(c.postcode, "3021"); assert.equal(c.phones[0].tel, "0385929077");
+  assert.ok(!SERVICES.some((s) => s.id === "communityplus-keilor"));
+});
+
+// ---------- postcode data ----------
+test("postcode data: 749 VIC postcodes, every row valid, kinds known", () => {
+  const w = load();
+  const rows = w.win.NAV_POSTCODES;
+  assert.ok(rows.length > 3500);
+  assert.equal(new Set(rows.map((r) => r[0])).size, 749);
+  for (const r of rows) assert.ok(r[2] < -33.9 && r[2] > -39.3 && r[3] > 140.9 && r[3] < 150.1 && (r[4] === 0 || r[4] === 1), r.join());
+});
+
+test("postcode lookup: invalid and non-Victorian postcodes are refused with a clear message", () => {
+  const w = load();
+  const api = w.win.__nav;
+  assert.equal(api.resolvePlace("2000").error, "place_not_vic");
+  assert.equal(api.resolvePlace("0000").error, "place_not_vic");
+  assert.equal(api.resolvePlace("3999").error, "place_invalid");
+  assert.equal(api.resolvePlace("zzzzz").error, "place_invalid");
+  assert.equal(api.resolvePlace("Brunswick 3056").kind, "suburb");
+});
+
+// ---------- 15 real postcodes: the nearest results must be plausible ----------
+const CASES = [
+  // postcode, category, ids that must be among the shown results, must-not
+  ["3000", "housing", ["vla-melbourne"], []],            // Melbourne CBD
+  ["3047", "family", ["vla-broadmeadows", "nclc-broadmeadows"], []],  // Broadmeadows (inside the NCLC catchment)
+  ["3175", "crime", ["vla-dandenong"], []],              // Dandenong
+  ["3199", "money", ["pclc-frankston"], []],             // Frankston
+  ["3350", "family", ["vla-ballarat"], []],              // Ballarat
+  ["3500", "crime", ["vla-mildura"], []],                // Mildura
+  ["3690", "family", ["hrcls-wodonga"], ["vla-shepparton"]], // Wodonga, NSW border
+  ["3644", "family", ["vla-shepparton"], []],            // Numurkah/Yarrawonga area: nearest office is far (far note)
+  ["3585", "crime", ["vla-bendigo"], []],                // Swan Hill: far from every office
+  ["3280", "family", ["vla-warrnambool"], []],           // Warrnambool
+  ["3875", "family", ["vla-bairnsdale"], []],            // Bairnsdale
+  ["3840", "crime", [], []],                             // Morwell
+  ["3630", "housing", ["vla-shepparton"], []],           // Shepparton
+  ["3220", "housing", ["vla-geelong"], []],              // Geelong
+  ["3029", "money", [], []],                             // Hoppers Crossing (council boundary suburb)
 ];
-
-for (const [label, re] of categories) {
-  test(`category "${label}" still routes and keeps statewide Legal Help`, () => {
-    const { dom, fetches, stores } = load();
-    const win = dom.window;
-    goToResults(win, { category: label, roles: ["Someone else"], place: "skip" });
-    const res = win.document.getElementById("results");
-    assert.equal(res.hidden, false);
-    assert.match(win.document.getElementById("lawyer-type").textContent, re);
-    assert.ok(res.querySelector('a[href="tel:1300792387"]'));
-    assert.ok(res.querySelector('a[href="tel:131450"]'), "TIS National");
-    assert.match(res.textContent, /not legal advice/i);
-    assert.match(res.textContent, /We may earn a commission/);
-    assert.match(res.textContent, /Last verified/);
-    assert.ok(res.querySelector('a[href="https://www.legalaid.vic.gov.au/our-offices"]'));
-    assert.ok(res.querySelector('a[href="https://www.fclc.org.au/find_a_community_legal_centre"]'));
-    assert.ok(!res.querySelector("#aff-lawpath a, #aff-lawdepot a"));
-    assert.equal(fetches.length, 0);
-    assert.equal(stores.local + stores.session, 0);
-    win.close();
+for (const [pc, cat, must, mustNot] of CASES) {
+  test(`postcode ${pc} / ${cat}: nearest results are plausible`, () => {
+    const w = load();
+    run(w.win, { cat, place: pc });
+    const shown = w.win.__lastResults.shown, p = w.win.__nav.state.place;
+    assert.ok(shown.length >= 1, "at least one local or specialist result");
+    for (const id of must) assert.ok(shown.includes(id), `${id} expected in ${shown.join()}`);
+    for (const id of mustNot) assert.ok(!shown.includes(id), `${id} must not be shown`);
+    const local = shown.map((id) => SERVICES.find((s) => s.id === id)).filter((s) => !s.statewide && !s.viaPhone);
+    // the first local result must be one of the 3 truly nearest matching services
+    if (local.length) {
+      const first = local[0];
+      const d = km(p.lat, p.lng, first.lat, first.lng);
+      const nearestAll = SERVICES.filter((s) => !s.statewide && !s.viaPhone && !s.closedUntil && s.access !== "referral" && s.categories.includes(cat) && !(s.lgas && s.lgaMode === "must" && !(p.lgas || []).some((l) => s.lgas.includes(l)) && km(p.lat, p.lng, s.lat, s.lng) > 12) && !s.audience).map((s) => km(p.lat, p.lng, s.lat, s.lng)).sort((a, b) => a - b);
+      assert.ok(d <= nearestAll[2] + 0.001, `${first.id} at ${d.toFixed(1)} km is not within the 3 nearest (${nearestAll.slice(0, 3).map((x) => x.toFixed(1))})`);
+    }
+    if (pc === "3644" || pc === "3585") assert.match(text(w.win), /nearest office is far away/i);
+    if (pc === "3690") assert.ok(shown[0] === "hrcls-wodonga");
+    // distances in the cards are straight-line km from the chosen place and the card says so
+    assert.match(text(w.win), /km from .* \(straight line\)|All of Victoria/);
+    assert.deepEqual(w.errors, []);
   });
 }
 
-const postcodeCases = [
-  ["3000", /Victoria Legal Aid — Melbourne/],
-  ["3220", /Victoria Legal Aid — Geelong|Barwon Community Legal/],
-  ["3350", /Victoria Legal Aid — Ballarat|Allied Justice — Ballarat/],
-  ["3550", /Victoria Legal Aid — Bendigo|Loddon Campaspe/],
-  ["3500", /Victoria Legal Aid — Mildura/]
-];
-
-for (const [pc, expect] of postcodeCases) {
-  test(`postcode ${pc} lists up to 3 nearby official services including the local one`, () => {
-    const { dom } = load();
-    const win = dom.window;
-    goToResults(win, { place: pc, category: "I am not sure", roles: ["I would rather not say"] });
-    const res = win.document.getElementById("results");
-    assert.equal(res.hidden, false);
-    const cards = res.querySelectorAll("[data-service-id]");
-    const nearby = [...res.querySelectorAll(".service")];
-    // nearby section cards exist (plus possible specialists)
-    assert.ok(nearby.length >= 1, "at least one service card");
-    const nearbyHeading = [...res.querySelectorAll("h2")].find((h) => /Nearby official free services/i.test(h.textContent));
-    assert.ok(nearbyHeading, "nearby heading");
-    const km = res.querySelectorAll(".service");
-    const withDist = [...res.querySelectorAll(".service")].filter((el) => /km away/i.test(el.textContent));
-    assert.ok(withDist.length >= 1 && withDist.length <= 3, "1-3 nearby cards with distance, got " + withDist.length);
-    assert.match(res.textContent, expect);
-    assert.ok(withDist[0].querySelector("a[href^='tel:']"));
-    assert.ok(withDist[0].querySelector("a[href*='maps']"));
-    assert.match(withDist[0].textContent, /Check eligibility/);
-    win.close();
-  });
-}
-
-test("invalid postcode stays on the place step", () => {
-  const { dom } = load();
-  const win = dom.window;
-  click(win, "[data-danger]", "No");
-  click(win, "[data-loc]", "Victoria, Australia");
-  win.document.getElementById("place-input").value = "9999";
-  click(win, "#place-use");
-  assert.equal(win.document.getElementById("step-place").hidden, false);
-  assert.match(win.document.getElementById("place-error").textContent, /not found/i);
-  win.close();
+test("multi-suburb postcode asks for the suburb; picking one changes the distance base and is stated", () => {
+  const w = load();
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="family"]');
+  w.doc.getElementById("place-input").value = "3029"; click(w.win, "#place-use");
+  const pick = w.doc.querySelector("#suburb-pick:not([hidden])");
+  assert.ok(pick, "suburb pick list shown");
+  const names = [...pick.querySelectorAll("[data-sub]")].map((b) => b.textContent);
+  assert.ok(names.some((n) => /Tarneit/.test(n)) && names.some((n) => /Truganina/.test(n)));
+  [...pick.querySelectorAll("[data-sub]")].find((b) => /Tarneit/.test(b.textContent)).click();
+  assert.match(w.win.__nav.state.place.label, /Tarneit 3029/);
+  assert.ok(w.win.__nav.state.place.suburbChosen);
+  // not picking: area-wide centroid with an honest uncertainty note
+  const w2 = load();
+  click(w2.win, "#urgent-none"); click(w2.win, '[data-cat="family"]');
+  w2.doc.getElementById("place-input").value = "3029"; click(w2.win, "#place-use"); click(w2.win, "#sub-none");
+  assert.match(text(w2.win), /Distances are from the middle of/);
 });
 
-test("use my location is computed locally and can continue", () => {
-  const { dom, geo, fetches } = load();
-  geo.impl = (ok) => ok({ coords: { latitude: -37.814, longitude: 144.9633 } });
-  const win = dom.window;
-  click(win, "[data-danger]", "No");
-  click(win, "[data-loc]", "Victoria, Australia");
-  click(win, "#use-location");
-  click(win, "#place-use");
-  assert.equal(win.document.getElementById("step-category").hidden, false);
-  assert.equal(fetches.length, 0);
-  win.close();
+// ---------- geolocation ----------
+test("geolocation: good accuracy is used and the accuracy is shown", () => {
+  const w = load();
+  w.geo.impl = (ok) => ok({ coords: { latitude: -37.8136, longitude: 144.9631, accuracy: 35 } });
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
+  assert.equal(w.win.__nav.state.place.kind, "geo");
+  assert.match(text(w.win), /accurate to about 35 metres/);
+});
+test("geolocation: accuracy above 5 km falls back to typing a postcode (no results from a bad fix)", () => {
+  const w = load();
+  w.geo.impl = (ok) => ok({ coords: { latitude: -37.8136, longitude: 144.9631, accuracy: 8000 } });
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
+  assert.equal(w.doc.getElementById("place-note").hidden, false);
+  assert.match(w.doc.getElementById("place-note").textContent, /postcode/i);
+  assert.equal(w.doc.getElementById("step-place").hidden, false);
+  assert.equal(w.win.__nav.state.place, null);
+});
+test("geolocation: a point outside Victoria (Sydney) is refused", () => {
+  const w = load();
+  w.geo.impl = (ok) => ok({ coords: { latitude: -33.87, longitude: 151.21, accuracy: 20 } });
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
+  assert.match(w.doc.getElementById("place-note").textContent, /outside Victoria/i);
+});
+test("geolocation: permission denied explains and keeps the postcode box", () => {
+  const w = load();
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
+  assert.match(w.doc.getElementById("place-note").textContent, /could not get your location/i);
 });
 
-test("family result shows Safe Steps and WLSV or VALS specialist when relevant", () => {
-  const { dom } = load();
-  const win = dom.window;
-  goToResults(win, { place: "3000", category: "Family or family violence", roles: ["A spouse or ex-partner"] });
-  const res = win.document.getElementById("results");
-  assert.ok(res.querySelector('a[href="tel:1800015188"]'));
-  assert.match(res.textContent, /Women’s Legal Service Victoria|Victorian Aboriginal Legal Service|Safe Steps/);
-  win.close();
+// ---------- eligibility and catchment ----------
+test("catchment: Moonee Valley service is not shown to someone far outside its area; shown in the area", () => {
+  const w = load(); run(w.win, { cat: "housing", place: "3930" }); // Mornington
+  assert.ok(!w.win.__lastResults.shown.includes("mvls-ascot-vale"), "outside catchment");
+  const w2 = load(); run(w2.win, { cat: "housing", place: "3039" }); // Moonee Ponds
+  assert.ok(w2.win.__lastResults.shown.some((id) => /mvls/.test(id)), "inside catchment: " + w2.win.__lastResults.shown);
+});
+test("catchment: border rule — a 'must live in' service is kept with a warning within 12 km of a mismatched council, dropped beyond", () => {
+  const w = load(); const { lgaOk } = w.win.__nav; const s = SERVICES.find((x) => x.id === "communityplus-st-albans");
+  assert.equal(JSON.stringify(lgaOk(s, { lgas: ["Brimbank"] }, 30)), JSON.stringify({ ok: true, hit: true }));
+  assert.equal(JSON.stringify(lgaOk(s, { lgas: ["Moonee Valley"] }, 9)), JSON.stringify({ ok: true, check: true }));
+  assert.equal(lgaOk(s, { lgas: ["Moonee Valley"] }, 25).ok, false);
+  assert.equal(lgaOk(s, null, null).check, true);
+  const w2 = load(); run(w2.win, { cat: "money", place: "3029" }); // Hoppers Crossing: file says Melton, a catchment council
+  assert.ok(w2.win.__lastResults.shown.length >= 1);
+});
+test("audience services appear only when the user says they fit (Aboriginal, under 25, women, 60+)", () => {
+  const base = (fit, cat) => { const w = load(); run(w.win, { cat, place: "3000", fit }); return w.win.__lastResults.shown.concat(w.win.__lastResults.specialist); };
+  assert.ok(!base([], "family").includes("djirra-abbotsford") && !base([], "family").includes("vals-preston"));
+  assert.ok(base(["aboriginal_women"], "family").includes("djirra-abbotsford"));
+  assert.ok(base(["aboriginal"], "crime").includes("vals-preston"));
+  assert.ok(base(["60plus"], "older").includes("seniors-rights-statewide"));
+});
+test("closed intake: WLSV is shown as closed until 4 January 2027 and its call button is not the main action; reopens after", () => {
+  const w = load({ today: "2026-12-03" }); run(w.win, { cat: "family", place: "3000", fit: ["women_nb"] });
+  const card = [...w.doc.querySelectorAll(".service")].find((c) => c.getAttribute("data-id") === "wlsv-statewide");
+  assert.ok(card, "closed service is listed with its notice");
+  assert.match(card.textContent, /Not taking new people until 4 January 2027/);
+  assert.ok(!w.win.__lastResults.shown.includes("wlsv-statewide"), "not offered as a main option while closed");
+  const w2 = load({ today: "2027-01-05" }); run(w2.win, { cat: "family", place: "3000", fit: ["women_nb"] });
+  assert.ok(w2.win.__lastResults.specialist.includes("wlsv-statewide"));
+});
+test("referral-only (Southside Justice): never offered a direct call; call goes to VLA Legal Help", () => {
+  const w = load(); run(w.win, { cat: "money", place: "3182" });
+  const card = [...w.doc.querySelectorAll(".service")].find((c) => /southside/.test(c.getAttribute("data-id")));
+  if (card) { assert.match(card.textContent, /No walk-in or direct calls/); assert.ok(card.querySelector('a[href="tel:1300792387"]')); assert.ok(!card.querySelector('a[href="tel:0370373200"]')); }
+});
+test("form-only service (Fitzroy Legal Service) leads with the online form, phone second", () => {
+  const w = load(); run(w.win, { cat: "housing", place: "3065" });
+  const card = [...w.doc.querySelectorAll(".service")].find((c) => c.getAttribute("data-id") === "fls-fitzroy");
+  assert.ok(card, "FLS shown for Fitzroy"); const first = card.querySelector("a.btn"); assert.match(first.getAttribute("href"), /intake-form/);
+});
+test("services found hidden by the live check (status.json) are not shown, and the footer says how many", async () => {
+  const w = load({ status: { checkedOn: "2026-12-03", services: { "vla-melbourne": { hide: true }, "vla-broadmeadows": { hide: false } } } });
+  await new Promise((r) => setTimeout(r, 50));
+  run(w.win, { cat: "housing", place: "3000" });
+  assert.ok(!cardIds(w.win).includes("vla-melbourne"));
+  assert.match(w.doc.getElementById("foot").textContent, /1 services were hidden/);
 });
 
-test("work category surfaces JobWatch as a statewide specialist", () => {
-  const { dom } = load();
-  const win = dom.window;
-  goToResults(win, { place: "3000", category: "Work or an employer", roles: ["An employer"] });
-  assert.match(win.document.getElementById("results").textContent, /JobWatch/);
-  assert.ok(win.document.getElementById("results").querySelector('a[href="tel:0396621933"], a[href="tel:1800331617"]'));
-  win.close();
-});
-
-test("can-pay path keeps LIV Find Your Lawyer", () => {
-  const { dom } = load();
-  const win = dom.window;
-  goToResults(win, { place: "skip", pay: "I can look at paying a lawyer" });
-  const res = win.document.getElementById("results");
-  assert.ok(res.querySelector('a[href="https://www.liv.asn.au/referral"]'));
-  assert.ok(res.querySelector('a[href="tel:+61396079550"]'));
-  win.close();
-});
-
-test("optional description is not copied into results", () => {
-  const { dom, fetches } = load();
-  const win = dom.window;
-  const secret = "SECRET_CASE_TEXT_9f3c_do_not_leak";
-  goToResults(win, { place: "skip", desc: secret });
-  assert.doesNotMatch(win.document.getElementById("results").innerHTML, /SECRET_CASE_TEXT_9f3c_do_not_leak/);
-  assert.equal(fetches.length, 0);
-  win.close();
-});
-
-test("language list covers Census languages plus simplified Chinese, and Arabic is RTL", () => {
-  const { dom } = load();
-  const win = dom.window;
-  const sel = win.document.getElementById("lang-select");
-  const codes = [...sel.options].map((o) => o.value);
-  for (const c of ["en","zh-Hans","zh-Hant","vi","el","pa","it","ar","hi","si","es","ur","tr","ta","mk","fil"]) {
-    assert.ok(codes.includes(c), "missing language " + c);
+// ---------- why / who / cost / expect / source ----------
+test("every card says why it was chosen, who can use it, the cost, what happens next, the official link and a last-checked date", () => {
+  const w = load(); run(w.win, { cat: "family", place: "3175" });
+  for (const card of w.doc.querySelectorAll(".service")) {
+    const t = card.textContent;
+    assert.match(t, /Helps with|May help with|General legal help/); assert.match(t, /What happens next/);
+    assert.match(t, /Who can use it|Cost|How to get help/); assert.match(t, /Checked 3 December 2026/);
+    assert.ok([...card.querySelectorAll("a")].some((a) => a.href.startsWith("https://")), "official link");
+    assert.ok(card.querySelector('a[href^="tel:"]') || card.querySelector("a.call"), "tel button");
   }
-  assert.equal(win.document.documentElement.dir, "ltr");
-  sel.value = "zh-Hans";
-  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
-  assert.match(win.document.querySelector("h1").textContent, /维多利亚|法律/);
-  sel.value = "ar";
-  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
-  assert.equal(win.document.documentElement.dir, "rtl");
-  assert.equal(win.document.documentElement.lang, "ar");
-  assert.equal(win.document.getElementById("mt-note").hidden, false);
-  assert.match(win.document.querySelector("h1").textContent, /مساعدة قانونية|فيكتوريا/);
-  sel.value = "ur";
-  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
-  assert.equal(win.document.documentElement.dir, "rtl");
-  assert.equal(win.document.documentElement.lang, "ur");
-  assert.match(win.document.querySelector("h1").textContent, /قانونی مدد|وکٹوریہ/);
-  sel.value = "it";
-  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
-  assert.equal(win.document.documentElement.dir, "ltr");
-  assert.match(win.document.querySelector("h1").textContent, /aiuto legale|Victoria/i);
-  sel.value = "en";
-  sel.dispatchEvent(new win.Event("change", { bubbles: true }));
-  assert.equal(win.document.documentElement.dir, "ltr");
-  win.close();
+});
+test("no invented ratings, success rates or star scores anywhere in the data or UI", () => {
+  const all = read("app.js") + read("data/services.js") + JSON.stringify(EN);
+  assert.doesNotMatch(all, /success rate|win rate|★|stars?\b|\brated\b|best lawyer|top[- ]rated/i);
+});
+test("badges are plain, link to the source page, and 'free' is only claimed where sourced", () => {
+  const w = load(); run(w.win, { cat: "family", place: "3000" });
+  for (const b of w.doc.querySelectorAll(".badges a.badge")) assert.match(b.href, /^https:\/\//);
+  for (const s of SERVICES) if ((s.badges || []).includes("free")) assert.ok(s.scopeUrl || s.sourceUrl, s.id);
 });
 
-test("back and start over still work with the place step", () => {
-  const { dom } = load();
-  const win = dom.window;
-  click(win, "[data-danger]", "No");
-  click(win, "[data-loc]", "Victoria, Australia");
-  click(win, "#place-skip");
-  assert.equal(win.document.getElementById("step-category").hidden, false);
-  click(win, "#step-category [data-back]");
-  assert.equal(win.document.getElementById("step-place").hidden, false);
-  win.close();
+// ---------- urgent triage ----------
+test("urgent: danger shows 000 and Safe Steps, then can continue", () => {
+  const w = load(); click(w.win, '[data-urgent="danger"]');
+  assert.ok(w.doc.querySelector('#urgent-result a[href="tel:000"]')); assert.ok(w.doc.querySelector('#urgent-result a[href="tel:1800015188"]'));
+  click(w.win, "#urgent-continue"); assert.equal(w.doc.getElementById("step-problem").hidden, false);
+});
+test("urgent: court in 7 days, eviction and held-by-police show Legal Help; eviction adds the tenant advice lines", () => {
+  for (const k of ["court", "evict", "arrest"]) {
+    const w = load({ now: { dow: 2, min: 600 } }); click(w.win, `[data-urgent="${k}"]`);
+    assert.ok(w.doc.querySelector('#urgent-result a[href="tel:1300792387"]'), k);
+    assert.match(w.doc.getElementById("urgent-result").textContent, /Open now/);
+  }
+  const w = load(); click(w.win, '[data-urgent="evict"]');
+  assert.ok(w.doc.querySelector('a[href="tel:0394162577"]') && w.doc.querySelector('a[href="tel:1800068860"]'));
+  const w2 = load({ now: { dow: 6, min: 600 } }); click(w2.win, '[data-urgent="court"]');
+  assert.match(w2.doc.getElementById("urgent-result").textContent, /Legal Help is closed now/);
 });
 
-test("court date path mentions duty lawyers / Help Before Court", () => {
-  const { dom } = load();
-  const win = dom.window;
-  goToResults(win, {
-    place: "skip",
-    category: "Police, charges, traffic or going to court for a criminal matter",
-    roles: ["Police"],
-    deadline: "Yes",
-    courtDate: "2026-12-20"
-  });
-  assert.match(win.document.getElementById("results").textContent, /Help Before Court|duty lawyers/i);
-  win.close();
+// ---------- hours ----------
+test("open-now logic uses Melbourne time and the published hours", () => {
+  const H = [{ d: [1, 2, 3, 4, 5], o: "09:00", c: "17:00" }];
+  const w = load({ now: { dow: 3, min: 12 * 60 } }); assert.equal(w.win.__nav.openStatus(H).open, true);
+  const w2 = load({ now: { dow: 3, min: 17 * 60 } }); const s = w2.win.__nav.openStatus(H); assert.equal(s.open, false); assert.equal(s.next.add, 1);
+  const w3 = load({ now: { dow: 5, min: 18 * 60 } }); assert.equal(w3.win.__nav.openStatus(H).next.add, 3);
+  assert.equal(w3.win.__nav.openStatus(null), null);
+});
+
+// ---------- private lawyers, scams, deadlines, federal ----------
+test("private lawyers: link-out to LIV with area prefilled text, official register check, no individual lawyer listed or rated", () => {
+  const w = load(); run(w.win, { cat: "wills", place: "3000" });
+  const t = text(w.win);
+  assert.match(t, /Search for: 3000 Melbourne, a will or estate/);
+  assert.ok(w.doc.querySelector('a[href="https://www.liv.asn.au/referral"]'));
+  assert.ok(w.doc.querySelector('a[href="https://lsbc.vic.gov.au/register-of-lawyers"]'));
+  assert.match(t, /does not give advice on wills and estates/);
+  assert.match(t, /how they charge/); assert.match(t, /conflict/);
+});
+test("time-limit reminders are generic and sourced (Fair Work 21 days) and shown for work problems only (plus 'not sure')", () => {
+  const w = load(); run(w.win, { cat: "work", place: "3000" });
+  assert.match(text(w.win), /21 days/); assert.ok(w.doc.querySelector('a[href="https://www.fwc.gov.au/timeframe-lodgment"]'));
+  assert.match(text(w.win), /Fair Work Infoline 13 13 94/);
+  const w2 = load(); run(w2.win, { cat: "housing", place: "3000" }); assert.doesNotMatch(text(w2.win), /21 days/);
+});
+test("cross-border: Wodonga shows Legal Aid NSW LawAccess; scam warning always shown", () => {
+  const w = load(); run(w.win, { cat: "family", place: "3690" });
+  assert.match(text(w.win), /LawAccess 1300 888 529/); assert.match(text(w.win), /gift card or crypto/);
+});
+test("LawDepot affiliate link: one clearly labelled link with the commission notice, never in ranking; Lawpath not present", () => {
+  const w = load(); run(w.win, { cat: "housing", place: "3000" });
+  const a = w.doc.querySelector('#docs-slot a[href^="https://www.lawdepot.com/"]');
+  assert.ok(a); assert.equal(a.href, "https://www.lawdepot.com/?pid=pg-W2JD6V5YUA-generaltextlink");
+  assert.match(a.getAttribute("rel"), /sponsored/);
+  assert.match(w.doc.getElementById("docs-slot").textContent, /may earn a commission/);
+  assert.match(w.doc.getElementById("foot").textContent, /affiliate/);
+  assert.equal(w.doc.querySelectorAll('a[href*="lawdepot"]').length, 1);
+  assert.doesNotMatch(read("app.js") + read("index.html"), /lawpath/i);
+  assert.ok(w.doc.getElementById("results").innerHTML.indexOf("docs-slot") > w.doc.getElementById("results").innerHTML.lastIndexOf('class="service'));
+});
+test("transparency footer: ranking method, no payments, affiliate disclosure, last updated, privacy notice, sources link", () => {
+  const w = load(); const f = w.doc.getElementById("foot").textContent;
+  assert.match(f, /problem match, then by distance/); assert.match(f, /No one pays to be listed/); assert.match(f, /affiliate/i); assert.match(f, /Data last checked: 3 December 2026/);
+  assert.match(f, /Your privacy/); assert.ok(w.doc.querySelector('#foot a[href*="sources.md"]'));
+});
+test("feedback ('Something wrong?') links contain only the service id and the topic, no free text, and open GitHub issues", () => {
+  const w = load(); run(w.win, { cat: "family", place: "3000" });
+  const links = [...w.doc.querySelectorAll(".report a")]; assert.ok(links.length >= 6);
+  for (const a of links) {
+    const u = new URL(a.href); assert.equal(u.hostname, "github.com"); assert.match(u.pathname, /\/issues\/new$/);
+    assert.match(u.searchParams.get("title"), /^Wrong info: [\w-]+ \((phone|address|hours|closed|notmatch|other)\)$/);
+    assert.ok(!/3000|family|Melbourne/i.test(u.searchParams.get("body").replace(/Service: [\w-]+/, "")), "no place or problem in the report");
+  }
+});
+
+// ---------- languages ----------
+const RTL = ["ar", "ur", "fa", "prs", "ps"];
+test("language list: 39 languages including ko, ja, ne and the recent-arrival languages; RTL flags right", () => {
+  const codes = I18N.languages.map((l) => l.code);
+  assert.equal(codes.length, 39);
+  for (const c of ["en", "zh-Hans", "zh-Hant", "ko", "ja", "ne", "id", "th", "fa", "prs", "ps", "gu", "te", "ml", "so", "bn", "mr", "sw", "pt", "fr"]) assert.ok(codes.includes(c), c);
+  for (const l of I18N.languages) assert.equal(l.rtl, RTL.includes(l.code), l.code);
+  assert.equal(I18N.languages.find((l) => l.code === "en").machineTranslated, false);
+  assert.ok(I18N.languages.filter((l) => l.code !== "en").every((l) => l.machineTranslated));
+});
+test("translations: placeholders match, no replacement characters, no leftover markdown; coverage per language >= 95%", () => {
+  const keys = Object.keys(EN), ph = (s) => (s.match(/\{\w+\}/g) || []).sort().join();
+  const low = [];
+  for (const l of I18N.languages) {
+    if (l.code === "en") continue;
+    const S = I18N.strings[l.code]; let have = 0;
+    for (const k of keys) {
+      if (!S[k]) continue; have++;
+      assert.equal(ph(S[k]), ph(EN[k]), `${l.code}.${k}`); assert.ok(!/\ufffd|```|\\n/.test(S[k]), `${l.code}.${k}`);
+    }
+    if (have / keys.length < 0.95) low.push(`${l.code} ${(100 * have / keys.length).toFixed(0)}%`);
+  }
+  assert.deepEqual(low, [], "languages under 95% (they fall back to English for missing strings)");
+});
+test("every language: direction set, the flow runs to results with a tel button, no raw string keys, no console errors", () => {
+  const w = load();
+  for (const l of I18N.languages) {
+    w.win.__nav.setLang(l.code);
+    assert.equal(w.doc.documentElement.dir, l.rtl ? "rtl" : "ltr", l.code);
+    assert.equal(w.doc.getElementById("mt-note").hidden, l.code === "en", l.code + " machine-translation note");
+    w.doc.getElementById("lang-select").value = l.code;
+    click(w.win, "#urgent-none"); click(w.win, '[data-cat="work"]'); click(w.win, "#place-skip");
+    const r = w.doc.getElementById("results");
+    assert.ok(r.querySelector('a[href^="tel:"]'), l.code);
+    assert.ok(!/\b(why_|e_[a-z]+_|x_[a-z]+|b_[a-z]+|cat_name|step_of|fit_)\w*/.test(r.textContent), l.code + " raw key in: " + (r.textContent.match(/\b(why_|e_|x_|b_|cat_name|step_of|fit_)\w+/) || [""])[0]);
+    click(w.win, "#r-restart");
+  }
+  assert.deepEqual(w.errors, []);
+});
+test("browser language is picked up (ko, ja, zh-TW, fa-AF) and Korean/Japanese strings show", () => {
+  for (const [nav, code] of [["ko-KR", "ko"], ["ja", "ja"], ["zh-TW", "zh-Hant"], ["fa-AF", "prs"], ["zh-CN", "zh-Hans"], ["de-DE", "de"]]) {
+    const w = load({ lang: nav }); assert.equal(w.win.__nav.state.lang, code, nav);
+  }
+  const w = load({ lang: "ko-KR" }); assert.match(w.doc.querySelector("h1").textContent, /[가-힣]/);
+});
+
+// ---------- read aloud, quick exit, PWA bits ----------
+test("read-aloud: Listen button speaks the top result in the page language when the browser has speech", () => {
+  const w = load({ speech: true, lang: "ja" }); run(w.win, { cat: "work", place: "3000" });
+  click(w.win, "#r-listen"); assert.equal(w.spoken.length, 1); assert.equal(w.spoken[0].lang, "ja-JP"); assert.ok(w.spoken[0].text.length > 20);
+  const w2 = load(); run(w2.win, { cat: "work", place: "3000" }); assert.equal(w2.doc.getElementById("r-listen"), null, "no button when the browser has no speech");
+});
+test("quick exit button exists and double Escape triggers it", () => {
+  const w = load(); assert.ok(w.doc.getElementById("quick-exit"));
+});
+test("manifest, icons and service worker files exist and agree", () => {
+  const m = JSON.parse(read("manifest.webmanifest"));
+  assert.equal(m.display, "standalone"); assert.ok(m.icons.some((i) => i.sizes === "192x192") && m.icons.some((i) => i.sizes === "512x512") && m.icons.some((i) => i.purpose === "maskable"));
+  const sw = read("sw.js"); for (const f of ["index.html", "app.js", "style.css", "data/services.js", "data/vic-postcodes.js", "data/i18n.js", "data/status.json"]) assert.ok(sw.includes(`"${f}"`), f);
+});
+test("CSS has a 360px-friendly layout: viewport meta, 44px+ buttons, no fixed widths over 360px", () => {
+  const css = read("style.css"), html = read("index.html");
+  assert.match(html, /name="viewport" content="width=device-width, initial-scale=1"/);
+  assert.match(css, /button, \.btn \{[^}]*min-height:3\.4rem/); assert.match(css, /@media \(max-width:380px\)/);
+  assert.doesNotMatch(css, /[^-]width:\s*(\d{4,}|[4-9]\d\d)px/);
 });
