@@ -107,7 +107,7 @@ The old check script reported 43 of 47 services as failed. All 43 were false ala
 - One postcode can have many suburbs. The tool asks the person to pick a suburb. If they do not, it uses the middle of the delivery-area suburbs and says distances can be off by up to X km.
 - “Use my location”: the accuracy is shown. If the accuracy is worse than 5 km, or the point is outside Victoria, it is **not used** and the person is asked for a postcode.
 - Council area (LGA) comes from the same file and is one value per suburb. Border suburbs can be wrong. So a “must live in this council” service is kept, with a warning, if it is within 12 km of the person; it is hidden only when the council is known and the service is farther away.
-- Cross-check against Nominatim on a seeded random sample of 60 delivery-area suburbs: see `data-src/crosscheck-nominatim.json` (median distance and the list over 5 km).
+- Cross-check against Nominatim on a seeded random sample of 60 delivery-area suburbs: result (3 Dec 2026): 60 of 60 found; median 1.3 km, 90th percentile 4.1 km, maximum 10.1 km. Two rural localities were over 5 km (Harston 3616, 5.7 km; Bornes Hill 3379, 10.1 km): OpenStreetMap places those names at a different point than the locality centroid; both are small places and the 12 km catchment buffer covers the difference. Details: `data-src/crosscheck-nominatim.json`.
 - All lookups run in the browser against `data/vic-postcodes.js`. No geocoding service is called while the site is used.
 
 ## Language ranking (recent data, not only the 2021 Census)

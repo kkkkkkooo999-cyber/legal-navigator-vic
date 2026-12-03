@@ -1,0 +1,1234 @@
+{
+"title": {
+"v": "Victoria'da ücretsiz hukuki yardım bulun",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Kimi arayacağınızı gösteriyoruz. Biz avukat değiliz. Bu hukuki tavsiye değildir. Seçtiklerinizi kaydetmiyoruz.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Dil",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Makine çevirisi. İngilizce orijinal metindir. Sözlü tercümana mı ihtiyacınız var? 131 450'yi arayın (ücretsiz, 24 saat).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Quick exit",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Dinle",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Durdur",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Geri",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Yeniden başlat",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "İleri",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Adım {n} / {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Acil bir durum mu?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Şu an birisi tehlikede",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "7 gün veya daha kısa süre içinde mahkemem var",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Evden çıkmam için bir mektup aldım",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Polis tarafından tutuluyorum veya tanıdığım biri tutuluyor",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Acil durum yok. Yardım bulun.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Hemen arayın",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "000'ı arayın (polis, ambulans)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Safe Steps 1800 015 188'i arayın",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps her gün 24 saat açıktır.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Legal Help'i hemen arayın",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Mahkeme yakında. Günün erken saatlerinde arayın. Birçok mahkemede ücretsiz görevli avukatlar yardımcı olur. VLA, mahkemeye gitmeden önce aramanın en iyisi olduğunu söylüyor.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Ceza davası için, Mahkeme Öncesi Yardım 14 gün veya daha fazla süreye ihtiyaç duyar. Daha azsa, mahkemede görevli avukatı isteyin.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Hemen tavsiye alın",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Legal Help'i arayın. Bu kiracı tavsiye hatları Fitzroy Legal Service tarafından listelenmiştir:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Özel kiralama: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Sosyal konut veya pansiyon: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Legal Help'i arayın",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Legal Help'i arayın. Bir aile üyesi veya bir çalışan sizin yerinize arayabilir. Legal Help hafta içi 08:00 - 18:00 saatleri arasında açıktır.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help şu an kapalı. Bir sonraki açılış saatinde arayın. Birisi tehlikedeyse 000'ı arayın.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Ayrıca yerel yardım bulmak istiyorum",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Sorun ne hakkında?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "En yakın olanı seçin. Emin değil misiniz? Sonuncuyu seçin.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Aile, çocuklar veya aile içi şiddet",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Polis, suçlama, para cezası veya mahkeme",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Kiralama veya ev sahibi",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "İş veya patron",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Para, borç veya fatura",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink veya bir hükümet kararı",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Vize veya göçmenlik",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Yaralanma veya araba kazası",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Yaşlı bir kişi zarar görüyor veya itilip kakılıyor",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Vasiyet veya vefat eden biri",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Emin değilim",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Neredesiniz?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Bir posta kodu (3000 gibi) veya semt yazın. Bunu sadece bu sayfada kullanıyoruz.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Posta kodu veya semt",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Buraya yakın yardım bulun",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Konumumu kullan",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Konumunuz bulunuyor...",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Konumunuzu alamadık. Bunun yerine bir posta kodu yazın.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Telefon konumunuz yeterince kesin değil ({m} metre kadar sapma var). Lütfen posta kodunuzu yazın.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Konumunuz Victoria dışında. Bir Victoria posta kodu yazın veya “Atla”yı seçin.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Konum bulundu. Yaklaşık {m} metre hassasiyetle doğru.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Konumunuz bu sayfada kalır. Asla gönderilmez.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Atla. Sadece telefon yardımını göster.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Bunu Victoria'da bulamadık. 3000 gibi bir Victoria posta kodu deneyin.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Bu posta kodu Victoria'da değil. Bu araç sadece Victoria içindir.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "{place} kullanılıyor",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Bu posta kodu birden fazla semti kapsıyor. Daha iyi mesafeler için kendinizinkini seçin:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Semtim burada yok",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Mesafeler {place} merkezinden hesaplanmıştır. {km} km kadar sapma olabilir.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Bunlardan herhangi biri size uyuyor mu? (isteğe bağlı)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "25 yaşın altındayım",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Aborjin veya Torres Boğazı Adalıyım",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Aborjin bir kadınım",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Kadın veya ikili cinsiyet sistemine dahil olmayan biriyim",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "60 yaş veya üzerindeyim",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Tercümana ihtiyacım var",
+"h": "ffb5bd4ac6"
+},
+"w_about": {
+"v": "{v} hakkında",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "{v} öncesinden randevu alın",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "{v} içinde yanıt",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Aramadan önce",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Mektuplar, mahkeme belgeleri, para cezaları, sözleşmeler, e-postalar",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Sorularınızın listesi",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Diğer kişinin veya şirketin adı",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Sağlık kartı, gelir belgesi",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Kalem ve kağıt",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "VLA'nın bir avukatla görüşmeye hazırlanma hakkındaki sayfasından alınmıştır.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Ne söylemeli",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Merhaba. Ücretsiz hukuki yardıma ihtiyacım var.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Sorunum şu konuyla ilgili: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "{place} bölgesinde yaşıyorum.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Bir tercümana ihtiyacım var. Dilim {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Telefonu açtıklarında İngilizce olarak şunu söyleyin:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Kendi dilinizde:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Şunlar için değil",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "vasiyetler ve miras",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "yaralanma tazminatları",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "yaralanma tazminatları",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "iş konuları",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "tüketici sorunları",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "iş sorunları (ayrımcılık hariç)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "iş sorunları",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "çitler ve ağaçlar",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "komşu anlaşmazlıkları",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "ev sahipleri için sorunlar",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "iş, vasıflı veya öğrenci vizeleri",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "vizeler",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "mülk alım satımı",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "WorkCover tazminatları",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "çocuk koruma",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Ücretsiz",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Ücretsiz tercüman",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Tam dava avukatı için gelir testi",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Akşam randevuları",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Çevrimiçi form",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Sadece yönlendirme",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Tekerlekli sandalye erişimi",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "İşitme/konuşma aktarımı (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Aborijin hizmeti",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "25 yaş altı",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Bilgi, tavsiye değil",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Bir akşam geç saate kadar açık",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Mahkemede nöbetçi avukat",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "NSW sınırına da hizmet verir",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Sitelerinde Quick exit",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Kaynak: resmi sayfaları",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "{date} tarihine kadar yeni kişi kabul edilmiyor. Acil yardım için 1300 792 387 numaralı telefondan VLA'yı arayın.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Web sitelerinde iki adres görünüyor. Kontrol etmek için önce arayın.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Nelerde yardımcı oldukları sayfalarında net değil. Kontrol etmek için arayın.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Size yakın",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Tüm Victoria için telefon hizmetleri",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Diğer seçenekler",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Yardımcı olamazlarsa",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "1300 792 387 numaralı telefondan Legal Help'i arayın. Sizi başka bir yere yönlendirebilirler.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Bunların uyduğundan emin değiliz",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Daha fazla detay",
+"h": "473710d327"
+},
+"address": {
+"v": "Adres",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Haritayı aç",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Resmi sayfa",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "{date} tarihinde kontrol edildi",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Web sitesi ve telefon canlı kontrol edildi: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Bir yanlışlık mı var?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Yanlış olan ne?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telefon",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Adres",
+"h": "d70f93df5e"
+},
+"fit_can_pay": {
+"v": "Bir avukata ödeme yapabilirim",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Bir sonraki en iyi adımınız",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Hemen arayın",
+"h": "3c225c963e"
+},
+"call": {
+"v": "{number} numarasını arayın",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Şu an açık",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Şu an kapalı",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "{when} açılıyor",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Resmi tatillerde saatler farklı olabilir.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Çalışma saatleri yayınlanmamış. Kontrol etmek için arayın.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Çalışma saatleri",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Ücretsiz",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Neden burası",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Şu konuda yardımcı olur: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Şu konuda yardımcı olabilir: {problem}. Kontrol etmek için arayın.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Genel hukuki yardım. Sizi doğru yere yönlendirebilirler.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "{place} yerinden yaklaşık {km} km uzakta (kuş uçuşu)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Tüm Victoria için telefon hizmeti",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Size uygun: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Bölgenize uygun: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Kimler kullanabilir",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Herkes ücretsiz hukuki bilgi almak için arayabilir. Ücretsiz danışmanlık, en çok ihtiyacı olan kişiler içindir.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Avukat tutacak parası olmayanlar için ücretsizdir.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Maddi veya başka engelleri olan kişiler için ücretsizdir.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Şu yerlerde yaşamalı, çalışmalı veya okumalısınız: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Herkese açık. Bu bölgelerden gelenlere öncelik veriyorlar: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Şu bölgedeki insanlar için: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "En çok engeli olanlara öncelik verirler. Herkese yardım edemezler.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Düşük gelirli kişilere öncelik verirler.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Doğrudan gelme veya arama yok. Bir destek çalışanı veya Legal Help bilgilerinizi gönderir.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "25 yaş altındakiler için.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Aborjin ve Torres Boğazı Adalıları için.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Aborjin kadınlar, çocukları ve cinsiyet çeşitliliği olan bireyler için.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Kadınlar ve ikili cinsiyet sistemine dahil olmayan kişiler için.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "60 yaş ve üzerindekiler için (Aborjin veya Torres Boğazı Adalısı iseniz 45 yaş ve üzeri). Yaşlı istismarı hakkındadır.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Önce paranızı ve davanızı kontrol ederler.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Vize, mülteci ve sığınma konuları için.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Victoria, Queensland ve Tazmanya'daki çalışanlar için.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Victoria'da yaşayanlar için. Centrelink ve aile ödemesi sorunları.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "İnternetten başvuru yaparsınız. Uygun olup olmadığınızı kontrol ederler.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Ücret",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Ücretsiz",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Ücretsiz danışmanlık. Davanızın tamamı için bir avukat tutmak istiyorsanız, bir testten geçmeniz gerekir.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Nasıl yardım alırsınız",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Onları arayın.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Randevu almak için Legal Help'i arayın. VLA ofisleri randevu ile çalışır.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "İnternet formlarını doldurun.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "İnternet formlarını kullanın veya arayın.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Victoria Legal Aid'i arayın. Uygun olursanız, VLA bilgilerinizi onlara gönderir.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Arayın veya internet formunu kullanın.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Formu aç",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Sonra ne olur",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Ne olduğunu ve karşı tarafın kim olduğunu sorarlar. Sonra yardım edip edemeyeceklerini söylerler ya da sizi başkasına yönlendirirler.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Karşı tarafın veya şirketin adını sorarlar. Çıkar çatışması olup olmadığını kontrol etmek içindir.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Hat meşgul. Günün erken saatlerinde arayın.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Uygun olursanız, bir ofisten randevu alırlar.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Danışmanlık sadece randevu ile yapılır.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "45 dakikalık bir randevu alırsınız.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Telefon, video veya yüz yüze görüşmeyi seçebilirsiniz.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Randevular yaklaşık 2 hafta önceden alınır.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Telefonla veya yüz yüze.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Sayfalarındaki bekleme süresi: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Yaklaşık 2 gün içinde cevap verirler.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Yüz yüze veya telefonla.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "VCAT (kira mahkemesi) konusunda yardımcı olabilirler.",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "İlk seferde, Aborjin veya Torres Boğazı Adalısı olduğunuzu kanıtlamanız gerekir.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Hukuki tavsiye değil, hukuki bilgi verirler. Sizi başka yere yönlendirebilirler.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "İlk aramada sorular sorarlar. O zaman tavsiye vermezler.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Bir destek çalışanına sorun veya VLA 1300 792 387 numarasını arayın.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "İnternet sitelerinden başvurun.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "{v} kadar",
+"h": "c518546113"
+},
+"n_label_not_for": {
+"v": "Şunlar için yardım etmezler: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Sorun: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Değiştir",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Neler için yardım ederler (resmi sayfa)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Ara",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (aile içi şiddet, 24 saat)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Polis, itfaiye, ambulans",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Gizliliğiniz",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Bu sayfa tarayıcınızda çalışır. Posta kodunuz, yeriniz ve seçimleriniz hiçbir yere gönderilmez. Hiçbir şey kaydetmiyoruz. Çerez veya takipçi kullanmıyoruz. Yer arama, bu sayfanın içindeki bir listeyi kullanır.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Telefon konumunuza izin verirseniz, sadece bu sayfada kullanılır. Asla gönderilmez.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "“Bir sorun mu var?” kısmına basarsanız, bir GitHub sayfası açılır. Orada sadece hizmetin adı ve konu bulunur. Hikayenizi oraya yazmayın. GitHub başka bir şirket tarafından yönetilir.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Telefonunuza ekleyin",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Ana ekranınıza ekleyin. İnternet yokken de çalışır.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Uygulamayı yükle",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Yüklendi. Ana ekranınızdan açın.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone veya iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Bu sayfayı Safari'de açın.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Paylaş düğmesine basın (oklu bir kare).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "“Ana Ekrana Ekle” düğmesine basın.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "“Ekle” düğmesine basın.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Menüye (üç nokta) basın. Sonra “Uygulamayı yükle” veya “Ana ekrana ekle” düğmesine basın.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Önce kontrol edin: {v} içinde yaşamalı, çalışmalı veya okumalısınız.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Hukuki belgeler (tavsiye değildir)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Vasiyet veya kira sözleşmesi gibi basit bir belgeye mi ihtiyacınız var? Bazı siteler taslak satar. Taslak, hukuki tavsiye değildir. Sizin durumunuza uymayabilir.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Bu bağlantıdan satın alırsanız komisyon kazanabiliriz. Bu, yukarıdaki listeyi değiştirmez.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "LawDepot taslakları (komisyon kazanabiliriz)",
+"h": "fee45f1f02"
+},
+"wrong_hours": {
+"v": "Çalışma saatleri",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Kapalılar",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Bu konuda yardım edemiyorlar",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Başka bir şey",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Rapor aç (kişisel bilgiler yok)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Bu, sadece hizmet adı ve alanın olduğu herkese açık bir GitHub sayfası açar. Hikayenizi yazmayın.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Bu sorun için yakınınızda bir ofis bulamadık. Aşağıdaki telefon hizmetlerini kullanın.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Yeri atladınız. Telefon hizmetleri gösteriliyor.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "En yakın ofis çok uzakta. Önce telefon edin.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Özel bir avukata para ödeyin",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "The Law Institute of Victoria (LIV) ilk 30 dakikayı ücretsiz verir. O sürede tavsiye verilmez. Sonra avukat ücreti söyler.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "LIV aramasında şunları seçebilirsiniz: dil, mesai saatleri dışı, ücretsiz veya gönüllü (pro bono), kazanmazsan ödeme yok ve Uzman Avukat.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Şunun için ara: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "LIV Avukatınızı Bulun sayfasını aç",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Uzman Avukatları",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "LIV telefonu: iş günlerinde sabah 9 ile 12:30 arası ve 1:30 ile 4 arası.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Avukata nasıl ücret aldığını sorun: sabit ücret, saatlik ücret veya kazanmazsan ödeme yok. Başlamadan önce sorun.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Karşı tarafın adını erkenden söyleyin. Bu, çıkar çatışması olup olmadığını kontrol etmelerini sağlar.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Adli yardım alıp almadıklarını sorun.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Tekil avukatları listelemiyoruz veya puanlamıyoruz. Sadece resmi kayıtlar bir avukatın lisanslı olup olmadığını söyleyebilir.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Avukatın gerçek olduğunu kontrol et",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Sadece geçerli bir çalışma sertifikası olan bir avukat sizin için hareket edebilir. Onları resmi kayıttan kontrol edin.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Resmi kaydı aç (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Bir avukatın disiplin cezası alıp almadığını görmek için VLSB+C sayfasını okuyun.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Dolandırıcılıklardan korunun",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Gerçek hukuk hizmetleri sizden hediye kartı veya kripto ile ödeme yapmanızı istemez. Sizi arayan yabancıya ödeme yapmayın. Bu sayfadaki numaraları arayın.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Süre sınırları kısa olabilir",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "İşten mi çıkarıldınız? Haksız fesih hakkında Fair Work Commission'a sormak için genellikle sadece 21 gününüz vardır.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: haksız fesih",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Bir cezanın son ödeme tarihi vardır. Cezadaki tarihi kontrol edin ve geçmeden önce yardım isteyin.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Bu sadece bir hatırlatmadır. Davanız hakkında tavsiye değildir.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Bazı sorunları ele alan diğer yerler",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Pzt-Cum 08:00-17:30)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Aile hukuku mahkemesi: Federal Circuit and Family Court of Australia (aile hukuku ulusaldır)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Sorununuz New South Wales'te ise, Legal Aid NSW LawAccess 1300 888 529'u kullanın.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "NSW sınırına yakın mı yaşıyorsunuz? Hume Riverina Community Legal Service (Wodonga) her iki tarafa da hizmet verir.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Tercümana mı ihtiyacınız var?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National bir telefon tercümanlık hizmetidir. Günde 24 saat çalışır. Victoria Legal Aid'i aradığınızda ücretsiz bir tercüman isteyin.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "TIS National sayfası",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Sıralama şeklimiz: önce sorun eşleşmesi, sonra mesafe. Listelenmek için kimse ödeme yapmaz. Hiçbir avukat bize ödeme yapmaz. Ücret paylaşmıyoruz.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Bu sayfadaki LawDepot'a giden bir bağlantı, bir ortaklık bağlantısıdır. Satın alırsanız komisyon kazanabiliriz. Bu, listenin sırasını asla değiştirmez.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Veriler son kontrol tarihi: {date}. Canlı kontroller her gece çalışır.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Bu hukuki tavsiye değildir. Bu site bir hukuk bürosu değildir.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Yazdıklarınızı veya seçtiklerinizi saklamıyoruz. Çerez yok. Yeriniz tarayıcınızda kalır.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Resmi kaynaklar ve onları nasıl kontrol ettiğimiz",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Hata bildir",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Yeni bir sürüm hazır.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Yeniden yükle",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Çevrimdışısınız. Bu son kaydedilen listedir.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "Canlı bir kontrolde sorun bulunduktan sonra {n} hizmet gizlendi.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "aile",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "polis veya mahkeme",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "kiralama",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "iş",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "para veya borç",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink veya hükümet",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "vize veya göçmenlik",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "yaralanma veya kaza",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "yaşlı istismarı",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "vasiyet veya miras",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "hukuki bir sorun",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid vasiyet ve miras konusunda tavsiye vermez. İnsanları LIV yönlendirme servisine, State Trustees'e ve Yüksek Mahkeme Vasiyet Ofisine yönlendirir.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid yaralanma tazminatları konusunda tavsiye vermez. LIV yönlendirme servisi özel bir avukat bulabilir.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "VLA ofisleri randevu ile çalışır. Legal Help telefon hattı hafta içi 08:00-18:00 arası açıktır.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Telefon ve randevu saatleri resmi sayfalarından alınmıştır.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Bunlar tavsiye hattı saatleridir.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Broadmeadows Sulh Ceza Mahkemesi'nde Pzt, Çar ve Per günleri aile içi şiddet nöbetçi avukatı. Mahkeme sizi onlara yönlendirir.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Yeni randevular şurada: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Tüm Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Bunlardan herhangi biri size uyuyor mu? (isteğe bağlı)",
+"h": "e64af7e35f"
+}
+}

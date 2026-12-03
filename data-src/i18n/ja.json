@@ -946,5 +946,289 @@
 "w_up_to": {
 "v": "最大 {v}",
 "h": "c518546113"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"wrong_hours": {
+"v": "営業時間",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "閉まっています",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "この問題には対応していません",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "その他",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "報告する（個人情報は含めないでください）",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "これはGitHubの公開ページを開きます。サービス名と項目のみを記載してください。あなたの個人的な事情は書かないでください。",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "お近くにこの問題に対応する事務所はありませんでした。以下の電話サービスをご利用ください。",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "場所が選択されていません。電話サービスを表示しています。",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "最寄りの事務所は遠くにあります。まずは電話してください。",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "民間の弁護士に依頼する",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Law Institute of Victoria (LIV) では、最初の30分間は無料で相談できます。この時間内に法的なアドバイスは行われません。その後、弁護士が料金を提示します。",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "LIVの検索では、言語、営業時間外、無料またはプロボノ、成功報酬型、認定専門家などを選べます。",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "検索ワード: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "LIVの弁護士検索を開く",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV認定専門家",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "LIV電話受付: 平日の午前9時から午後12時30分、午後1時30分から午後4時まで。",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "弁護士に料金体系（固定料金、時間給、成功報酬など）を確認してください。始める前に聞いておきましょう。",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "相手の名前を早めに伝えてください。利益相反がないか確認するためです。",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Legal Aid（法的扶助）が利用できるか聞いてください。",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "個別の弁護士のリストや評価は行っていません。弁護士が登録されているかどうかは、公式の登録簿でのみ確認できます。",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "弁護士が本物か確認する",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "有効な弁護士資格を持つ弁護士のみがあなたを代理できます。公式の登録簿で確認してください。",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "公式登録簿を開く (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "弁護士が懲戒処分を受けたかどうかは、VLSB+Cのページで確認できます。",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "詐欺に注意",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "本物の法律サービスがギフトカードや暗号資産での支払いを求めることはありません。電話をかけてきた見知らぬ人に支払わないでください。このページにある番号に電話してください。",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "期限は短い場合があります",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "解雇されましたか？不当解雇についてFair Work Commissionに申し立てる期限は通常21日以内です。",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: 不当解雇",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "罰金には期限があります。罰金の期限を確認し、過ぎる前に助けを求めてください。",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "これは単なる注意喚起です。あなたのケースに対する法的アドバイスではありません。",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "その他の相談先",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (月〜金 午前8時〜午後5時30分)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "家族法裁判所: Federal Circuit and Family Court of Australia (家族法は全国共通です)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "ニューサウスウェールズ州の問題については、Legal Aid NSW LawAccess 1300 888 529 をご利用ください。",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "NSW州境の近くにお住まいですか？Hume Riverina Community Legal Service (Wodonga) が両州をカバーしています。",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "通訳が必要ですか？",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS Nationalは電話通訳サービスです。24時間利用可能です。Victoria Legal Aidに電話する際、無料の通訳を依頼してください。",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "TIS Nationalのページ",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "並び順: 問題の適合度、次に距離の順です。掲載料は無料です。弁護士から料金は受け取っていません。手数料の共有もありません。",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "このページにあるLawDepotへのリンクはアフィリエイトリンクです。購入時に報酬を得る場合がありますが、リストの順序には影響しません。",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "最終確認日: {date}。ライブチェックは毎晩実行されます。",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "これは法的アドバイスではありません。このサイトは法律事務所ではありません。",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "入力内容や選択内容は保存されません。クッキーは使用していません。場所の情報はブラウザ内にのみ保持されます。",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "公式ソースと確認方法",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "間違いを報告する",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "新しいバージョンが利用可能です。",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "再読み込み",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "オフラインです。これは最後に保存されたリストです。",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "ライブチェックで問題が見つかったため、{n}件のサービスを非表示にしました。",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "家族",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "警察または裁判所",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "賃貸",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "仕事",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "お金または借金",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelinkまたは政府",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "ビザまたは移民",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "怪我または事故",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "高齢者虐待",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "遺言または相続",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "法律の問題",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aidは遺言や相続のアドバイスは行っていません。LIV紹介サービス、State Trustees、Supreme Court Probate Officeをご案内しています。",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aidは怪我の賠償請求に関するアドバイスは行っていません。LIV紹介サービスで民間の弁護士を探すことができます。",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "VLAの事務所は予約制です。Legal Helpの電話回線は平日の午前8時から午後6時まで開いています。",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "電話および予約時間は公式ページをご確認ください。",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "これらは相談窓口の受付時間です。",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Broadmeadows治安判事裁判所のDV担当弁護士（月・水・木）。裁判所から案内されます。",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "新しい予約枠: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "ビクトリア州全域",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "当てはまるものはありますか？（任意）",
+"h": "e64af7e35f"
 }
 }

@@ -1,0 +1,1234 @@
+{
+"wrong_hours": {
+"v": "Oras",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Sarado na sila",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Hindi sila makakatulong dito",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Iba pang bagay",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Gumawa ng report (huwag maglagay ng personal na detalye)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Bubukas ang isang public GitHub page na may pangalan lang ng serbisyo at ang field. Huwag isulat ang iyong kuwento.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Wala kaming nahanap na opisina malapit sa iyo para sa problemang ito. Gamitin ang mga phone service sa ibaba.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Hindi mo nilagay ang lugar. Ipinapakita ang mga phone service.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Malayo ang pinakamalapit na opisina. Tumawag muna.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Magbayad para sa isang private lawyer",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Ang Law Institute of Victoria (LIV) ay nagbibigay ng libreng unang 30 minuto. Walang advice na ibibigay sa oras na iyon. Pagkatapos, sasabihin ng lawyer ang bayad.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Sa LIV search, maaari kang pumili: wika, pagkatapos ng oras ng trabaho, libre o pro bono, no win no fee, at Accredited Specialist.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Maghanap para sa: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Buksan ang LIV Find Your Lawyer",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Accredited Specialists",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "LIV phone: 9am hanggang 12:30pm at 1:30pm hanggang 4pm sa mga araw ng trabaho.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Tanungin ang lawyer kung paano ang bayad: fixed fee, kada oras, o no win no fee. Magtanong bago magsimula.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Sabihin agad ang pangalan ng ibang tao. Para ma-check nila kung may conflict.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Magtanong kung tumatanggap sila ng legal aid.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Hindi kami naglilista ng mga indibidwal na lawyer o nagbibigay ng rating sa kanila. Ang mga official register lang ang makakapagsabi kung ang isang lawyer ay licensed.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Siguraduhin na totoong lawyer ang kausap",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Ang lawyer lang na may current practising certificate ang pwedeng kumatawan sa iyo. I-check sila sa official register.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Buksan ang official register (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Para malaman kung ang isang lawyer ay naparusahan, basahin ang page ng VLSB+C tungkol dito.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Mag-ingat sa mga scam",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Ang mga totoong legal service ay hindi hihingi ng bayad gamit ang gift card o crypto. Huwag magbayad sa hindi kakilala na tumatawag sa iyo. Tumawag sa mga numero sa page na ito.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Maaaring maikli ang mga deadline",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Natanggal sa trabaho? Karaniwan ay mayroon ka lang 21 araw para magtanong sa Fair Work Commission tungkol sa unfair dismissal.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: unfair dismissal",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Ang multa ay may deadline. I-check ang petsa sa multa, at humingi ng tulong bago ito lumampas.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Paalala lang ito. Hindi ito advice tungkol sa iyong kaso.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Iba pang mga lugar na tumutulong sa ilang problema",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Mon hanggang Fri 8am hanggang 5:30pm)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Family law court: Federal Circuit and Family Court of Australia (ang family law ay para sa buong bansa)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Kung ang problema mo ay sa New South Wales, gamitin ang Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Nakatira ka ba malapit sa border ng NSW? Ang Hume Riverina Community Legal Service (Wodonga) ay tumutulong sa magkabilang panig.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Kailangan mo ng interpreter?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "Ang TIS National ay isang phone interpreter service. Bukas ito 24 oras bawat araw. Kapag tumawag ka sa Victoria Legal Aid, humingi ng libreng interpreter.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "TIS National page",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Paano kami nag-aayos: una ay base sa problema, pagkatapos ay base sa layo. Walang nagbabayad para mailista. Walang lawyer ang nagbabayad sa amin. Hindi namin ibinabahagi ang mga bayad.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Ang isang link sa page na ito, papunta sa LawDepot, ay isang affiliate link. Maaari kaming kumita ng komisyon kung bibili ka. Hindi nito binabago ang pagkakasunod-sunod ng listahan.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Huling sinuri ang data: {date}. May mga live check tuwing gabi.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Hindi ito legal advice. Ang site na ito ay hindi isang law practice.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Hindi namin iniimbak ang iyong tina-type o pinipili. Walang cookies. Ang iyong lugar ay mananatili sa iyong browser.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Mga official source at kung paano namin sila sinuri",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Mag-report ng pagkakamali",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Handa na ang bagong bersyon.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "I-reload",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Offline ka. Ito ang huling listahang na-save.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} na serbisyo ang itinago matapos makakita ng problema sa isang live check.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "pamilya",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "pulis o korte",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "pagrenta",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "trabaho",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "pera o utang",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink o gobyerno",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "visa o imigrasyon",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "pinsala o aksidente",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "pang-aabuso sa matatanda",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "testamento o ari-arian",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "problemang legal",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Ang Victoria Legal Aid ay hindi nagbibigay ng advice tungkol sa mga testamento at ari-arian. Itinuturo nito ang mga tao sa LIV referral service, State Trustees, at ang Supreme Court Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Ang Victoria Legal Aid ay hindi nagbibigay ng advice tungkol sa mga injury claim. Ang LIV referral service ay pwedeng makahanap ng private lawyer.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Ang mga opisina ng VLA ay gumagana sa pamamagitan ng appointment. Ang Legal Help phone line ay bukas mula 8am hanggang 6pm sa mga araw ng trabaho.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Oras ng tawag at appointment mula sa kanilang official page.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Ito ang mga oras ng advice line.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Family violence duty lawyer sa Broadmeadows Magistrates’ Court tuwing Mon, Wed, at Thu. Ipadadala ka ng korte sa kanila.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Ang mga bagong appointment ay sa: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Buong Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Alinman ba rito ay para sa iyo? (optional)",
+"h": "e64af7e35f"
+},
+"w_about": {
+"v": "tungkol sa {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "{v} nang maaga",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "sumagot sa {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Bago ka tumawag",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Mga sulat, papel sa korte, multa, kontrata, email",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Listahan ng iyong mga tanong",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Pangalan ng ibang tao o kumpanya",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Health care card, patunay ng kita",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Panulat at papel",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Mula sa pahina ng VLA tungkol sa paghahanda para makita ang abogado.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Ano ang sasabihin",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Kumusta. Kailangan ko ng libreng tulong legal.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Ang problema ko ay tungkol sa: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Nakatira ako sa {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Kailangan ko ng interpreter. Ang wika ko ay {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Sabihin ito sa English kapag sumagot sila:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Sa iyong wika:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Hindi para sa",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "mga testamento at mana",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "mga claim sa pinsala",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "mga claim sa pinsala",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "mga usaping negosyo",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "mga problema sa mamimili",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "mga problema sa trabaho (maliban sa diskriminasyon)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "mga problema sa trabaho",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "mga bakod at puno",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "away sa kapitbahay",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "mga problema para sa mga landlord",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "mga business, skilled, o student visa",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "mga visa",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "pagbili o pagbenta ng ari-arian",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "mga claim sa WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "proteksyon sa bata",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Libre",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Libreng interpreter",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Pagsusuri para sa abogado",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Appointment sa gabi",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Online form",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Referral lang",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Pwedeng gamitin ang wheelchair",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Hearing/speech relay (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Serbisyo para sa mga Aboriginal",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Mababa sa 25",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Impormasyon lang, hindi payo",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Bukas hanggang gabi",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Duty lawyer sa korte",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Nagsisilbi rin sa border ng NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit sa kanilang site",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Pinagmulan: ang kanilang opisyal na pahina",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Hindi tumatanggap ng mga bago hanggang {date}. Tumawag sa VLA 1300 792 387 para sa agarang tulong.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Dalawang address ang nakikita sa kanilang website. Tumawag muna para i-check.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Hindi malinaw sa kanilang pahina kung ano ang kaya nilang tulungan. Tumawag para i-check.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Malapit sa iyo",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Serbisyo sa telepono para sa buong Victoria",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Iba pang mga opsyon",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Kung hindi sila makatulong",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Tumawag sa Legal Help sa 1300 792 387. Maaari ka nilang ituro sa ibang lugar.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Hindi sigurado kung tugma ang mga ito",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Higit pang detalye",
+"h": "473710d327"
+},
+"address": {
+"v": "Address",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Buksan ang mapa",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Opisyal na pahina",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Sinuri noong {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Ang website at telepono ay sinuri nang live: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "May mali ba?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Ano ang mali?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telepono",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Address",
+"h": "d70f93df5e"
+},
+"title": {
+"v": "Maghanap ng libreng tulong sa batas sa Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Ipinapakita namin kung kanino tatawag. Hindi kami mga abogado. Hindi ito payong legal. Hindi namin itinatago ang iyong mga pinipili.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Wika",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Salin ng makina. Ingles ang orihinal. Kailangan ng tagasalin ng salita? Tumawag sa 131 450 (libre, 24 oras).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Mabilis na pag-alis",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Makinig",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Ihinto",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Bumalik",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Magsimula uli",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Susunod",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Hakbang {n} ng {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Isa ba itong emergency?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "May taong nasa panganib ngayon",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "May hukuman ako sa loob ng 7 araw o mas kaunti",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Nakatanggap ako ng sulat para umalis sa aking tirahan",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Nasa kulungan ako ng pulis, o ang isang kakilala ko",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Walang emergency. Maghanap ng tulong.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Tumawag na ngayon",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Tumawag sa 000 (pulis, ambulansya)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Tumawag sa Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Bukas ang Safe Steps nang 24 oras, araw-araw.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Tumawag sa Legal Help ngayon",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Malapit na ang hukuman. Tumawag nang maaga. Tumutulong ang mga libreng duty lawyer sa maraming hukuman. Sinasabi ng VLA na mas magandang tumawag bago ka pumunta sa hukuman.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Para sa kasong kriminal, kailangan ng Help Before Court ng 14 na araw o higit pa. Kung mas kaunti, humingi ng duty lawyer sa hukuman.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Kumuha ng payo ngayon",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Tumawag sa Legal Help. Ang mga linya para sa payo sa nangungupahan ay mula sa Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Nangungupahan nang pribado: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Pampublikong pabahay o rooming house: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Tumawag sa Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Tumawag sa Legal Help. Pwedeng tumawag para sa iyo ang isang miyembro ng pamilya o manggagawa. Bukas ang Legal Help mula 8am hanggang 6pm sa mga araw ng linggo.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Sarado na ang Legal Help ngayon. Tumawag sa susunod na oras ng pagbubukas. Kung may taong nasa panganib, tumawag sa 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Gusto ko ring maghanap ng tulong sa malapit",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Tungkol saan ang problema?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Piliin ang pinakamalapit. Hindi sigurado? Piliin ang huli.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Pamilya, mga anak o karahasan sa pamilya",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Pulis, kaso, multa o hukuman",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Pag-upa o may-ari ng bahay",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Trabaho o amo",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Pera, utang o bayarin",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink o desisyon ng pamahalaan",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Visa o imigrasyon",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Pinsala sa katawan o aksidente sa sasakyan",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Isang matanda ang sinasaktan o inaapi",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Huling habilin o taong namatay",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Hindi ako sigurado",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Nasaan ka?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Mag-type ng postcode (tulad ng 3000) o suburb. Ginagamit lang namin ito sa pahinang ito.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Postcode o suburb",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Maghanap ng tulong malapit dito",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Gamitin ang aking lokasyon",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Hinahanap ka…",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Hindi namin makuha ang iyong lokasyon. Mag-type na lang ng postcode.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Hindi sapat ang linaw ng lokasyon ng iyong telepono (mga {m} metro ang layo). Paki-type ang iyong postcode.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Nasa labas ng Victoria ang iyong lokasyon. Mag-type ng Victorian postcode, o piliin ang “Laktawan”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Nahanap ang lokasyon. Tumpak ito sa humigit-kumulang {m} metro.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Nananatili ang iyong lokasyon sa pahinang ito. Hindi ito kailanman ipinapadala.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Laktawan. Ipakita lang ang tulong sa telepono.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Hindi namin mahanap iyon sa Victoria. Subukan ang Victorian postcode tulad ng 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Wala sa Victoria ang postcode na iyan. Ang tool na ito ay para sa Victoria lamang.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Ginagamit ang {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Nasasakop ng postcode na ito ang higit sa isang suburb. Piliin ang sa iyo para sa mas tumpak na distansya:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Wala rito ang aking suburb",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Ang mga distansya ay mula sa gitna ng {place}. Maaaring mag-iba ito nang hanggang {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Angkop ba sa iyo ang alinman dito? (opsyonal)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Ako ay mas bata sa 25 taong gulang",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Ako ay Aboriginal o Torres Strait Islander",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Ako ay isang babaeng Aboriginal",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Ako ay isang babae o taong non-binary",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Ako ay 60 taong gulang o mas matanda",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Kailangan ko ng tagasalin",
+"h": "ffb5bd4ac6"
+},
+"n_label_not_for": {
+"v": "Hindi sila tumutulong sa: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Problema: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Baguhin",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Kung saan sila tumutulong (opisyal na pahina)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Tawag",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (karahasan sa pamilya, 24 oras)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Pulis, bumbero, ambulansya",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Ang iyong privacy",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Gumagana ang pahinang ito sa iyong browser. Ang iyong postcode, lugar at mga pinili ay hindi kailanman ipinapadala kahit saan. Wala kaming itinatago. Hindi kami gumagamit ng mga cookie at tracker. Ang paghahanap ng lugar ay gumagamit ng listahan sa loob ng pahinang ito.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Kung papayagan mo ang lokasyon ng iyong telepono, ginagamit lang ito sa pahinang ito. Hindi ito kailanman ipinapadala.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Kung pipindutin mo ang “May maling bagay?”, magbubukas ang isang pahina ng GitHub. Taglay lang nito ang pangalan ng serbisyo at ang paksa. Huwag i-type ang iyong kuwento doon. Ang GitHub ay pinapatakbo ng ibang kumpanya.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Ilagay ito sa iyong telepono",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Idagdag ito sa iyong home screen. Gumagana rin ito kahit walang internet.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "I-install ang app",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Naka-install na. Buksan ito mula sa iyong home screen.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone o iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Buksan ang pahinang ito sa Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Pindutin ang Share button (isang parisukat na may arrow).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Pindutin ang “Add to Home Screen”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Pindutin ang “Add”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Pindutin ang menu (tatlong tuldok). Pagkatapos ay pindutin ang “Install app” o “Add to Home screen”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Suriin muna: kailangang nakatira, nagtatrabaho o nag-aaral ka sa {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Mga legal na dokumento (hindi payo)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Kailangan mo ng simpleng dokumento, tulad ng huling habilin o kontrata sa pag-upa? Nagbebenta ang ilang site ng mga template. Ang template ay hindi legal na payo. Maaaring hindi ito angkop sa iyong kaso.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Maaari kaming kumita ng komisyon kung bibili ka sa pamamagitan ng link na ito. Hindi nito binabago ang listahan sa itaas.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "Mga template ng LawDepot (maaari kaming kumita ng komisyon)",
+"h": "fee45f1f02"
+},
+"fit_can_pay": {
+"v": "Kaya kong magbayad ng abogado",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Ang pinakamagandang susunod na hakbang mo",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Tumawag na",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Tumawag sa {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Bukas na ngayon",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Sarado na ngayon",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Magbubukas sa {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Maaaring mag-iba ang oras sa mga pampublikong holiday.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Hindi nakalagay ang mga oras. Tumawag para mag-check.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Mga oras",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Libre",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Bakit ito",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Tumutulong sa: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Maaaring makatulong sa: {problem}. Tumawag para mag-check.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Pangkalahatang tulong sa batas. Maibabalao ka nila sa tamang lugar.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Mga {km} km mula sa {place} (direktang linya)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Serbisyo sa telepono para sa buong Victoria",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Angkop sa iyo: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Angkop sa lugar mo: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Sino ang pwedeng gumamit nito",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Kahit sino ay pwedeng tumawag para sa libreng impormasyon sa batas. Ang libreng payo ay para sa mga taong mas nangangailangan nito.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Libre para sa mga taong hindi kayang magbayad ng abogado.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Libre para sa mga taong may problema sa pera o iba pang kahirapan.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Dapat kang nakatira, nagtatrabaho o nag-aaral sa: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Bukas para sa lahat. Iniiyakan nila ang mga tao mula sa mga lugar na ito na mauna: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Para sa mga tao sa: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Inuuna nila ang mga taong may pinakamaraming kahirapan. Hindi nila matutulungan ang lahat.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Inuuna nila ang mga taong mababa ang kita.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Walang walk-in o direktang tawag. Isang support worker o Legal Help ang magpapadala ng iyong mga detalye.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Para sa mga taong mas bata sa 25.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Para sa mga taong Aboriginal at Torres Strait Islander.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Para sa mga kababaihang Aboriginal, kanilang mga anak, at mga taong gender-diverse.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Para sa mga kababaihan at mga taong non-binary.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Para sa mga taong 60 taong gulang pataas (45 pataas kung Aboriginal o Torres Strait Islander). Ito ay tungkol sa pang-aabuso sa mga nakatatanda.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Sinisiyasat muna nila ang iyong pera at ang iyong kaso.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Para sa mga usapin sa visa, refugee at asylum.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Para sa mga manggagawa sa Victoria, Queensland at Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Para sa mga taong nakatira sa Victoria. Mga problema sa Centrelink at bayad sa pamilya.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Mag-apply ka online. Titignan nila kung kwalipikado ka.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Gastos",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Libre",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Libreng payo. Para makakuha ng abogado para sa buong kaso mo, kailangang pumasa ka sa isang pagsusuri.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Paano makakakuha ng tulong",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Tawagan sila.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Tumawag sa Legal Help para magpa-book. Ang mga opisina ng VLA ay sa pamamagitan lamang ng appointment.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Sagutan ang kanilang online form.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Gamitin ang kanilang online form o tumawag.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Tumawag sa Victoria Legal Aid. Kung kwalipikado ka, ipapadala ng VLA ang iyong mga detalye sa kanila.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Tumawag o gamitin ang online form.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Buksan ang form",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Ano ang kasunod na mangyayari",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Tatanungin nila kung ano ang nangyari, at kung sino ang kabilang tao. Pagkatapos ay sasabihin nila kung makakatulong sila, o ituturo ka sa iba.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Hihilingin nila ang pangalan ng kabilang tao o kumpanya. Ito ay para masigurong walang conflict.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Busy ang linya. Tumawag nang maaga sa umaga.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Kung kwalipikado ka, mag-iiskedyul sila ng oras sa isang opisina.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Ang payo ay sa pamamagitan lamang ng appointment.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Makakakuha ka ng isang 45 minutong appointment.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Pwedeng pumili sa telepono, video o personal.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Ang mga appointment ay nai-iskedyul nang humigit-kumulang 2 linggo bago ang araw.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Sa telepono o personal.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Oras ng paghihintay sa kanilang pahina: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Sasagot sila sa loob ng humigit-kumulang 2 araw.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Harap-harapan o sa telepono.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Makakatulong sila sa VCAT (ang tribunal para sa renta).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Sa unang pagkakataon, magbibigay ka ng patunay na ikaw ay Aboriginal o Torres Strait Islander.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Nagbibigay sila ng impormasyon sa batas, hindi payo sa batas. Pwede ka nilang ituro sa iba.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Sa unang tawag, magtatanong sila. Hindi muna sila magbibigay ng payo.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Magtanong sa isang support worker, o tumawag sa VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Mag-apply sa kanilang website.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "hanggang {v}",
+"h": "c518546113"
+}
+}

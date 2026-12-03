@@ -155,7 +155,7 @@ def main():
         if res["web"] == "down" and not texts: fail.append("website_down")
         if res["phone"] == "missing": fail.append("phone_not_on_official_page")
         if res["abn"] == "cancelled": fail.append("abn_cancelled")
-        streak = (p.get("failStreak", 0) + 1) if fail else 0
+        streak = 0 if not fail else (p.get("failStreak", 0) if p.get("checkedOn") == today and p.get("failStreak") else p.get("failStreak", 0) + 1)  # same-day re-runs never add a night
         res.update({"checkedOn": today, "fail": fail, "failStreak": streak, "hide": bool(fail) and streak >= HIDE_AFTER,
                     "lastOk": today if not fail and res["web"] == "ok" else p.get("lastOk")})
         if fail: res["reasons"] = fail

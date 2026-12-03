@@ -1,0 +1,1234 @@
+{
+"title": {
+"v": "Cari bantuan hukum gratis di Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Kami tunjukkan siapa yang harus dihubungi. Kami bukan pengacara. Ini bukan nasihat hukum. Kami tidak menyimpan pilihan Anda.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Bahasa",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Terjemahan mesin. Bahasa Inggris adalah aslinya. Perlu penerjemah lisan? Hubungi 131 450 (gratis, 24 jam).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Quick exit",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Dengarkan",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Berhenti",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Kembali",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Mulai lagi",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Selanjutnya",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Langkah {n} dari {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Apakah ini keadaan darurat?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Seseorang dalam bahaya sekarang",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Saya ada sidang pengadilan dalam 7 hari atau kurang",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Saya mendapat surat untuk meninggalkan rumah saya",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Saya ditahan polisi, atau seseorang yang saya kenal ditahan",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Bukan keadaan darurat. Cari bantuan.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Hubungi sekarang",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Hubungi 000 (polisi, ambulans)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Hubungi Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps buka 24 jam, setiap hari.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Hubungi Legal Help sekarang",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Sidang pengadilan sudah dekat. Hubungi pagi hari. Pengacara tugas gratis membantu di banyak pengadilan. VLA menyarankan sebaiknya menelepon sebelum Anda pergi ke pengadilan.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Untuk tuntutan pidana, Help Before Court butuh 14 hari atau lebih. Jika kurang, mintalah pengacara tugas di pengadilan.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Dapatkan nasihat sekarang",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Hubungi Legal Help. Saluran nasihat penyewa ini didaftarkan oleh Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Menyewa pribadi: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Perumahan umum atau rumah sewa kamar: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Hubungi Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Hubungi Legal Help. Anggota keluarga atau pekerja bisa menelepon untuk Anda. Legal Help buka jam 8 pagi sampai 6 sore pada hari kerja.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help tutup sekarang. Hubungi pada jam buka berikutnya. Jika seseorang dalam bahaya, hubungi 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Saya juga ingin mencari bantuan lokal",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Apa masalahnya?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Pilih yang paling dekat. Tidak yakin? Pilih yang terakhir.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Keluarga, anak-anak, atau kekerasan dalam keluarga",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Polisi, tuntutan, denda, atau pengadilan",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Menyewa atau pemilik rumah",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Pekerjaan atau atasan",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Uang, utang, atau tagihan",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink atau keputusan pemerintah",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Visa atau imigrasi",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Cedera atau kecelakaan mobil",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Orang yang lebih tua disakiti atau ditekan",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Wasiat atau seseorang yang meninggal",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Saya tidak yakin",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Di mana Anda?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Ketik kode pos (seperti 3000) atau nama daerah. Kami hanya menggunakannya di halaman ini.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Kode pos atau nama daerah",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Cari bantuan di dekat sini",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Gunakan lokasi saya",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Mencari Anda…",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Kami tidak bisa mendapatkan lokasi Anda. Ketik kode pos sebagai gantinya.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Lokasi ponsel Anda tidak cukup tepat (selisih sekitar {m} meter). Harap ketik kode pos Anda.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Lokasi Anda di luar Victoria. Ketik kode pos Victoria, atau pilih “Lewati”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Lokasi ditemukan. Akurat hingga sekitar {m} meter.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Lokasi Anda tetap di halaman ini. Tidak pernah dikirim.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Lewati. Tampilkan bantuan telepon saja.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Kami tidak bisa menemukannya di Victoria. Coba kode pos Victoria seperti 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Kode pos itu tidak ada di Victoria. Alat ini hanya untuk Victoria.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Menggunakan {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Kode pos ini mencakup lebih dari satu daerah. Pilih daerah Anda untuk jarak yang lebih baik:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Daerah saya tidak ada di sini",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Jarak dihitung dari tengah {place}. Bisa meleset hingga {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Apakah ada yang cocok dengan Anda? (opsional)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Saya di bawah 25 tahun",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Saya orang Aborigin atau Penduduk Kepulauan Selat Torres",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Saya wanita Aborigin",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Saya wanita atau orang non-biner",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Saya 60 tahun atau lebih",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Saya perlu penerjemah",
+"h": "ffb5bd4ac6"
+},
+"fit_can_pay": {
+"v": "Saya bisa membayar pengacara",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Langkah terbaik Anda selanjutnya",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Telepon sekarang",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Telepon {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Buka sekarang",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Tutup sekarang",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Buka {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Hari libur nasional bisa berbeda.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Jam buka tidak ada. Telepon untuk cek.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Jam buka",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Gratis",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Mengapa tempat ini",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Membantu masalah: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Mungkin membantu masalah: {problem}. Telepon untuk cek.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Bantuan hukum umum. Mereka bisa memberi tahu tempat yang tepat.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Sekitar {km} km dari {place} (garis lurus)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Layanan telepon untuk seluruh Victoria",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Cocok untuk Anda: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Cocok untuk area Anda: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Siapa yang bisa menggunakan",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Siapa saja boleh menelepon untuk info hukum gratis. Saran gratis untuk orang yang paling butuh.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Gratis untuk orang yang tidak mampu bayar pengacara.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Gratis untuk orang yang punya masalah uang atau hambatan lain.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Anda harus tinggal, bekerja, atau sekolah di: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Terbuka untuk semua. Mereka mendahulukan orang dari area ini: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Untuk orang di: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Mereka mendahulukan orang dengan banyak hambatan. Mereka tidak bisa membantu semua orang.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Mereka mendahulukan orang berpenghasilan rendah.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Tidak bisa datang langsung atau telepon langsung. Pekerja pendukung atau Legal Help akan mengirim data Anda.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Untuk orang di bawah 25 tahun.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Untuk orang Aborigin dan Penduduk Kepulauan Selat Torres.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Untuk wanita Aborigin, anak mereka, dan orang gender-diverse.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Untuk wanita dan orang non-biner.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Untuk orang 60 tahun ke atas (45 tahun ke atas jika Aborigin atau Penduduk Kepulauan Selat Torres). Ini tentang kekerasan pada lansia.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Mereka cek uang dan kasus Anda dulu.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Untuk masalah visa, pengungsi, dan suaka.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Untuk pekerja di Victoria, Queensland, dan Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Untuk orang yang tinggal di Victoria. Masalah Centrelink dan pembayaran keluarga.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Anda daftar online. Mereka cek apakah Anda memenuhi syarat.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Biaya",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Gratis",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Saran gratis. Untuk dapat pengacara bagi seluruh kasus Anda, Anda harus lulus tes.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Cara mendapat bantuan",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Telepon mereka.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Telepon Legal Help untuk buat janji. Kantor VLA harus pakai janji temu.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Isi formulir online mereka.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Gunakan formulir online atau telepon.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Telepon Victoria Legal Aid. Jika memenuhi syarat, VLA akan kirim data Anda ke mereka.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Telepon atau gunakan formulir online.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Buka formulir",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Apa yang terjadi selanjutnya",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Mereka tanya apa yang terjadi dan siapa orang lainnya. Lalu mereka bilang apakah bisa bantu, atau mengarahkan ke orang lain.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Mereka tanya nama orang atau perusahaan lain. Ini untuk cek tidak ada konflik kepentingan.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Saluran sibuk. Teleponlah pagi hari.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Jika memenuhi syarat, mereka buat janji di kantor.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Saran hanya dengan janji temu.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Anda dapat satu janji temu 45 menit.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Anda bisa pilih telepon, video, atau datang langsung.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Janji temu dipesan sekitar 2 minggu sebelumnya.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Telepon atau datang langsung.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Waktu tunggu di halaman mereka: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Mereka membalas dalam sekitar 2 hari.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Tatap muka atau telepon.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Mereka bisa bantu masalah VCAT (pengadilan sewa).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Pertama kali, Anda beri bukti bahwa Anda orang Aborigin atau Penduduk Kepulauan Selat Torres.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Mereka memberi info hukum, bukan saran hukum. Mereka bisa mengarahkan Anda.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Pada telepon pertama mereka tanya-tanya. Mereka belum memberi saran saat itu.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Tanya pekerja pendukung, atau telepon VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Daftar di situs web mereka.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "sampai {v}",
+"h": "c518546113"
+},
+"wrong_hours": {
+"v": "Jam buka",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Mereka tutup",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Mereka tidak bisa membantu masalah ini",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Hal lain",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Buka laporan (tanpa detail pribadi)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Ini membuka halaman GitHub publik hanya dengan nama layanan dan kolomnya. Jangan tulis cerita Anda.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Kami tidak menemukan kantor di dekat Anda untuk masalah ini. Gunakan layanan telepon di bawah.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Anda melewatkan lokasi. Menampilkan layanan telepon.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Kantor terdekat cukup jauh. Telepon dulu.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Bayar pengacara pribadi",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "The Law Institute of Victoria (LIV) memberikan 30 menit pertama secara gratis. Tidak ada saran yang diberikan saat itu. Setelahnya, pengacara akan memberi tahu biayanya.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Di pencarian LIV Anda bisa memilih: bahasa, setelah jam kerja, gratis atau pro bono, tidak menang tidak bayar, dan Spesialis Terakreditasi.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Cari untuk: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Buka LIV Find Your Lawyer",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Accredited Specialists",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "Telepon LIV: 9 pagi sampai 12:30 siang dan 1:30 siang sampai 4 sore pada hari kerja.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Tanyakan cara pengacara mengenakan biaya: biaya tetap, per jam, atau tidak menang tidak bayar. Tanyakan sebelum mulai.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Beri tahu nama orang lain sejak awal. Ini agar mereka bisa memeriksa konflik kepentingan.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Tanyakan apakah mereka menerima bantuan hukum.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Kami tidak mencantumkan pengacara tunggal atau memberi peringkat. Hanya daftar resmi yang bisa memberi tahu Anda jika pengacara berizin.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Pastikan pengacara asli",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Hanya pengacara dengan sertifikat praktik yang sah yang bisa mewakili Anda. Periksa mereka di daftar resmi.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Buka daftar resmi (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Untuk melihat apakah pengacara pernah didisiplinkan, baca halaman VLSB+C tentang hal itu.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Tetap aman dari penipuan",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Layanan hukum asli tidak meminta Anda membayar dengan kartu hadiah atau kripto. Jangan membayar orang asing yang menelepon. Hubungi nomor di halaman ini.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Batas waktu bisa singkat",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Dipecat dari pekerjaan? Anda biasanya hanya punya 21 hari untuk bertanya kepada Fair Work Commission tentang pemecatan tidak adil.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: pemecatan tidak adil",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Denda memiliki tanggal jatuh tempo. Periksa tanggal pada denda, dan minta bantuan sebelum lewat.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Ini hanya pengingat. Ini bukan saran tentang kasus Anda.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Tempat lain yang menangani beberapa masalah",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Senin sampai Jumat 8 pagi sampai 5:30 sore)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Pengadilan hukum keluarga: Federal Circuit and Family Court of Australia (hukum keluarga bersifat nasional)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Jika masalah Anda di New South Wales, gunakan Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Anda tinggal dekat perbatasan NSW? Hume Riverina Community Legal Service (Wodonga) melayani kedua sisi.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Butuh penerjemah?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National adalah layanan penerjemah telepon. Bekerja 24 jam sehari. Saat menelepon Victoria Legal Aid, minta penerjemah gratis.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "Halaman TIS National",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Cara kami mengurutkan: pertama berdasarkan kecocokan masalah, lalu jarak. Tidak ada yang membayar untuk terdaftar. Tidak ada pengacara yang membayar kami. Kami tidak berbagi biaya.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Satu tautan di halaman ini, ke LawDepot, adalah tautan afiliasi. Kami mungkin mendapat komisi jika Anda membeli. Ini tidak mengubah urutan daftar.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Data terakhir diperiksa: {date}. Pemeriksaan langsung berjalan setiap malam.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Ini bukan saran hukum. Situs ini bukan kantor hukum.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Kami tidak menyimpan apa yang Anda ketik atau pilih. Tidak ada cookie. Lokasi Anda tetap di browser Anda.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Sumber resmi dan cara kami memeriksanya",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Laporkan kesalahan",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Versi baru sudah siap.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Muat ulang",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Anda sedang offline. Ini adalah daftar terakhir yang disimpan.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} layanan disembunyikan setelah pemeriksaan langsung menemukan masalah.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "keluarga",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "polisi atau pengadilan",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "menyewa",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "pekerjaan",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "uang atau utang",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink atau pemerintah",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "visa atau imigrasi",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "cedera atau kecelakaan",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "kekerasan terhadap lansia",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "wasiat atau warisan",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "masalah hukum",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid tidak memberikan saran tentang wasiat dan warisan. Mereka mengarahkan orang ke layanan rujukan LIV, State Trustees, dan Supreme Court Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid tidak memberikan saran tentang klaim cedera. Layanan rujukan LIV bisa mencarikan pengacara pribadi.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Kantor VLA bekerja dengan janji temu. Saluran telepon Legal Help buka jam 8 pagi sampai 6 sore pada hari kerja.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Waktu telepon dan janji temu dari halaman resmi mereka.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Ini adalah waktu saluran saran.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Pengacara tugas kekerasan keluarga di Broadmeadows Magistrates’ Court pada Senin, Rabu, dan Kamis. Pengadilan akan mengarahkan Anda kepada mereka.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Janji temu baru pada: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Seluruh Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Apakah ada yang cocok dengan Anda? (opsional)",
+"h": "e64af7e35f"
+},
+"w_about": {
+"v": "tentang {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "{v} lebih awal",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "balas dalam {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Sebelum Anda menelepon",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Surat, dokumen pengadilan, denda, kontrak, email",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Daftar pertanyaan Anda",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Nama orang atau perusahaan lain",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Kartu kesehatan, bukti penghasilan",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Pena dan kertas",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Dari halaman VLA tentang persiapan bertemu pengacara.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Apa yang harus dikatakan",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Halo. Saya butuh bantuan hukum gratis.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Masalah saya tentang: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Saya tinggal di {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Saya butuh penerjemah. Bahasa saya {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Katakan ini dalam bahasa Inggris saat mereka menjawab:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Dalam bahasa Anda:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Bukan untuk",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "surat wasiat dan warisan",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "klaim cedera",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "klaim cedera",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "urusan bisnis",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "masalah konsumen",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "masalah pekerjaan (kecuali diskriminasi)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "masalah pekerjaan",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "pagar dan pohon",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "sengketa tetangga",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "masalah untuk pemilik properti",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "visa bisnis, keahlian, atau pelajar",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "visa",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "jual beli properti",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "klaim WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "perlindungan anak",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Gratis",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Penerjemah gratis",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Tes untuk pengacara kasus penuh",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Janji temu malam hari",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Formulir online",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Hanya rujukan",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Akses kursi roda",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Relai pendengaran/bicara (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Layanan Aborigin",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Di bawah 25 tahun",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Informasi, bukan saran",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Buka sampai malam",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Pengacara piket di pengadilan",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Juga melayani perbatasan NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit di situs mereka",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Sumber: halaman resmi mereka",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Tidak menerima orang baru sampai {date}. Telepon VLA 1300 792 387 untuk bantuan mendesak.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Situs mereka menunjukkan dua alamat. Telepon dulu untuk memastikan.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Apa yang mereka bantu tidak jelas di halaman mereka. Telepon untuk memastikan.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Dekat Anda",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Layanan telepon untuk seluruh Victoria",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Pilihan lain",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Jika mereka tidak bisa membantu",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Telepon Legal Help di 1300 792 387. Mereka bisa mengarahkan Anda ke tempat lain.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Tidak yakin ini cocok",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Detail lebih lanjut",
+"h": "473710d327"
+},
+"address": {
+"v": "Alamat",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Buka peta",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Halaman resmi",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Diperiksa {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Situs dan telepon diperiksa langsung: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Ada yang salah?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Apa yang salah?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telepon",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Alamat",
+"h": "d70f93df5e"
+},
+"n_label_not_for": {
+"v": "Mereka tidak membantu untuk: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Masalah: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Ubah",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Apa yang mereka bantu (halaman resmi)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Telepon",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (kekerasan keluarga, 24 jam)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Polisi, pemadam kebakaran, ambulans",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Privasi Anda",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Halaman ini berjalan di browser Anda. Kode pos, tempat, dan pilihan Anda tidak pernah dikirim ke mana pun. Kami tidak menyimpan apa pun. Kami tidak menggunakan cookie atau pelacak. Pencarian tempat menggunakan daftar di dalam halaman ini.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Jika Anda mengizinkan lokasi ponsel, itu hanya digunakan di halaman ini. Itu tidak pernah dikirim.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Jika Anda mengetuk “Ada yang salah?”, halaman GitHub akan terbuka. Halaman itu hanya berisi nama layanan dan topik. Jangan ketik cerita Anda di sana. GitHub dijalankan oleh perusahaan lain.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Pasang di ponsel Anda",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Tambahkan ke layar utama Anda. Ini juga berfungsi tanpa internet.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Pasang aplikasi",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Sudah dipasang. Buka dari layar utama Anda.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone atau iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Buka halaman ini di Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Ketuk tombol Bagikan (kotak dengan panah).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Ketuk “Tambahkan ke Layar Utama”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Ketuk “Tambah”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Ketuk menu (tiga titik). Lalu ketuk “Pasang aplikasi” atau “Tambahkan ke Layar Utama”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Cek dulu: Anda harus tinggal, bekerja, atau belajar di {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Dokumen hukum (bukan nasihat)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Perlu dokumen sederhana, seperti surat wasiat atau sewa? Beberapa situs menjual templat. Templat bukan nasihat hukum. Mungkin tidak cocok dengan kasus Anda.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Kami mungkin mendapat komisi jika Anda membeli melalui tautan ini. Ini tidak mengubah daftar di atas.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "Templat LawDepot (kami mungkin mendapat komisi)",
+"h": "fee45f1f02"
+}
+}

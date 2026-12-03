@@ -1,0 +1,1234 @@
+{
+"fit_can_pay": {
+"v": "Posso pagare un avvocato",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Il tuo prossimo passo migliore",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Chiama ora",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Chiama {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Aperto ora",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Chiuso ora",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Apre {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Nei giorni festivi gli orari possono cambiare.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Orari non pubblicati. Chiama per controllare.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Orari",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Gratuito",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Perché questo",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Aiuta con: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Può aiutare con: {problem}. Chiama per controllare.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Aiuto legale generale. Possono indicarti il posto giusto.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "A circa {km} km da {place} (linea d'aria)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Servizio telefonico per tutta Victoria",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Ti corrisponde: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Corrisponde alla tua zona: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Chi può usarlo",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Chiunque può chiamare per informazioni legali gratuite. La consulenza gratuita è per chi ne ha più bisogno.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Gratuito per chi non può pagare un avvocato.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Gratuito per chi affronta barriere economiche o di altro tipo.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Devi vivere, lavorare o studiare a: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Aperto a tutti. Chiedono alle persone di queste zone di venire per prime: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Per le persone a: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Aiutano prima le persone con più barriere. Non possono aiutare tutti.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Aiutano prima le persone con un reddito basso.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Nessun accesso diretto o chiamate dirette. Un operatore di supporto o Legal Help invia i tuoi dati.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Per persone sotto i 25 anni.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Per persone aborigene e isolane dello Stretto di Torres.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Per donne aborigene, i loro figli e persone di genere diverso.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Per donne e persone non binarie.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Per persone dai 60 anni in su (dai 45 anni se aborigene o isolane dello Stretto di Torres). Riguarda l'abuso sugli anziani.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Controllano prima i tuoi soldi e il tuo caso.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Per questioni di visto, rifugiati e asilo.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Per lavoratori a Victoria, Queensland e Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Per chi vive a Victoria. Problemi con Centrelink e pagamenti familiari.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Fai domanda online. Controllano se hai i requisiti.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Costo",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Gratuito",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Consulenza gratuita. Per avere un avvocato per tutto il caso, devi superare un test.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Come ottenere aiuto",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Chiama loro.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Chiama Legal Help per prenotare. Gli uffici di VLA ricevono su appuntamento.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Compila il loro modulo online.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Usa il loro modulo online o chiama.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Chiama Victoria Legal Aid. Se hai i requisiti, VLA invia i tuoi dati a loro.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Chiama o usa il modulo online.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Apri il modulo",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Cosa succede dopo",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Chiedono cosa è successo e chi è l'altra persona. Poi dicono se possono aiutare o ti mandano da qualcun altro.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Chiedono il nome dell'altra persona o azienda. Serve per controllare che non ci sia un conflitto.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "La linea è occupata. Chiama presto durante la giornata.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Se hai i requisiti, prenotano un orario in un ufficio.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "La consulenza è solo su appuntamento.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Ottieni un appuntamento di 45 minuti.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Puoi scegliere telefono, video o di persona.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Gli appuntamenti si prenotano con circa 2 settimane di anticipo.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Telefono o di persona.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Tempo di attesa sulla loro pagina: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Rispondono entro circa 2 giorni.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Di persona o al telefono.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Possono aiutare con VCAT (il tribunale per gli affitti).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "La prima volta, dai la prova di essere aborigeno o isolano dello Stretto di Torres.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Danno informazioni legali, non consulenza legale. Possono indirizzarti altrove.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Alla prima chiamata fanno domande. Non danno consulenza in quel momento.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Chiedi a un operatore di supporto o chiama VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Fai domanda sul loro sito web.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "fino a {v}",
+"h": "c518546113"
+},
+"w_about": {
+"v": "informazioni su {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "prenota {v}",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "risposta in {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Prima di chiamare",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Lettere, documenti del tribunale, multe, contratti, email",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Una lista delle tue domande",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Nome dell'altra persona o azienda",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Tessera sanitaria, prova del reddito",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Carta e penna",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Dalla pagina VLA su come prepararsi per vedere un avvocato.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Cosa dire",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Buongiorno. Ho bisogno di assistenza legale gratuita.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Il mio problema riguarda: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Vivo a {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Ho bisogno di un interprete. La mia lingua è {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Dillo in inglese quando rispondono:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Nella tua lingua:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Non per",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "testamenti ed eredità",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "richieste di risarcimento danni",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "richieste di risarcimento danni",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "questioni commerciali",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "problemi dei consumatori",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "problemi di lavoro (tranne discriminazione)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "problemi di lavoro",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "recinzioni e alberi",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "liti tra vicini",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "problemi per i proprietari di casa",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "visti commerciali, per lavoratori qualificati o studenti",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "visti",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "compravendita di immobili",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "richieste WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "protezione dei minori",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Gratuito",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Interprete gratuito",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Test per un avvocato per l'intero caso",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Appuntamenti serali",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Modulo online",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Solo su rinvio",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Accesso per sedie a rotelle",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Servizio di inoltro per udito/parola (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Servizio per aborigeni",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Sotto i 25 anni",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Informazioni, non consulenza",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Aperto fino a tardi una sera",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Avvocato di turno in tribunale",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Serve anche il confine con il NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit sul loro sito",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Fonte: la loro pagina ufficiale",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Non accettano nuove persone fino al {date}. Chiama VLA al 1300 792 387 per aiuto urgente.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Il loro sito mostra due indirizzi. Chiama prima per controllare.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Non è chiaro cosa facciano sul loro sito. Chiama per controllare.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Vicino a te",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Servizi telefonici per tutta Victoria",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Altre opzioni",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Se non possono aiutare",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Chiama Legal Help al 1300 792 387. Possono indirizzarti altrove.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Non sei sicuro che corrispondano",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Altri dettagli",
+"h": "473710d327"
+},
+"address": {
+"v": "Indirizzo",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Apri mappa",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Pagina ufficiale",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Controllato il {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Sito e telefono controllati dal vivo: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Qualcosa non va?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Cosa c'è di sbagliato?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telefono",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Indirizzo",
+"h": "d70f93df5e"
+},
+"wrong_hours": {
+"v": "Orari",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Sono chiusi",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Non possono aiutare con questo",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Altro",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Apri una segnalazione (senza dati personali)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Questo apre una pagina pubblica GitHub solo con il nome del servizio e il campo. Non scrivere la tua storia.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Non abbiamo trovato uffici vicini a te per questo problema. Usa i servizi telefonici qui sotto.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Hai saltato il luogo. Mostro i servizi telefonici.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "L'ufficio più vicino è lontano. Chiama prima.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Paga un avvocato privato",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Il Law Institute of Victoria (LIV) offre i primi 30 minuti gratuiti. Non viene dato alcun consiglio in quel tempo. Poi l'avvocato comunica la tariffa.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Nella ricerca LIV puoi scegliere: lingua, orari serali, gratuito o pro bono, nessun risultato nessuna spesa, e Specialista Accreditato.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Cerca per: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Apri LIV Trova il tuo avvocato",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "Specialisti Accreditati LIV",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "Telefono LIV: dalle 9:00 alle 12:30 e dalle 13:30 alle 16:00 nei giorni lavorativi.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Chiedi all'avvocato come applica le tariffe: prezzo fisso, orario, o nessun risultato nessuna spesa. Chiedi prima di iniziare.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Comunica subito il nome dell'altra persona. Questo permette loro di controllare se c'è un conflitto.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Chiedi se accettano il patrocinio legale (legal aid).",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Non elenchiamo singoli avvocati né li valutiamo. Solo i registri ufficiali possono dirti se un avvocato ha la licenza.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Controlla che un avvocato sia vero",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Solo un avvocato con un certificato di pratica in corso può agire per te. Controllalo sul registro ufficiale.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Apri il registro ufficiale (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Per vedere se un avvocato è stato sanzionato, leggi la pagina VLSB+C a riguardo.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Proteggiti dalle truffe",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "I veri servizi legali non ti chiedono di pagare con carte regalo o criptovalute. Non pagare uno sconosciuto che ti chiama. Chiama i numeri su questa pagina.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "I limiti di tempo possono essere brevi",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Licenziato dal lavoro? Di solito hai solo 21 giorni per chiedere alla Fair Work Commission informazioni sul licenziamento ingiusto.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: licenziamento ingiusto",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Una multa ha una data di scadenza. Controlla la data sulla multa e chiedi aiuto prima che scada.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Questo è solo un promemoria. Non è un consiglio sul tuo caso.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Altri posti che gestiscono alcuni problemi",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (da lun a ven dalle 8:00 alle 17:30)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Tribunale di diritto di famiglia: Federal Circuit and Family Court of Australia (il diritto di famiglia è nazionale)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Se il tuo problema è nel New South Wales, usa Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Vivi vicino al confine con il NSW? Hume Riverina Community Legal Service (Wodonga) serve entrambi i lati.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Hai bisogno di un interprete?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National è un servizio di interpretariato telefonico. Funziona 24 ore al giorno. Quando chiami Victoria Legal Aid, chiedi un interprete gratuito.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "Pagina TIS National",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Come ordiniamo: prima per corrispondenza del problema, poi per distanza. Nessuno paga per essere elencato. Nessun avvocato ci paga. Non condividiamo le tariffe.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Un link in questa pagina, a LawDepot, è un link di affiliazione. Potremmo guadagnare una commissione se acquisti. Non cambia mai l'ordine della lista.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Dati controllati l'ultima volta: {date}. I controlli dal vivo vengono eseguiti ogni notte.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Questo non è un consiglio legale. Questo sito non è uno studio legale.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Non memorizziamo ciò che digiti o scegli. Niente cookie. Il tuo luogo rimane nel tuo browser.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Fonti ufficiali e come le abbiamo controllate",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Segnala un errore",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Una nuova versione è pronta.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Ricarica",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Sei offline. Questa è l'ultima lista salvata.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} servizi sono stati nascosti dopo che un controllo dal vivo ha trovato un problema.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "famiglia",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "polizia o tribunale",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "affitto",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "lavoro",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "denaro o debiti",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink o governo",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "visto o immigrazione",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "infortunio o incidente",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "abuso su anziani",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "testamento o eredità",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "un problema legale",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid non fornisce consulenza su testamenti ed eredità. Indirizza le persone al servizio di riferimento LIV, State Trustees e alla Supreme Court Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid non fornisce consulenza su richieste di risarcimento per infortuni. Il servizio di riferimento LIV può trovare un avvocato privato.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Gli uffici VLA lavorano su appuntamento. La linea telefonica Legal Help è aperta dalle 8:00 alle 18:00 nei giorni feriali.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Orari telefonici e di appuntamento dalla loro pagina ufficiale.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Questi sono gli orari della linea di consulenza.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Avvocato di turno per violenza familiare presso il Broadmeadows Magistrates’ Court il lunedì, mercoledì e giovedì. Il tribunale ti manda da loro.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "I nuovi appuntamenti sono il: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Tutta Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Qualcosa di questo ti riguarda? (opzionale)",
+"h": "e64af7e35f"
+},
+"n_label_not_for": {
+"v": "Non offrono aiuto per: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Problema: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Cambia",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Cosa offrono (pagina ufficiale)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Chiama",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (violenza familiare, 24 ore)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Polizia, vigili del fuoco, ambulanza",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "La tua privacy",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Questa pagina funziona nel tuo browser. Il tuo codice postale, il luogo e le tue scelte non vengono mai inviati da nessuna parte. Non salviamo nulla. Non usiamo cookie o tracker. La ricerca del luogo usa un elenco dentro questa pagina.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Se permetti l'uso della posizione del tuo telefono, viene usata solo in questa pagina. Non viene mai inviata.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Se premi “Qualcosa non va?”, si apre una pagina GitHub. Contiene solo il nome del servizio e l'argomento. Non scrivere la tua storia lì. GitHub è gestito da un'altra azienda.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Mettilo sul tuo telefono",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Aggiungilo alla tua schermata iniziale. Funziona anche senza internet.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Installa l'app",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Installato. Aprilo dalla tua schermata iniziale.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone o iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Apri questa pagina in Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Premi il tasto Condividi (un quadrato con una freccia).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Premi “Aggiungi alla schermata Home”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Premi “Aggiungi”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Premi il menu (tre puntini). Poi premi “Installa app” o “Aggiungi alla schermata Home”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Controlla prima: devi vivere, lavorare o studiare a {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Documenti legali (non consulenza)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Ti serve un documento semplice, come un testamento o un contratto di affitto? Alcuni siti vendono modelli. Un modello non è una consulenza legale. Potrebbe non andare bene per il tuo caso.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Potremmo ricevere una commissione se compri tramite questo link. Non cambia l'elenco qui sopra.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "Modelli LawDepot (potremmo ricevere una commissione)",
+"h": "fee45f1f02"
+},
+"title": {
+"v": "Trova assistenza legale gratuita nel Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Ti mostriamo chi chiamare. Non siamo avvocati. Questa non è una consulenza legale. Non memorizziamo le tue scelte.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Lingua",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Traduzione automatica. L'inglese è l'originale. Ti serve un interprete? Chiama il 131 450 (gratuito, 24 ore su 24).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Uscita rapida",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Ascolta",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Ferma",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Indietro",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Ricomincia",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Avanti",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Passaggio {n} di {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "È un'emergenza?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Qualcuno è in pericolo adesso",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Ho un'udienza in tribunale entro 7 giorni",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Ho ricevuto una lettera per lasciare casa mia",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Sono in custodia dalla polizia, o qualcuno che conosco lo è",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Nessuna emergenza. Trova aiuto.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Chiama subito",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Chiama lo 000 (polizia, ambulanza)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Chiama Safe Steps al 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps è aperto 24 ore su 24, ogni giorno.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Chiama Legal Help adesso",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "L'udienza è vicina. Chiama presto. Gli avvocati d'ufficio aiutano in molti tribunali. VLA consiglia di chiamare prima di andare in tribunale.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Per un'accusa penale, Help Before Court richiede 14 giorni o più. Se sono meno, chiedi dell'avvocato d'ufficio in tribunale.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Chiedi subito consiglio",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Chiama Legal Help. Queste linee di assistenza per inquilini sono state elencate da Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Affitto privato: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Edilizia popolare o affitto di una stanza: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Chiama Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Chiama Legal Help. Un familiare o un operatore può chiamare per te. Legal Help è aperto dalle 8:00 alle 18:00 nei giorni feriali.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help è chiuso ora. Chiama al prossimo orario di apertura. Se qualcuno è in pericolo, chiama lo 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Voglio anche trovare aiuto locale",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Qual è il problema?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Scegli quello più vicino. Non sei sicuro? Scegli l'ultimo.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Famiglia, bambini o violenza familiare",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Polizia, un'accusa, una multa o tribunale",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Affitto o proprietario di casa",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Lavoro o capo",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Soldi, debiti o una bolletta",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink o una decisione del governo",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Visto o immigrazione",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Un infortunio o un incidente d'auto",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Una persona anziana viene ferita o maltrattata",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Un testamento o qualcuno che è morto",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Non sono sicuro",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Dove ti trovi?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Digita un codice postale (come 3000) o un sobborgo. Lo usiamo solo su questa pagina.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Codice postale o sobborgo",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Trova aiuto qui vicino",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Usa la mia posizione",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Ti stiamo trovando...",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Non siamo riusciti a ottenere la tua posizione. Digita un codice postale.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "La posizione del tuo telefono non è precisa (circa {m} metri di errore). Per favore, digita il tuo codice postale.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "La tua posizione è fuori dal Victoria. Digita un codice postale del Victoria o scegli \"Salta\".",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Posizione trovata. È precisa entro circa {m} metri.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "La tua posizione rimane su questa pagina. Non viene mai inviata.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Salta. Mostra solo aiuto telefonico.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Non siamo riusciti a trovarlo nel Victoria. Prova un codice postale del Victoria come 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Quel codice postale non è nel Victoria. Questo strumento è solo per il Victoria.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Uso {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Questo codice postale copre più di un sobborgo. Scegli il tuo per distanze migliori:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Il mio sobborgo non è qui",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Le distanze sono dal centro di {place}. Possono variare fino a {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Qualcosa di questo ti riguarda? (facoltativo)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Ho meno di 25 anni",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Sono aborigeno o isolano dello Stretto di Torres",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Sono una donna aborigena",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Sono una donna o una persona non binaria",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Ho 60 anni o più",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Ho bisogno di un interprete",
+"h": "ffb5bd4ac6"
+}
+}

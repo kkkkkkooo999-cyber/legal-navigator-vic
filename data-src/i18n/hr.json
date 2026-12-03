@@ -1,0 +1,1234 @@
+{
+"title": {
+"v": "Pronađite besplatnu pravnu pomoć u Victoriji",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Pokazujemo vam koga nazvati. Mi nismo odvjetnici. Ovo nije pravni savjet. Ne spremamo ono što odaberete.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Jezik",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Strojni prijevod. Engleski je izvornik. Trebate usmenog prevoditelja? Nazovite 131 450 (besplatno, 24 sata).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Brzi izlaz",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Slušaj",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Zaustavi",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Natrag",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Počni ispočetka",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Dalje",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Korak {n} od {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Je li hitno?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Netko je sada u opasnosti",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Imam sud za 7 dana ili manje",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Dobio sam pismo da moram napustiti dom",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Policija me drži, ili nekoga koga poznajem",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Nije hitno. Pronađi pomoć.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Nazovite odmah",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Nazovite 000 (policija, hitna pomoć)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Nazovite Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps je otvoren 24 sata, svaki dan.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Nazovite Legal Help odmah",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Sud je uskoro. Nazovite rano tijekom dana. Besplatni dežurni odvjetnici pomažu na mnogim sudovima. VLA kaže da je najbolje nazvati prije odlaska na sud.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Za kaznenu prijavu, Help Before Court treba 14 dana ili više. Ako je manje, tražite dežurnog odvjetnika na sudu.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Potražite savjet odmah",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Nazovite Legal Help. Ove linije za savjet stanara naveo je Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Privatni najam: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Javni smještaj ili iznajmljena soba: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Nazovite Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Nazovite Legal Help. Član obitelji ili radnik može nazvati umjesto vas. Legal Help je otvoren od 8 do 18 sati radnim danom.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help je sada zatvoren. Nazovite u sljedeće radno vrijeme. Ako je netko u opasnosti, nazovite 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Želim pronaći i lokalnu pomoć",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "O kakvom se problemu radi?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Odaberite ono što je najbliže. Niste sigurni? Odaberite zadnje.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Obitelj, djeca ili obiteljsko nasilje",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Policija, optužba, kazna ili sud",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Najam ili stanodavac",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Posao ili šef",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Novac, dug ili račun",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink ili odluka vlade",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Viza ili useljavanje",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Ozljeda ili prometna nesreća",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Starija osoba je povrijeđena ili zlostavljana",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Oporuka ili netko tko je preminuo",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Nisam siguran",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Gdje se nalazite?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Upišite poštanski broj (kao 3000) ili predgrađe. Koristimo ga samo na ovoj stranici.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Poštanski broj ili predgrađe",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Pronađi pomoć u blizini",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Koristi moju lokaciju",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Tražim vas...",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Nismo mogli dobiti vašu lokaciju. Umjesto toga upišite poštanski broj.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Lokacija vašeg telefona nije dovoljno točna (odstupanje oko {m} metara). Molimo upišite svoj poštanski broj.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Vaša lokacija je izvan Victorije. Upišite poštanski broj iz Victorije ili odaberite „Preskoči”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Lokacija pronađena. Točna je unutar oko {m} metara.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Vaša lokacija ostaje na ovoj stranici. Nikada se ne šalje.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Preskoči. Prikaži samo telefonsku pomoć.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Nismo to mogli pronaći u Victoriji. Pokušajte s poštanskim brojem iz Victorije, poput 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Taj poštanski broj nije u Victoriji. Ovaj alat je samo za Victoriju.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Koristim {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Ovaj poštanski broj obuhvaća više od jednog predgrađa. Odaberite svoje za bolju udaljenost:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Moje predgrađe nije ovdje",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Udaljenosti su od središta {place}. Mogu odstupati do {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Odgovara li vam nešto od ovoga? (neobavezno)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Imam manje od 25 godina",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Ja sam Aboridžin ili Torres Strait otočanin",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Ja sam Aboridžinka",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Ja sam žena ili nebinarna osoba",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Imam 60 ili više godina",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Trebam prevoditelja",
+"h": "ffb5bd4ac6"
+},
+"fit_can_pay": {
+"v": "Mogu platiti odvjetnika",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Vaš najbolji sljedeći korak",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Nazovite odmah",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Nazovite {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Otvoreno sada",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Zatvoreno sada",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Otvara se {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Praznici mogu promijeniti radno vrijeme.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Radno vrijeme nije objavljeno. Nazovite za provjeru.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Radno vrijeme",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Besplatno",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Zašto baš ovo",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Pomaže kod: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Može pomoći kod: {problem}. Nazovite za provjeru.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Opća pravna pomoć. Mogu vas uputiti na pravo mjesto.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Oko {km} km od {place} (zračna linija)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Telefonska služba za cijelu Victoriju",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Odgovara vama: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Odgovara vašem području: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Tko može koristiti uslugu",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Svatko može nazvati za besplatne pravne informacije. Besplatni savjeti su za ljude kojima su najpotrebniji.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Besplatno za ljude koji ne mogu platiti odvjetnika.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Besplatno za ljude koji imaju novčane ili druge prepreke.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Morate živjeti, raditi ili studirati u: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Otvoreno za sve. Mole ljude iz ovih područja da dođu prvi: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Za ljude u: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Prvo pomažu ljudima s najviše prepreka. Ne mogu pomoći svima.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Prvo pomažu ljudima s niskim primanjima.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Nema dolazaka bez najave ili izravnih poziva. Radnik za podršku ili Legal Help šalje vaše podatke.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Za osobe mlađe od 25 godina.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Za Aboriginal i Torres Strait Islander osobe.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Za Aboriginal žene, njihovu djecu i rodno raznolike osobe.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Za žene i nebinarne osobe.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Za osobe od 60 ili više godina (45 ili više ako su Aboriginal ili Torres Strait Islander). Radi se o zlostavljanju starijih osoba.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Prvo provjeravaju vaš novac i vaš slučaj.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Za pitanja viza, izbjeglica i azila.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Za radnike u Victoriji, Queenslandu i Tasmaniji.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Za ljude koji žive u Victoriji. Problemi s Centrelink i obiteljskim isplatama.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Prijavite se online. Provjeravaju ispunjavate li uvjete.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Trošak",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Besplatno",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Besplatan savjet. Da biste dobili odvjetnika za cijeli slučaj, morate proći test.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Kako dobiti pomoć",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Nazovite ih.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Nazovite Legal Help za rezervaciju. VLA uredi rade po dogovoru.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Ispunite njihov online obrazac.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Koristite njihov online obrazac ili nazovite.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Nazovite Victoria Legal Aid. Ako ispunjavate uvjete, VLA im šalje vaše podatke.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Nazovite ili koristite online obrazac.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Otvorite obrazac",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Što se događa dalje",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Pitaju što se dogodilo i tko je druga osoba. Zatim kažu mogu li pomoći ili vas šalju nekome drugome.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Traže ime druge osobe ili tvrtke. To je da provjere nema li sukoba interesa.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Linija je zauzeta. Nazovite rano tijekom dana.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Ako ispunjavate uvjete, rezerviraju termin u uredu.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Savjeti su samo po dogovoru.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Dobivate jedan termin od 45 minuta.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Možete odabrati telefon, video ili osobni dolazak.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Termini se rezerviraju oko 2 tjedna unaprijed.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Telefon ili osobno.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Vrijeme čekanja na njihovoj stranici: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Odgovaraju u roku od oko 2 dana.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Osobno ili telefonom.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Mogu pomoći s VCAT (tribunal za najam).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Prvi put dajete dokaz da ste Aboriginal ili Torres Strait Islander.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Daju pravne informacije, a ne pravni savjet. Mogu vas uputiti dalje.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "U prvom pozivu postavljaju pitanja. Tada ne daju savjete.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Pitajte radnika za podršku ili nazovite VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Prijavite se na njihovoj web stranici.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "do {v}",
+"h": "c518546113"
+},
+"w_about": {
+"v": "o {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "{v} unaprijed",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "odgovor za {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Prije nego što nazovete",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Pisma, sudski papiri, kazne, ugovori, e-poruke",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Popis vaših pitanja",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Ime druge osobe ili tvrtke",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Zdravstvena iskaznica, dokaz o prihodima",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Olovka i papir",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "S VLA stranice o pripremi za susret s odvjetnikom.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Što reći",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Dobar dan. Trebam besplatnu pravnu pomoć.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Moj problem je: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Živim u {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Trebam tumača. Moj jezik je {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Recite ovo na engleskom kada se jave:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Na vašem jeziku:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Nije za",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "oporuke i ostavine",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "zahtjevi za odštetu zbog ozljede",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "zahtjevi za odštetu zbog ozljede",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "poslovna pitanja",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "potrošački problemi",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "problemi na poslu (osim diskriminacije)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "problemi na poslu",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "ograde i drveće",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "svađe sa susjedima",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "problemi za stanodavce",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "poslovne, radne ili studentske vize",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "vize",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "kupnja ili prodaja nekretnine",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "WorkCover zahtjevi",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "zaštita djece",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Besplatno",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Besplatan tumač",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Test za odvjetnika za cijeli slučaj",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Večernji termini",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Online obrazac",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Samo uz uputnicu",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Pristup za invalidska kolica",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Pomoć za gluhe/nagluhe (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Usluga za Aboridžine",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Mlađi od 25",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Informacije, ne savjet",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Otvoreno kasno jednu večer",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Dežurni odvjetnik na sudu",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Uslužuje i granicu NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit na njihovoj stranici",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Izvor: njihova službena stranica",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Ne primaju nove ljude do {date}. Nazovite VLA 1300 792 387 za hitnu pomoć.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Njihova stranica pokazuje dvije adrese. Prvo nazovite za provjeru.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Nije jasno s čime pomažu na njihovoj stranici. Nazovite za provjeru.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Blizu vas",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Telefonske usluge za cijelu Victoriju",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Druge opcije",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Ako vam ne mogu pomoći",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Nazovite Legal Help na 1300 792 387. Mogu vas uputiti na drugo mjesto.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Niste sigurni odgovara li ovo",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Više detalja",
+"h": "473710d327"
+},
+"address": {
+"v": "Adresa",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Otvori kartu",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Službena stranica",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Provjereno {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Stranica i telefon provjereni uživo: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Nešto nije u redu?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Što nije u redu?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telefon",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Adresa",
+"h": "d70f93df5e"
+},
+"n_label_not_for": {
+"v": "Ne pomažu s: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Problem: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Promijeni",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "S čime pomažu (službena stranica)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Nazovi",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (obiteljsko nasilje, 24 sata)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Policija, vatrogasci, hitna pomoć",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Vaša privatnost",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Ova stranica radi u vašem pregledniku. Vaš poštanski broj, mjesto i odabiri se nikamo ne šalju. Ništa ne spremamo. Ne koristimo kolačiće ni pratilice. Pretraga mjesta koristi popis unutar ove stranice.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Ako dopustite pristup lokaciji telefona, ona se koristi samo na ovoj stranici. Nikada se ne šalje.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Ako dodirnete „Nešto nije u redu?”, otvara se GitHub stranica. Ona sadrži samo naziv usluge i temu. Ne pišite tamo svoju priču. GitHub vodi druga tvrtka.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Stavite ovo na svoj telefon",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Dodajte na početni zaslon. Radi i bez interneta.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Instaliraj aplikaciju",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Instalirano. Otvorite s početnog zaslona.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone ili iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Otvorite ovu stranicu u Safariju.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Dodirnite gumb Dijeli (kvadrat sa strelicom).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Dodirnite „Dodaj na početni zaslon”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Dodirnite „Dodaj”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Dodirnite izbornik (tri točkice). Zatim dodirnite „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Prvo provjerite: morate živjeti, raditi ili studirati u {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Pravni dokumenti (nisu savjet)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Trebate jednostavan dokument, poput oporuke ili najma? Neke stranice prodaju predloške. Predložak nije pravni savjet. Možda ne odgovara vašem slučaju.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Možemo zaraditi proviziju ako kupite putem ove poveznice. To ne mijenja gornji popis.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "LawDepot predlošci (možemo zaraditi proviziju)",
+"h": "fee45f1f02"
+},
+"wrong_hours": {
+"v": "Radno vrijeme",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Zatvoreno",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Ne mogu pomoći s ovim",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Nešto drugo",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Otvori prijavu (bez osobnih podataka)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Ovo otvara javnu GitHub stranicu samo s nazivom usluge i poljem. Ne pišite svoju priču.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Nismo pronašli ured u vašoj blizini za ovaj problem. Koristite telefonske usluge u nastavku.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Preskočili ste mjesto. Prikazujem telefonske usluge.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Najbliži ured je daleko. Prvo nazovite.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Platite privatnog odvjetnika",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Law Institute of Victoria (LIV) nudi besplatnih prvih 30 minuta. U to vrijeme se ne daje pravni savjet. Nakon toga odvjetnik kaže cijenu.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "U LIV pretrazi možete odabrati: jezik, rad izvan radnog vremena, besplatno ili pro bono, bez dobitka nema naplate i akreditiranog stručnjaka.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Pretraži za: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Otvori LIV Find Your Lawyer",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Accredited Specialists",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "LIV telefon: 9:00 do 12:30 i 13:30 do 16:00 radnim danima.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Pitajte odvjetnika kako naplaćuje: fiksna cijena, po satu ili bez dobitka nema naplate. Pitajte prije početka.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Recite im ime druge osobe na vrijeme. To im omogućuje provjeru sukoba interesa.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Pitajte prihvaćaju li pravnu pomoć (legal aid).",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Ne navodimo pojedinačne odvjetnike niti ih ocjenjujemo. Samo službeni registri mogu vam reći ima li odvjetnik licencu.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Provjerite je li odvjetnik pravi",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Samo odvjetnik s važećom potvrdom o radu može vas zastupati. Provjerite ih u službenom registru.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Otvori službeni registar (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Da biste vidjeli je li odvjetnik bio disciplinski kažnjen, pročitajte VLSB+C stranicu o tome.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Zaštitite se od prevara",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Prave pravne službe ne traže plaćanje poklon-karticama ili kriptovalutama. Ne plaćajte strancima koji vas zovu. Nazovite brojeve na ovoj stranici.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Rokovi mogu biti kratki",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Dobili ste otkaz? Obično imate samo 21 dan da pitate Fair Work Commission o nepoštenom otkazu.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: nepošten otkaz",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Kazna ima rok dospijeća. Provjerite datum na kazni i tražite pomoć prije nego što prođe.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Ovo je samo podsjetnik. To nije savjet o vašem slučaju.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Druga mjesta koja rješavaju neke probleme",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (pon do pet 8:00 do 17:30)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Sud za obiteljsko pravo: Federal Circuit and Family Court of Australia (obiteljsko pravo je na nacionalnoj razini)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Ako je vaš problem u New South Walesu, koristite Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Živite blizu granice s NSW? Hume Riverina Community Legal Service (Wodonga) služi objema stranama.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Trebate prevoditelja?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National je telefonska prevoditeljska služba. Radi 24 sata dnevno. Kada nazovete Victoria Legal Aid, tražite besplatnog prevoditelja.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "TIS National stranica",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Kako sortiramo: prvo prema podudaranju problema, zatim prema udaljenosti. Nitko ne plaća da bi bio na popisu. Nijedan odvjetnik nas ne plaća. Ne dijelimo naknade.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Jedna poveznica na ovoj stranici, prema LawDepot, je partnerska poveznica. Možemo zaraditi proviziju ako kupite. To nikada ne mijenja redoslijed popisa.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Podaci zadnji put provjereni: {date}. Provjere uživo se pokreću svake noći.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Ovo nije pravni savjet. Ova stranica nije odvjetnički ured.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Ne spremamo ono što upišete ili odaberete. Nema kolačića. Vaše mjesto ostaje u vašem pregledniku.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Službeni izvori i kako smo ih provjerili",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Prijavi pogrešku",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Nova verzija je spremna.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Osvježi",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Izvan mreže ste. Ovo je zadnji spremljeni popis.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} usluga je skriveno nakon što je provjera uživo pronašla problem.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "obitelj",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "policija ili sud",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "najam",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "posao",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "novac ili dug",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink ili vlada",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "viza ili useljavanje",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "ozljeda ili nesreća",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "zlostavljanje starijih osoba",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "oporuka ili ostavina",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "pravni problem",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid ne daje savjete o oporukama i ostavinama. Uputi ljude na LIV službu za preporuke, State Trustees i Vrhovni sud Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid ne daje savjete o zahtjevima za odštetu zbog ozljeda. LIV služba za preporuke može pronaći privatnog odvjetnika.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "VLA uredi rade po dogovoru. Telefonska linija Legal Help otvorena je od 8:00 do 18:00 radnim danima.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Vrijeme telefona i dogovora s njihove službene stranice.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Ovo su vremena savjetodavne linije.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Dežurni odvjetnik za obiteljsko nasilje na Broadmeadows Magistrates’ Court ponedjeljkom, srijedom i četvrtkom. Sud vas šalje njima.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Novi termini su: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Cijela Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Odgovara li vam nešto od ovoga? (neobavezno)",
+"h": "e64af7e35f"
+}
+}

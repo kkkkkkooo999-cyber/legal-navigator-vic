@@ -56,16 +56,16 @@ def h(s): return hashlib.sha1(s.encode()).hexdigest()[:10]
 import time
 import urllib.request, urllib.error, threading as _th
 _RL = _th.Lock(); _LAST = [0.0]
-MODELS = ['gemini-3-flash-preview', 'gemma-4-26b-a4b-it', 'gemini-3.5-flash', 'gemini-3.5-flash-lite']
+MODELS = ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.1-flash-lite', 'gemma-4-26b-a4b-it', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite']
 _DEAD = {}   # model -> time until which it is skipped (daily quota hit)
 def gem(prompt, timeout=240):
     """Gemini API (key from env GEMINI_API_KEY, never printed). Global ~10 requests/min; falls through to the next
     model when a model's free daily quota is used up."""
     key = os.environ['GEMINI_API_KEY']
-    for i in range(14):
+    for i in range(40):
         live = [m for m in MODELS if _DEAD.get(m, 0) < time.time()]
         if not live: time.sleep(60); continue
-        model = live[i % len(live)] if i > 2 else live[0]
+        model = live[(i + _th.get_ident()) % len(live)]
         cfg = {"temperature": 0.2}
         if not model.startswith('gemma'): cfg["responseMimeType"] = "application/json"
         body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}).encode()
@@ -82,7 +82,7 @@ def gem(prompt, timeout=240):
         except urllib.error.HTTPError as e:
             msg = e.read().decode('utf8', 'ignore')
             if e.code == 429 and 'PerDay' in msg: _DEAD[model] = time.time() + 3600
-            elif e.code in (429, 500, 503): time.sleep(15 + 5 * i)
+            elif e.code in (429, 500, 503): time.sleep(3 + (10 if e.code == 429 else 0))
             elif e.code == 404: _DEAD[model] = time.time() + 86400
             else: time.sleep(5)
         except Exception:
@@ -94,10 +94,12 @@ def parse(out):
     i = out.find('{\n') if '{\n' in out else out.find('{"')
     j = out.rfind('}')
     return json.loads(out[i:j+1])
+UNCHANGED_OK = {'legal_help_label'}   # proper names only
 def valid(code, rx, en_k, v):
     if not isinstance(v, str) or not v.strip(): return False
     if set(PH.findall(v)) != set(PH.findall(EN[en_k])): return False
     if '\ufffd' in v or '```' in v: return False
+    if en_k in UNCHANGED_OK: return True
     if rx and len(EN[en_k]) > 12 and not re.search(rx, v) and not re.search(r'[^\x00-\x7f]', v): return False
     return True
 def translate_chunk(code, label, rx, keys):

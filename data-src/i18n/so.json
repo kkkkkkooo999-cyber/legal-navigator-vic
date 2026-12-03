@@ -1,0 +1,1234 @@
+{
+"title": {
+"v": "Ka raadi caawimaad sharci oo bilaash ah gudaha Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Waxaan ku tusaynaa cidda aad wacdo. Annagu ma nihin qareenno. Tani maaha talo sharci. Annagu ma kaydinno waxa aad doorato.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Luqad",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Turjumaad mashiin. Ingiriisku waa kan asalka ah. Ma u baahan tahay turjumaan afka ah? Wac 131 450 (bilaash, 24 saacadood).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Quick exit",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Dhagayso",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Jooji",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Dib u noqo",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Dib u bilow",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Xiga",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Tallaabada {n} ee {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Ma tahay xaalad degdeg ah?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Qof baa khatar ku jira hadda",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Waxaan maxkamad tagayaa 7 maalmood ama ka yar",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Waxaan helay warqad aan gurigayga kaga guurayo",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Booliska ayaa i haysta, ama qof aan aqaan ayaa la haystaa",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Ma jirto xaalad degdeg ah. Caawimaad raadi.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Wac hadda",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Wac 000 (boolis, ambalaas)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Wac Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps way furan tahay 24 saacadood, maalin kasta.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Wac Legal Help hadda",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Maxkamaddu waa dhowdahay. Wac goor hore oo maalinta ah. Qareennada waajibaadka ee bilaashka ah ayaa ka caawiya maxkamado badan. VLA waxay sheegtay inay ugu fiican tahay inaad wacdo ka hor intaadan tagin maxkamadda.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Dacwad dambiyeed, Help Before Court waxay u baahan tahay 14 maalmood ama ka badan. Haddii ay ka yar tahay, weydiiso qareenka waajibaadka ee maxkamadda.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Hel talo hadda",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Wac Legal Help. Khadadkan talada kiraystayaasha waxaa liis gareeyay Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Kiraysiga gaarka ah: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Guryaha dadweynaha ama guryaha la wadaago: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Wac Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Wac Legal Help. Xubin qoyskaaga ah ama shaqaale ayaa kuu wici kara. Legal Help waxay furan tahay 8 subaxnimo ilaa 6 galabnimo maalmaha shaqada.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help way xiran tahay hadda. Wac wakhtiga xiga ee ay furanto. Haddii qof khatar ku jiro, wac 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Waxaan sidoo kale rabaa inaan helo caawimaad maxalli ah",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Maxay dhibaatadu ku saabsan tahay?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Dooro midka ugu dhow. Ma hubtid? Dooro midka ugu dambeeya.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Qoys, carruur ama rabshad qoys",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Boolis, dacwad, ganaax ama maxkamad",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Kiraysi ama mulkiilaha guriga",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Shaqo ama madax",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Lacag, dayn ama biil",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink ama go'aan dawladeed",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Fiiso ama socdaal",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Dhaawac ama shil baabuur",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Qof da' ah oo la dhibayo ama la riixriixayo",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Dardaaran ama qof dhintay",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Ma hubin",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Aaway meesha aad joogto?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Geli koodhka boostada (sida 3000) ama xaafad. Waxaan u isticmaalnaa boggan oo keliya.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Koodhka boostada ama xaafadda",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Ka hel caawimaad meel u dhow",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Isticmaal meesha aan joogo",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Ku helaya...",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Kuma heli karno meesha aad joogto. Geli koodhka boostada halkii.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Meesha uu telefoonkaagu ku tusayo sax maaha (qiyaastii {m} mitir ayay ka fog tahay). Fadlan geli koodhka boostada.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Meesha aad joogto waxay ka baxsan tahay Victoria. Geli koodhka boostada ee Victoria, ama dooro “Skip”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Meesha waa la helay. Waxay sax u tahay qiyaastii {m} mitir.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Meesha aad joogto waxay ku ekaanaysaa boggan. Weligeed lama diro.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Skip. Tus caawimaadda telefoonka oo keliya.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Kuma heli karno taas gudaha Victoria. Isku day koodhka boostada ee Victoria sida 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Koodhka boostadaasi kuma yaallo Victoria. Qalabkani waa Victoria oo keliya.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Isticmaalaya {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Koodhka boostadani wuxuu daboolayaa in ka badan hal xaafad. Dooro taada si aad u hesho masaafada oo sax ah:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Xaafaddaydu halkan kuma jirto",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Masaafadu waxay ka bilaabataa bartamaha {place}. Waxay noqon karaan ilaa {km} km oo ka fog.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Ma jiraa wax ku saabsan? (ikhtiyaari)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Waxaan ka yarahay 25",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Waxaan ahay Aboriginal ama Torres Strait Islander",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Waxaan ahay haweenay Aboriginal ah",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Waxaan ahay haweenay ama qof aan laba jinsi ahayn",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Waxaan ahay 60 ama ka weyn",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Waxaan u baahanahay turjumaan",
+"h": "ffb5bd4ac6"
+},
+"wrong_hours": {
+"v": "Saacadaha",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Way xiran yihiin",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Kama caawin karaan arrintan",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Wax kale",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Fur warbixin (faahfaahin shaqsi ah ha gelin)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Tani waxay furaysaa bogga GitHub ee dadweynaha oo leh magaca adeegga iyo goobta oo keliya. Ha qorin sheekadaada.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Ma helin xafiis kuu dhow oo arrintan ka caawiya. Isticmaal adeegyada telefoonka ee hoose.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Waad ka boodday goobta. Waxaan ku tusinaynaa adeegyada telefoonka.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Xafiiska ugu dhow waa mid fog. Marka hore soo wac telefoon.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Lacag ku bixi qareen gaar ah",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Ururka Law Institute of Victoria (LIV) wuxuu bixiyaa 30 daqiiqo oo bilaash ah markii ugu horreysay. Talobixin laguma bixiyo wakhtigaas. Kadib qareenku wuxuu kuu sheegayaa lacagta.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Baadhitaanka LIV waxaad ka dooran kartaa: luuqad, saacadaha shaqada kadib, bilaash ama pro bono, lacag la'aan haddii aan la guulaysan, iyo khabiir la aqoonsan yahay.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Raadi: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Fur LIV Find Your Lawyer",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Accredited Specialists",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "Telefoonka LIV: 9 subaxnimo ilaa 12:30 duhurnimo iyo 1:30 duhurnimo ilaa 4 galabnimo maalmaha shaqada.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Weydii qareenka sida ay lacagta u qaadaan: lacag go'an, saacaddii, ama lacag la'aan haddii aan la guulaysan. Weydii inta aadan bilaabin.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "U sheeg magaca qofka kale goor hore. Tani waxay u ogolaanaysaa inay hubiyaan inay jirto isku dhac dano.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Weydii haddii ay qaataan legal aid.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Ma liis gareyno qareenno gaar ah mana qiimeyno. Diiwaanada rasmiga ah oo keliya ayaa kuu sheegi kara haddii qareenku leeyahay shati.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Hubi in qareenku yahay mid dhab ah",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Qareen leh shahaadada shaqada ee hadda jirta oo keliya ayaa kuu matali kara. Ka hubi diiwaanka rasmiga ah.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Fur diiwaanka rasmiga ah (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Si aad u ogaato haddii qareen la ciqaabay, akhri bogga VLSB+C ee ku saabsan.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Ka fogow khiyaanada",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Adeegyada sharciga ee rasmiga ah kuma weydiinayaan inaad ku bixiso kaarka hadiyadda ama crypto. Ha siin lacag qof shisheeye ah oo ku soo waca. Wac nambarada boggan ku qoran.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Wakhtigu wuu koobnaan karaa",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Ma lagaa eryay shaqadaada? Caadi ahaan waxaad haysataa 21 maalmood oo keliya inaad weydiisato Fair Work Commission inay eegaan eryidda aan caddaaladda ahayn.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: unfair dismissal",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Ganaaxu wuxuu leeyahay taariikh dhacaysa. Hubi taariikhda ganaaxa, oo weydii caawimaad inta aysan dhaafin.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Tani waa xasuusin oo keliya. Ma aha talobixin ku saabsan kiiskaaga.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Meelo kale oo wax ka qabta dhibaatooyin qaarkood",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Isniin ilaa Jimco 8 subaxnimo ilaa 5:30 galabnimo)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Maxkamadda qoyska: Federal Circuit and Family Court of Australia (sharciga qoysku waa mid qaran)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Haddii dhibaatadaadu ka jirto New South Wales, isticmaal Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Ma ku nooshahay meel u dhow xadka NSW? Hume Riverina Community Legal Service (Wodonga) waxay u adeegtaa labada dhinac.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Ma u baahan tahay turjumaan?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National waa adeeg turjumaan oo telefoon ah. Wuxuu shaqeeyaa 24 saacadood maalintii. Markaad wacdo Victoria Legal Aid, weydii turjumaan bilaash ah.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "Bogga TIS National",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Sida aan u kala saarno: marka hore marka loo eego dhibaatada, kadibna masaafada. Qofna lacag uma bixiyo in lagu daro liiska. Qareen nooma bixiyo lacag. Lacag kama qaadno.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Hal link oo boggan ku yaal, oo ku socda LawDepot, waa link affiliate ah. Waxaan heli karnaa komishan haddii aad wax iibsato. Marnaba ma beddelayso kala sarreynta liiska.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Xogta waxaa la hubiyay: {date}. Hubinta tooska ah waxay dhacdaa habeen kasta.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Tani ma aha talobixin sharci. Boggan ma aha xafiis sharci.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Ma kaydinno waxaad qorto ama doorato. Cookies ma jiraan. Goobtaadu waxay ku sii jiraysaa browser-kaaga.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Ilo rasmi ah iyo sida aan u hubinay",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Warbixi khalad",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Nooc cusub ayaa diyaar ah.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Dib u soo rar",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Waxaad ku jirtaa offline. Tani waa liiskii ugu dambeeyay ee la kaydiyay.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "{n} adeeg ayaa la qariyay kadib markii hubin toos ah ay heshay dhibaato.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "qoyska",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "boolis ama maxkamad",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "kiro",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "shaqo",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "lacag ama deyn",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink ama dawlad",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "fiiso ama socdaal",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "dhaawac ama shil",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "xadgudubka dadka waaweyn",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "dardaaran ama hanti",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "dhibaato sharci",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid talobixin kama bixiso dardaaranka iyo hantida. Waxay dadka u tilmaamaysaa adeegga LIV, State Trustees iyo Supreme Court Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid talobixin kama bixiso sheegashada dhaawaca. Adeegga LIV wuxuu kaa caawin karaa helitaanka qareen gaar ah.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Xafiisyada VLA waxay ku shaqeeyaan ballan. Khadka telefoonka ee Legal Help wuxuu furan yahay 8 subaxnimo ilaa 6 galabnimo maalmaha shaqada.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Waqtiga telefoonka iyo ballanta oo laga helay boggooda rasmiga ah.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Kuwani waa waqtiyada khadka talobixinta.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Qareenka dhibaatada qoyska ee Broadmeadows Magistrates’ Court maalmaha Isniinta, Arbacada iyo Khamiista. Maxkamaddu waxay kuu diraysaa iyaga.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Ballamaha cusub waa: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Dhammaan Victoria",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Ma jiraa wax ku saabsan? (ikhtiyaari)",
+"h": "e64af7e35f"
+},
+"n_label_not_for": {
+"v": "Waxyaabaha aysan kaa caawin karin: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Dhibaatada: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Beddel",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Waxyaabaha ay kaa caawin karaan (bogga rasmiga ah)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Wac",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (rabshadaha qoyska, 24 saacadood)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Booliska, dab-damiska, ambalayska",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Asturnaantaada",
+"h": "b6713cd239"
+},
+"privacy_body": {
+"v": "Boggan wuxuu ka shaqeeyaa biraawsarkaaga. Koodhka boostada, goobta iyo waxaad dooratay marnaba meel kale looma diro. Waxba ma kaydinno. Ma isticmaalno cookies ama trackers. Raadinta goobtu waxay isticmaashaa liis ku dhex jira boggan.",
+"h": "a6bf577bdb"
+},
+"privacy_location": {
+"v": "Haddii aad ogolaato goobta taleefankaaga, waxaa loo isticmaalaa boggan oo kaliya. Marnaba looma diro meel kale.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Haddii aad taabato “Something wrong?”, waxaa furmaya bogga GitHub. Waxa kaliya ee ku jira waa magaca adeegga iyo mawduuca. Ha ku qorin sheekadaada halkaas. GitHub waxaa maamula shirkad kale.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Ku rid taleefankaaga",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Ku dar shaashaddaada hore. Waxay kaloo shaqaysaa iyadoo aan internet jirin.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Ku rakib app-ka",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Waa la rakibay. Ka fur shaashaddaada hore.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone ama iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Boggan ka fur Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Taabo badhanka Share (sanduuq leh fallaadho).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Taabo “Add to Home Screen”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Taabo “Add”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Taabo menu-ga (saddex dhibcood). Kadib taabo “Install app” ama “Add to Home screen”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Hubi marka hore: waa inaad ku nooshahay, ka shaqaysaa ama wax ka barataa {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Dukumentiyada sharciga (ma aha talo)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Ma u baahan tahay dukumenti fudud, sida dardaaran ama heshiis kiro? Goobo qaar ayaa iibiya qaabab (templates). Qaabku ma aha talo sharci. Waxaa laga yaabaa inuusan ku habboonayn kiiskaaga.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Waxaan heli karnaa komishan haddii aad wax ku iibsato xiriirkan. Taasi waxba kama beddelayso liiska kor ku xusan.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "LawDepot templates (waxaan heli karnaa komishan)",
+"h": "fee45f1f02"
+},
+"fit_can_pay": {
+"v": "Waan bixin karaa qareen",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Tallaabadaada xigta ee ugu fiican",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Wac hadda",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Wac {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Furan hadda",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Xiran hadda",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Furmaya {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Maalmaha fasaxa dadweynaha way ka duwanaan karaan.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Saacadaha lama daabicin. Wac si aad u hubiso.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Saacadaha",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Bilaash",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Maxay tani u tahay midda saxda ah",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Waxay ka caawiyaan: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Waxay laga yaabaa inay ka caawiyaan: {problem}. Wac si aad u hubiso.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Caawimaad sharci oo guud. Waxay kuu tilmaami karaan meesha saxda ah.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Qiyaastii {km} km u jirta {place} (xariiq toosan)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Adeegga taleefanka ee dhammaan Victoria",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Waxay kugu habboon yihiin: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Waxay ku habboon yihiin aaggaaga: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Yaa isticmaali kara",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Qof kastaa wuu wici karaa si uu u helo macluumaad sharci oo bilaash ah. Talada bilaashka ah waa dadka ugu baahan.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Bilaash dadka aan awoodin inay bixiyaan qareen.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Bilaash dadka wajahaya caqabadaha lacagta ama kuwa kale.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Waa inaad ku nooshahay, ka shaqaysaa ama wax ka barataa: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "U furan qof kasta. Waxay dadka aagaggan ka codsadaan inay marka hore yimaadaan: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Dadka ku sugan: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Waxay marka hore caawiyaan dadka leh caqabadaha ugu badan. Ma caawin karaan qof kasta.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Waxay marka hore caawiyaan dadka dakhligoodu hooseeyo.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Ma jiro qof si toos ah u iman kara ama soo wici kara. Shaqaale taageero ama Legal Help ayaa soo gudbiya faahfaahintaada.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Dadka ka yar 25 sano.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Dadka Aboriginal iyo Torres Strait Islander.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Haweenka Aboriginal, carruurtooda, iyo dadka jinsiga kala duwan.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Haweenka iyo dadka aan lab iyo dheddig midna ahayn.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Dadka 60 sano ama ka weyn (45 ama ka weyn haddii ay yihiin Aboriginal ama Torres Strait Islander). Waxay ku saabsan tahay xadgudubka dadka waaweyn.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Waxay marka hore hubiyaan lacagtaada iyo kiiskaaga.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Arrimaha fiisaha, qaxootiga iyo magangelyo-doonka.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Shaqaalaha ku sugan Victoria, Queensland iyo Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Dadka ku nool Victoria. Dhibaatooyinka Centrelink iyo lacagaha qoyska.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Waxaad codsataa onlayn. Waxay hubiyaan haddii aad u qalanto.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Qiimaha",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Bilaash",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Talo bilaash ah. Si aad u hesho qareen kiiskaaga oo dhan, waa inaad gudubtaa imtixaan.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Sida loo helo caawimaad",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Wac iyaga.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Wac Legal Help si aad ballan u samaysato. Xafiisyada VLA waxay ku shaqeeyaan ballan.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Buuxi foomkooda onlaynka ah.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Isticmaal foomkooda onlaynka ah ama wac.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Wac Victoria Legal Aid. Haddii aad u qalanto, VLA ayaa u soo gudbinaysa faahfaahintaada iyaga.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Wac ama isticmaal foomka onlaynka ah.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Fur foomka",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Maxaa dhacaya xiga",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Waxay ku weydiinayaan waxa dhacay, iyo qofka kale cidda uu yahay. Kadib waxay sheegayaan haddii ay caawin karaan, ama waxay kuu dirayaan qof kale.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Waxay weydiinayaan magaca qofka kale ama shirkadda. Tani waa si loo hubiyo inaysan jirin iska hor imaad.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Khadku waa mashquul. Wac goor hore oo maalinta ah.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Haddii aad u qalanto, waxay kuu ballaminayaan xafiis.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Talada waxaa lagu helaa ballan oo keliya.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Waxaad helaysaa hal ballan oo 45 daqiiqo ah.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Waxaad dooran kartaa taleefan, muuqaal ama qof ahaan.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Ballamaha waxaa la qabsadaa qiyaastii 2 toddobaad ka hor.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Taleefan ama qof ahaan.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Waqtiga sugitaanka ee boggooda: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Waxay kuugu soo jawaabayaan qiyaastii 2 maalmood gudahood.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Waji ka waji ama taleefan.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Waxay ka caawin karaan VCAT (maxkamadda kiisaska kirada).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Markii ugu horreysay, waxaad bixinaysaa caddayn ah inaad tahay Aboriginal ama Torres Strait Islander.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Waxay bixiyaan macluumaad sharci, ma bixiyaan talo sharci. Waxay kuu tilmaami karaan meel kale.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Wicitaanka koowaad waxay ku weydiinayaan su'aalo. Talana ma bixiyaan markaas.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Weydii shaqaale taageero, ama wac VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Codsigaaga ku samee boggooda.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "ilaa {v}",
+"h": "c518546113"
+},
+"w_about": {
+"v": "ku saabsan {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "ballan {v} ka hor",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "ku jawaab {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Kahor inta aadan wicin",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Waraaqaha, waraaqaha maxkamadda, ganaaxyada, qandaraasyada, iimaylada",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Liiska su'aalahaaga",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Magaca qofka kale ama shirkadda",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Kaarka daryeelka caafimaadka, caddaynta dakhliga",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Qalin iyo warqad",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Laga soo qaatay bogga VLA ee ku saabsan u diyaar garowga la kulanka qareen.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Maxaa la dhihi karaa",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Hello. Waxaan u baahanahay caawimaad sharci oo bilaash ah.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Dhibaatadaydu waa ku saabsan: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Waxaan ku noolahay {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Waxaan u baahanahay turjumaan. Luuqaddaydu waa {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Tan ku dheh Ingiriisi marka ay ka jawaabaan:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Luuqaddaada:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Looma hayo",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "dardaaran iyo hanti",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "sheegashada dhaawaca",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "sheegashada dhaawaca",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "arrimaha ganacsiga",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "dhibaatooyinka macaamiisha",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "dhibaatooyinka shaqada (marka laga reebo takoorka)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "dhibaatooyinka shaqada",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "dayrarka iyo geedaha",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "khilaafaadka deriska",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "dhibaatooyinka dadka guryaha kireeya",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "fiisooyinka ganacsiga, xirfadlayaasha ama ardayda",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "fiisooyinka",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "iibsashada ama iibinta hantida",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "sheegashada WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "ilaalinta carruurta",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Bilaash",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Turjumaan bilaash ah",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Imtixaanka qareenka kiis buuxa",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Ballamaha habeenkii",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Foomka internetka",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Tixraac kaliya",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Helitaanka kursiga curyaamiinta",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Adeegga maqalka/hadalka (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Adeegga dadka Aboriginal",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Ka yar 25 sano",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Macluumaad, ma aha talo",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Furan habeen dambe",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Qareenka waajibaadka ee maxkamadda",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Sidoo kale u adeega xadka NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit oo ku yaal boggooda",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Isha: boggooda rasmiga ah",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Ma qaadanayaan dad cusub ilaa {date}. Wac VLA 1300 792 387 si aad u hesho caawimaad degdeg ah.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Boggooda internetka wuxuu muujinayaa laba cinwaan. Wac marka hore si aad u hubiso.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Waxa ay ku caawinayaan kuma cadda boggooda. Wac si aad u hubiso.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Meel kuu dhow",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Adeegyada telefoonka ee Victoria oo dhan",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Ikhtiyaaro kale",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Haddii aysan ku caawin karin",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Wac Legal Help lambarka 1300 792 387. Waxay kuu diri karaan meel kale.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Ma hubin in kuwan ay ku habboon yihiin",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Faahfaahin dheeraad ah",
+"h": "473710d327"
+},
+"address": {
+"v": "Cinwaanka",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Fur khariidadda",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Bogga rasmiga ah",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "La hubiyay {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Bogga iyo telefoonka la hubiyay: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Wax qaldan ma jiraa?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Maxaa qaldan?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Telefoon",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Cinwaanka",
+"h": "d70f93df5e"
+}
+}

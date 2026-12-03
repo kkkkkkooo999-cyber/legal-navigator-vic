@@ -1226,5 +1226,9 @@
 "private_evidence": {
 "v": "我們不會列出個別律師或給予評分。只有官方名冊才能告訴你律師是否有執照。",
 "h": "6faacfd232"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
 }
 }

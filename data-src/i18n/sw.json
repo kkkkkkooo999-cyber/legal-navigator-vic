@@ -1,0 +1,1230 @@
+{
+"w_about": {
+"v": "kuhusu {v}",
+"h": "4f40c77e6e"
+},
+"w_book_ahead": {
+"v": "weka nafasi {v}",
+"h": "e0e4383130"
+},
+"w_reply": {
+"v": "jibu ndani ya {v}",
+"h": "46146f6234"
+},
+"bring_title": {
+"v": "Kabla ya kupiga simu",
+"h": "0e1bbe7c76"
+},
+"bring_docs": {
+"v": "Barua, karatasi za mahakama, faini, mikataba, barua pepe",
+"h": "d618d04dbb"
+},
+"bring_questions": {
+"v": "Orodha ya maswali yako",
+"h": "bba512d3a0"
+},
+"bring_other": {
+"v": "Jina la mtu mwingine au kampuni",
+"h": "e1fe7017db"
+},
+"bring_card": {
+"v": "Kadi ya afya, uthibitisho wa kipato",
+"h": "4e1e9d9688"
+},
+"bring_pen": {
+"v": "Kalamu na karatasi",
+"h": "e74058facb"
+},
+"bring_source": {
+"v": "Kutoka ukurasa wa VLA kuhusu kujiandaa kuonana na wakili.",
+"h": "de7a9439dd"
+},
+"say_title": {
+"v": "Nini cha kusema",
+"h": "bde191b288"
+},
+"say_line1": {
+"v": "Habari. Nahitaji msaada wa kisheria bila malipo.",
+"h": "44320d743c"
+},
+"say_line2": {
+"v": "Tatizo langu ni kuhusu: {problem}.",
+"h": "2525c6b330"
+},
+"say_line3": {
+"v": "Ninaishi {place}.",
+"h": "376eb94bac"
+},
+"say_line4_interp": {
+"v": "Nahitaji mkalimani. Lugha yangu ni {language}.",
+"h": "19123a8478"
+},
+"say_line_english": {
+"v": "Sema hivi kwa Kiingereza wakijibu:",
+"h": "f084b73f23"
+},
+"say_line_yours": {
+"v": "Kwa lugha yako:",
+"h": "a97a6eab33"
+},
+"not_for": {
+"v": "Sio kwa",
+"h": "3e5a0c1ce7"
+},
+"n_wills": {
+"v": "wosia na mirathi",
+"h": "b66115c595"
+},
+"n_injury": {
+"v": "madai ya majeraha",
+"h": "92f4f566c8"
+},
+"n_personal_injury": {
+"v": "madai ya majeraha",
+"h": "92f4f566c8"
+},
+"n_business": {
+"v": "mambo ya biashara",
+"h": "ca9e702b67"
+},
+"n_consumer": {
+"v": "matatizo ya mlaji",
+"h": "19da2ecd58"
+},
+"n_employment": {
+"v": "matatizo ya kazi (isipokuwa ubaguzi)",
+"h": "e139b6c434"
+},
+"n_work": {
+"v": "matatizo ya kazi",
+"h": "a63a244651"
+},
+"n_fencing": {
+"v": "uzio na miti",
+"h": "510d6566cd"
+},
+"n_neighbours": {
+"v": "migogoro ya majirani",
+"h": "2db493cfc5"
+},
+"n_landlord": {
+"v": "matatizo ya wenye nyumba",
+"h": "09d8cd03a7"
+},
+"n_visa_biz": {
+"v": "visa za biashara, ujuzi au wanafunzi",
+"h": "e0f61bd1d9"
+},
+"n_migration": {
+"v": "visa",
+"h": "624e543ca9"
+},
+"n_gov": {
+"v": "Centrelink",
+"h": "5eb0d3e53a"
+},
+"n_conveyancing": {
+"v": "kununua au kuuza mali",
+"h": "e5d67cbf59"
+},
+"n_workcover": {
+"v": "madai ya WorkCover",
+"h": "6d91e9689d"
+},
+"n_child_protection": {
+"v": "ulinzi wa watoto",
+"h": "3b098712ea"
+},
+"n_building_disputes_apply": {
+"v": "—",
+"h": "1b93795b97"
+},
+"b_free": {
+"v": "Bila malipo",
+"h": "75f527181b"
+},
+"b_interp": {
+"v": "Mkalimani bila malipo",
+"h": "eee2ea0310"
+},
+"b_means_for_lawyer": {
+"v": "Mtihani wa kupata wakili wa kesi nzima",
+"h": "bdd1842f55"
+},
+"b_night": {
+"v": "Uteuzi wa usiku",
+"h": "ee93faeac1"
+},
+"b_online_form": {
+"v": "Fomu ya mtandaoni",
+"h": "d86407d25e"
+},
+"b_referral_only": {
+"v": "Rufaa pekee",
+"h": "41e4aa7c4c"
+},
+"b_wheelchair": {
+"v": "Ufikiaji wa kiti cha magurudumu",
+"h": "bc2110b164"
+},
+"b_nrs": {
+"v": "Huduma ya kusikia/kuongea (NRS)",
+"h": "d56784f2a7"
+},
+"b_aboriginal": {
+"v": "Huduma ya Waaborijini",
+"h": "158830dd08"
+},
+"b_young": {
+"v": "Chini ya miaka 25",
+"h": "d267df5f12"
+},
+"b_info_only": {
+"v": "Taarifa, sio ushauri",
+"h": "0482caa10d"
+},
+"b_after_hours": {
+"v": "Wazi hadi usiku",
+"h": "c69b54f7f3"
+},
+"b_duty_court": {
+"v": "Wakili wa zamu mahakamani",
+"h": "2a33d822a7"
+},
+"b_cross_border": {
+"v": "Inahudumia pia mpaka wa NSW",
+"h": "3a4fd3eeec"
+},
+"b_quick_exit_site": {
+"v": "Quick exit kwenye tovuti yao",
+"h": "611187523d"
+},
+"badge_source": {
+"v": "Chanzo: ukurasa wao rasmi",
+"h": "03725bf05d"
+},
+"closed_until": {
+"v": "Hawapokei watu wapya hadi {date}. Piga simu VLA 1300 792 387 kwa msaada wa haraka.",
+"h": "7997d01c25"
+},
+"addr_conflict": {
+"v": "Tovuti yao inaonyesha anwani mbili. Piga simu kwanza ili kuhakiki.",
+"h": "2e9fbc94a6"
+},
+"scope_unverified": {
+"v": "Msaada wanaotoa hauko wazi kwenye ukurasa wao. Piga simu ili kuhakiki.",
+"h": "20ac1951db"
+},
+"nearby_title": {
+"v": "Karibu nawe",
+"h": "2fcf2fa556"
+},
+"phone_title": {
+"v": "Huduma za simu kwa Victoria yote",
+"h": "e349a28f2c"
+},
+"other_title": {
+"v": "Chaguzi nyingine",
+"h": "d291165f3e"
+},
+"fallback_title": {
+"v": "Kama hawawezi kusaidia",
+"h": "25680a3eb4"
+},
+"fallback_body": {
+"v": "Piga simu Legal Help kwa 1300 792 387. Wanaweza kukupeleka mahali pengine.",
+"h": "29e9551ce6"
+},
+"also_title": {
+"v": "Sina uhakika kama hizi zinafaa",
+"h": "57b6ecefeb"
+},
+"more_details": {
+"v": "Maelezo zaidi",
+"h": "473710d327"
+},
+"address": {
+"v": "Anwani",
+"h": "d70f93df5e"
+},
+"open_maps": {
+"v": "Fungua ramani",
+"h": "e56f29da2a"
+},
+"website": {
+"v": "Ukurasa rasmi",
+"h": "080b13b803"
+},
+"last_verified": {
+"v": "Ilihakikiwa {date}",
+"h": "2268721f9b"
+},
+"live_checked": {
+"v": "Tovuti na simu zimehakikiwa moja kwa moja: {date}",
+"h": "8d51abe371"
+},
+"wrong_info": {
+"v": "Kuna kitu kibaya?",
+"h": "7d782a34cc"
+},
+"wrong_pick": {
+"v": "Nini kibaya?",
+"h": "031d634986"
+},
+"wrong_phone": {
+"v": "Simu",
+"h": "77064d5265"
+},
+"wrong_address": {
+"v": "Anwani",
+"h": "d70f93df5e"
+},
+"wrong_hours": {
+"v": "Saa za kazi",
+"h": "9e25a34e63"
+},
+"wrong_closed": {
+"v": "Wamefunga",
+"h": "9a00c0c6c9"
+},
+"wrong_notmatch": {
+"v": "Hawawezi kusaidia na hili",
+"h": "dae2144360"
+},
+"wrong_other": {
+"v": "Kitu kingine",
+"h": "48f88ac322"
+},
+"wrong_send": {
+"v": "Fungua ripoti (bila maelezo binafsi)",
+"h": "5e3be6b564"
+},
+"wrong_note": {
+"v": "Hii inafungua ukurasa wa umma wa GitHub wenye jina la huduma na sehemu husika pekee. Usiandike hadithi yako.",
+"h": "97841d5498"
+},
+"no_nearby": {
+"v": "Hatujapata ofisi karibu na wewe kwa tatizo hili. Tumia huduma za simu hapa chini.",
+"h": "4640b19854"
+},
+"no_place": {
+"v": "Umeruka sehemu hiyo. Tunaonyesha huduma za simu.",
+"h": "2ad474822d"
+},
+"far_note": {
+"v": "Ofisi iliyo karibu iko mbali. Piga simu kwanza.",
+"h": "7ecf1980d0"
+},
+"private_title": {
+"v": "Lipa wakili binafsi",
+"h": "ace971b75f"
+},
+"private_body": {
+"v": "Law Institute of Victoria (LIV) inatoa dakika 30 za kwanza bila malipo. Hakuna ushauri unaotolewa wakati huo. Kisha wakili atataja ada.",
+"h": "7c450ce551"
+},
+"private_filters": {
+"v": "Katika utafutaji wa LIV unaweza kuchagua: lugha, saa za ziada, bila malipo au pro bono, hakuna ushindi hakuna ada, na Mtaalamu Aliyeidhinishwa.",
+"h": "ee0e667c28"
+},
+"private_copy": {
+"v": "Tafuta: {place}, {area}",
+"h": "72056edf13"
+},
+"private_open_liv": {
+"v": "Fungua LIV Find Your Lawyer",
+"h": "d55a3c8db7"
+},
+"private_open_spec": {
+"v": "LIV Accredited Specialists",
+"h": "ee9459890a"
+},
+"private_hours": {
+"v": "Simu ya LIV: 9am hadi 12:30pm na 1:30pm hadi 4pm siku za kazi.",
+"h": "779f7d7c4f"
+},
+"private_tip_fee": {
+"v": "Muulize wakili jinsi wanavyotoza: ada isiyobadilika, kwa saa, au hakuna ushindi hakuna ada. Uliza kabla ya kuanza.",
+"h": "ff7d7381b1"
+},
+"private_tip_conflict": {
+"v": "Waambie jina la mtu mwingine mapema. Hii inawawezesha kuangalia kama kuna mgongano wa maslahi.",
+"h": "9d63dd9d19"
+},
+"private_tip_legal_aid": {
+"v": "Uliza kama wanachukua legal aid.",
+"h": "6784936124"
+},
+"private_evidence": {
+"v": "Hatuorodheshi mawakili mmoja mmoja au kuwapa alama. Sajili rasmi pekee ndizo zinazoweza kukuambia kama wakili ana leseni.",
+"h": "6faacfd232"
+},
+"check_title": {
+"v": "Hakikisha wakili ni halisi",
+"h": "b729e6981d"
+},
+"check_body": {
+"v": "Wakili mwenye cheti cha sasa cha kufanya kazi pekee ndiye anayeweza kukusaidia. Mchunguze kwenye sajili rasmi.",
+"h": "41c9a2bd50"
+},
+"check_open": {
+"v": "Fungua sajili rasmi (VLSB+C)",
+"h": "f6b61093f4"
+},
+"check_discipline": {
+"v": "Ili kuona kama wakili amewahi kuadhibiwa, soma ukurasa wa VLSB+C kuhusu hilo.",
+"h": "25742dcc8d"
+},
+"scam_title": {
+"v": "Jilinde na utapeli",
+"h": "66d13e50fa"
+},
+"scam_body": {
+"v": "Huduma halisi za kisheria hazikuombi ulipe kwa kadi ya zawadi au crypto. Usimlipe mgeni anayekupigia simu. Piga namba zilizo kwenye ukurasa huu.",
+"h": "2d91a6fc19"
+},
+"deadline_title": {
+"v": "Muda unaweza kuwa mfupi",
+"h": "0543b5f8a0"
+},
+"deadline_unfair": {
+"v": "Umefukuzwa kazi? Kwa kawaida una siku 21 tu za kuuliza Fair Work Commission kuhusu kufukuzwa kazi isivyo haki.",
+"h": "1f0f507aef"
+},
+"deadline_unfair_link": {
+"v": "Fair Work Commission: unfair dismissal",
+"h": "98913394f3"
+},
+"deadline_infringe": {
+"v": "Faini ina tarehe ya mwisho. Angalia tarehe kwenye faini, na uombe msaada kabla haijapita.",
+"h": "7aa4e52354"
+},
+"deadline_none": {
+"v": "Hii ni ukumbusho tu. Sio ushauri kuhusu kesi yako.",
+"h": "bf835a2022"
+},
+"federal_title": {
+"v": "Sehemu nyingine zinazoshughulikia matatizo fulani",
+"h": "47b748d236"
+},
+"federal_work": {
+"v": "Fair Work Infoline 13 13 94 (Jumatatu hadi Ijumaa 8am hadi 5:30pm)",
+"h": "8ce00e3d0d"
+},
+"federal_family": {
+"v": "Mahakama ya sheria ya familia: Federal Circuit and Family Court of Australia (sheria ya familia ni ya kitaifa)",
+"h": "adf61aae71"
+},
+"federal_nsw": {
+"v": "Ikiwa tatizo lako liko New South Wales, tumia Legal Aid NSW LawAccess 1300 888 529.",
+"h": "13596a9c8d"
+},
+"federal_border": {
+"v": "Unaishi karibu na mpaka wa NSW? Hume Riverina Community Legal Service (Wodonga) inahudumia pande zote mbili.",
+"h": "b70499cd13"
+},
+"tis_title": {
+"v": "Unahitaji mkalimani?",
+"h": "9718f71956"
+},
+"tis_body": {
+"v": "TIS National ni huduma ya mkalimani kwa simu. Inafanya kazi saa 24 kwa siku. Unapopiga simu Victoria Legal Aid, omba mkalimani bila malipo.",
+"h": "e63d6bc91f"
+},
+"tis_link": {
+"v": "Ukurasa wa TIS National",
+"h": "ee203abc6e"
+},
+"footer_ranking": {
+"v": "Jinsi tunavyopanga: kwanza kwa kulingana na tatizo, kisha kwa umbali. Hakuna anayelipa ili kuorodheshwa. Hakuna wakili anayelipa. Hatugawani ada.",
+"h": "5af53425fd"
+},
+"footer_affiliate": {
+"v": "Kiungo kimoja kwenye ukurasa huu, cha LawDepot, ni kiungo cha ushirika. Tunaweza kupata kamisheni ukinunua. Hii haibadilishi mpangilio wa orodha.",
+"h": "92bc387670"
+},
+"footer_updated": {
+"v": "Data iliangaliwa mara ya mwisho: {date}. Ukaguzi wa moja kwa moja hufanyika kila usiku.",
+"h": "66379279db"
+},
+"footer_not_advice": {
+"v": "Huu sio ushauri wa kisheria. Tovuti hii sio ofisi ya sheria.",
+"h": "59d5c1f7fe"
+},
+"footer_privacy": {
+"v": "Hatuhifadhi unachoandika au kuchagua. Hakuna vidakuzi (cookies). Sehemu yako inabaki kwenye kivinjari chako.",
+"h": "3b7d4d522a"
+},
+"footer_sources": {
+"v": "Vyanzo rasmi na jinsi tulivyovikagua",
+"h": "3d875672e5"
+},
+"footer_feedback": {
+"v": "Ripoti kosa",
+"h": "01589120d3"
+},
+"update_ready": {
+"v": "Toleo jipya liko tayari.",
+"h": "9248f4aa24"
+},
+"update_reload": {
+"v": "Pakia upya",
+"h": "cce7155371"
+},
+"offline_note": {
+"v": "Uko nje ya mtandao. Hii ndiyo orodha ya mwisho iliyohifadhiwa.",
+"h": "3d039a4832"
+},
+"hidden_note": {
+"v": "Huduma {n} zilifichwa baada ya ukaguzi wa moja kwa moja kupata tatizo.",
+"h": "3fd3a2fcc8"
+},
+"cat_name_family": {
+"v": "familia",
+"h": "c33f059b0c"
+},
+"cat_name_crime": {
+"v": "polisi au mahakama",
+"h": "b2d7962858"
+},
+"cat_name_housing": {
+"v": "kupangisha",
+"h": "718895ff36"
+},
+"cat_name_work": {
+"v": "kazi",
+"h": "e274eeff76"
+},
+"cat_name_money": {
+"v": "pesa au madeni",
+"h": "6736a503a0"
+},
+"cat_name_gov": {
+"v": "Centrelink au serikali",
+"h": "1b370e28b0"
+},
+"cat_name_migration": {
+"v": "visa au uhamiaji",
+"h": "68511ae08e"
+},
+"cat_name_injury": {
+"v": "majeraha au ajali",
+"h": "526cd1eaa9"
+},
+"cat_name_older": {
+"v": "unyanyasaji wa wazee",
+"h": "7673b83329"
+},
+"cat_name_wills": {
+"v": "wosia au mirathi",
+"h": "6ac8687c49"
+},
+"cat_name_unsure": {
+"v": "tatizo la kisheria",
+"h": "162cba5d2d"
+},
+"wills_info": {
+"v": "Victoria Legal Aid haitoi ushauri kuhusu wosia na mirathi. Inawaelekeza watu kwenye huduma ya rufaa ya LIV, State Trustees na Supreme Court Probate Office.",
+"h": "421683102f"
+},
+"injury_info": {
+"v": "Victoria Legal Aid haitoi ushauri kuhusu madai ya majeraha. Huduma ya rufaa ya LIV inaweza kupata wakili binafsi.",
+"h": "71c222dae7"
+},
+"h_vla_office": {
+"v": "Ofisi za VLA hufanya kazi kwa miadi. Namba ya simu ya Legal Help iko wazi 8am hadi 6pm siku za kazi.",
+"h": "ab4dd7ebff"
+},
+"h_fls": {
+"v": "Saa za simu na miadi kutoka ukurasa wao rasmi.",
+"h": "149991dcf1"
+},
+"h_advice_line": {
+"v": "Hizi ni saa za laini ya ushauri.",
+"h": "41e08efc00"
+},
+"d_fv_broadmeadows": {
+"v": "Wakili wa wajibu wa unyanyasaji wa familia katika Mahakama ya Hakimu ya Broadmeadows siku ya Jumatatu, Jumatano na Alhamisi. Mahakama inakupeleka kwao.",
+"h": "85f41306c4"
+},
+"bt_new_appts": {
+"v": "Miadi mipya iko kwenye: {v}",
+"h": "313ced874f"
+},
+"statewide_badge": {
+"v": "Victoria nzima",
+"h": "6fe4f2f37b"
+},
+"fit_title": {
+"v": "Je, lolote kati ya haya linakuhusu? (hiari)",
+"h": "e64af7e35f"
+},
+"n_label_not_for": {
+"v": "Hawasaidii kuhusu: {v}.",
+"h": "266f375cc2"
+},
+"cat_selected": {
+"v": "Tatizo: {problem}",
+"h": "cc52517017"
+},
+"change": {
+"v": "Badilisha",
+"h": "64fbd995d3"
+},
+"scope_page": {
+"v": "Mambo wanayosaidia (ukurasa rasmi)",
+"h": "cd7c99c8aa"
+},
+"call_word": {
+"v": "Piga simu",
+"h": "291a0a58df"
+},
+"safe_steps_name": {
+"v": "Safe Steps (ukatili wa familia, saa 24)",
+"h": "f361c181f7"
+},
+"call_000_name": {
+"v": "Polisi, moto, gari la wagonjwa",
+"h": "eeec6ea69d"
+},
+"legal_help_label": {
+"v": "Victoria Legal Aid Legal Help",
+"h": "e0907d059e"
+},
+"privacy_title": {
+"v": "Faragha yako",
+"h": "b6713cd239"
+},
+"privacy_location": {
+"v": "Ukikubali eneo la simu yako, linatumika kwenye ukurasa huu pekee. Halitumwi kamwe.",
+"h": "a4fde5b93b"
+},
+"privacy_feedback": {
+"v": "Ukigusa “Kuna tatizo?”, ukurasa wa GitHub unafunguka. Una jina la huduma na mada pekee. Usiandike hadithi yako hapo. GitHub inaendeshwa na kampuni nyingine.",
+"h": "fbb920d639"
+},
+"install_title": {
+"v": "Iweke kwenye simu yako",
+"h": "4a9ce0defe"
+},
+"install_body": {
+"v": "Iongeze kwenye skrini yako ya nyumbani. Inafanya kazi hata bila intaneti.",
+"h": "d03c2ab381"
+},
+"install_button": {
+"v": "Sakinisha programu",
+"h": "4fc19f8ce7"
+},
+"install_done": {
+"v": "Imesakinishwa. Ifungue kutoka kwenye skrini yako ya nyumbani.",
+"h": "de6a8881e4"
+},
+"ios_title": {
+"v": "iPhone au iPad",
+"h": "37e74aa3e1"
+},
+"ios_step1": {
+"v": "Fungua ukurasa huu kwenye Safari.",
+"h": "146219d9d0"
+},
+"ios_step2": {
+"v": "Gusa kitufe cha Kushiriki (mraba wenye mshale).",
+"h": "b3051dfa5e"
+},
+"ios_step3": {
+"v": "Gusa “Add to Home Screen”.",
+"h": "6aaec8bd98"
+},
+"ios_step4": {
+"v": "Gusa “Add”.",
+"h": "3b6588e4a4"
+},
+"android_title": {
+"v": "Android",
+"h": "1928f95c59"
+},
+"android_step": {
+"v": "Gusa menyu (vidoti vitatu). Kisha gusa “Install app” au “Add to Home screen”.",
+"h": "958a403449"
+},
+"catchment_check": {
+"v": "Angalia kwanza: lazima uishi, ufanye kazi au usome katika {v}.",
+"h": "9bb162b28a"
+},
+"docs_title": {
+"v": "Nyaraka za kisheria (sio ushauri)",
+"h": "6f6cf8b768"
+},
+"docs_body": {
+"v": "Je, unahitaji hati rahisi, kama wosia au mkataba wa kukodisha? Tovuti zingine huuza violezo. Kiolezo sio ushauri wa kisheria. Huenda kisikufae katika kesi yako.",
+"h": "10447e4370"
+},
+"docs_commission": {
+"v": "Tunaweza kupata kamisheni ukinunua kupitia kiungo hiki. Hii haibadilishi orodha iliyo hapo juu.",
+"h": "71740ee84f"
+},
+"docs_lawdepot": {
+"v": "Violezo vya LawDepot (tunaweza kupata kamisheni)",
+"h": "fee45f1f02"
+},
+"title": {
+"v": "Tafuta msaada wa kisheria bila malipo huko Victoria",
+"h": "b1f7c1b2cb"
+},
+"lede": {
+"v": "Tunakuonyesha nani wa kumpigia simu. Sisi si mawakili. Huu si ushauri wa kisheria. Hatuhifadhi unachochagua.",
+"h": "bfe64130b2"
+},
+"lang_label": {
+"v": "Lugha",
+"h": "89b86ab0e6"
+},
+"mt_note": {
+"v": "Tafsiri ya mashine. Kiingereza ndiyo lugha asilia. Je, unahitaji mkalimani wa mazungumzo? Piga 131 450 (bila malipo, saa 24).",
+"h": "4fdc391ef0"
+},
+"quick_exit": {
+"v": "Quick exit",
+"h": "c4987c32c6"
+},
+"listen": {
+"v": "Sikiliza",
+"h": "c518fb0674"
+},
+"stop_listen": {
+"v": "Simamisha",
+"h": "9e253470c8"
+},
+"back": {
+"v": "Rudi nyuma",
+"h": "b52b36b726"
+},
+"start_again": {
+"v": "Anza upya",
+"h": "b6fffc5ab7"
+},
+"next": {
+"v": "Inayofuata",
+"h": "bc981983e7"
+},
+"step_of": {
+"v": "Hatua {n} ya {total}",
+"h": "78cee4b898"
+},
+"q_urgent": {
+"v": "Je, ni dharura?",
+"h": "4115d36571"
+},
+"urgent_danger": {
+"v": "Kuna mtu yuko hatarini sasa hivi",
+"h": "7138ab2a83"
+},
+"urgent_court": {
+"v": "Nina kesi mahakamani baada ya siku 7 au chini ya hapo",
+"h": "36a071ed5d"
+},
+"urgent_evict": {
+"v": "Nimepokea barua ya kuondoka nyumbani kwangu",
+"h": "645976c374"
+},
+"urgent_arrest": {
+"v": "Nimeshikiliwa na polisi, au mtu ninayemjua ameshikiliwa",
+"h": "6ad069bd6f"
+},
+"urgent_none": {
+"v": "Hakuna dharura. Tafuta msaada.",
+"h": "bb70c4ae69"
+},
+"urgent_danger_title": {
+"v": "Piga simu sasa",
+"h": "3c225c963e"
+},
+"call_000": {
+"v": "Piga 000 (polisi, ambulansi)",
+"h": "3458c32bc0"
+},
+"call_safe_steps": {
+"v": "Piga Safe Steps 1800 015 188",
+"h": "7832745349"
+},
+"safe_steps_hours": {
+"v": "Safe Steps iko wazi saa 24, kila siku.",
+"h": "ba61630999"
+},
+"urgent_court_title": {
+"v": "Piga Legal Help sasa",
+"h": "8b81b0ca90"
+},
+"urgent_court_body": {
+"v": "Kesi iko karibu. Piga simu mapema. Mawakili wa zamu wa bure husaidia katika mahakama nyingi. VLA inasema ni vyema kupiga simu kabla ya kwenda mahakamani.",
+"h": "26af93e551"
+},
+"urgent_court_hint": {
+"v": "Kwa mashtaka ya jinai, Help Before Court inahitaji siku 14 au zaidi. Ikiwa ni chini ya hapo, omba wakili wa zamu mahakamani.",
+"h": "ec04fe49d8"
+},
+"urgent_evict_title": {
+"v": "Pata ushauri sasa",
+"h": "3352578a79"
+},
+"urgent_evict_body": {
+"v": "Piga Legal Help. Namba hizi za ushauri kwa wapangaji zimeorodheshwa na Fitzroy Legal Service:",
+"h": "ba5da2aa88"
+},
+"tenants_private": {
+"v": "Kupanga nyumba binafsi: (03) 9416 2577",
+"h": "3a6f08bf7d"
+},
+"tenants_social": {
+"v": "Nyumba ya serikali au nyumba ya kupanga vyumba: 1800 068 860",
+"h": "7c8f6f935b"
+},
+"urgent_arrest_title": {
+"v": "Piga Legal Help",
+"h": "94b49075d6"
+},
+"urgent_arrest_body": {
+"v": "Piga Legal Help. Mwanafamilia au mfanyakazi anaweza kukupigia simu. Legal Help iko wazi kuanzia saa 2 asubuhi hadi saa 12 jioni siku za kazi.",
+"h": "00e31b03ab"
+},
+"urgent_after_hours": {
+"v": "Legal Help imefungwa sasa. Piga simu wakati mwingine itakapofunguliwa. Ikiwa mtu yuko hatarini, piga 000.",
+"h": "8def2bcfde"
+},
+"urgent_continue": {
+"v": "Nataka pia kupata msaada wa karibu",
+"h": "1a14a1b5e5"
+},
+"q_problem": {
+"v": "Tatizo ni nini?",
+"h": "2fa1330812"
+},
+"q_problem_hint": {
+"v": "Chagua linalokaribiana zaidi. Huna uhakika? Chagua la mwisho.",
+"h": "0f888dac1d"
+},
+"cat_family": {
+"v": "Familia, watoto au vurugu za kifamilia",
+"h": "6056505b55"
+},
+"cat_crime": {
+"v": "Polisi, mashtaka, faini au mahakama",
+"h": "fd9421a0ca"
+},
+"cat_housing": {
+"v": "Kupanga nyumba au mwenye nyumba",
+"h": "992130fc53"
+},
+"cat_work": {
+"v": "Kazi au bosi",
+"h": "fe00aeea1b"
+},
+"cat_money": {
+"v": "Pesa, deni au bili",
+"h": "e04161bb55"
+},
+"cat_gov": {
+"v": "Centrelink au uamuzi wa serikali",
+"h": "f9a9a941a9"
+},
+"cat_migration": {
+"v": "Visa au uhamiaji",
+"h": "2b9bb4bffe"
+},
+"cat_injury": {
+"v": "Jeraha au ajali ya gari",
+"h": "69c86e4aa9"
+},
+"cat_older": {
+"v": "Mtu mzee anaumizwa au kusukumwa",
+"h": "138c1b28de"
+},
+"cat_wills": {
+"v": "Wosia au mtu aliyefariki",
+"h": "7496123534"
+},
+"cat_unsure": {
+"v": "Sina uhakika",
+"h": "9832ca3ad6"
+},
+"q_place": {
+"v": "Uko wapi?",
+"h": "a24ed6fd36"
+},
+"q_place_hint": {
+"v": "Andika msimbo wa posta (kama 3000) au mtaa. Tunautumia kwenye ukurasa huu pekee.",
+"h": "41e648c255"
+},
+"place_placeholder": {
+"v": "Msimbo wa posta au mtaa",
+"h": "913285c767"
+},
+"place_use": {
+"v": "Tafuta msaada karibu na hapa",
+"h": "d2e33a041d"
+},
+"use_location": {
+"v": "Tumia eneo langu",
+"h": "0132375d9a"
+},
+"loc_finding": {
+"v": "Tunakutafuta...",
+"h": "3d816d6c24"
+},
+"loc_denied": {
+"v": "Hatukuweza kupata eneo lako. Andika msimbo wa posta badala yake.",
+"h": "5e4f88ed93"
+},
+"loc_inaccurate": {
+"v": "Eneo la simu yako si sahihi kabisa (kama mita {m} mbali). Tafadhali andika msimbo wako wa posta.",
+"h": "ed2936250d"
+},
+"loc_outside": {
+"v": "Eneo lako liko nje ya Victoria. Andika msimbo wa posta wa Victoria, au chagua “Skip”.",
+"h": "67095f0fd5"
+},
+"loc_found": {
+"v": "Eneo limepatikana. Ni sahihi kwa takriban mita {m}.",
+"h": "f960f177a7"
+},
+"loc_privacy": {
+"v": "Eneo lako linabaki kwenye ukurasa huu. Halitumwi kamwe.",
+"h": "a63982a9ac"
+},
+"place_skip": {
+"v": "Skip. Onyesha msaada wa simu pekee.",
+"h": "832dc45255"
+},
+"place_invalid": {
+"v": "Hatukuweza kupata hilo huko Victoria. Jaribu msimbo wa posta wa Victoria kama 3000.",
+"h": "fa0378bf59"
+},
+"place_not_vic": {
+"v": "Msimbo huo wa posta hauko Victoria. Chombo hiki ni kwa ajili ya Victoria pekee.",
+"h": "5df8f7ad04"
+},
+"place_using": {
+"v": "Tunatumia {place}",
+"h": "4145862203"
+},
+"place_pick_suburb": {
+"v": "Msimbo huu wa posta unahusu zaidi ya mtaa mmoja. Chagua wako kwa umbali bora zaidi:",
+"h": "250082f685"
+},
+"place_pick_none": {
+"v": "Mtaa wangu hauko hapa",
+"h": "c30f6660c7"
+},
+"place_area_note": {
+"v": "Umbali ni kutoka katikati ya {place}. Unaweza kuwa na tofauti ya hadi {km} km.",
+"h": "292a442b60"
+},
+"q_fit": {
+"v": "Je, lolote kati ya haya linakuhusu? (hiari)",
+"h": "e64af7e35f"
+},
+"fit_under25": {
+"v": "Nina umri chini ya 25",
+"h": "861308ce56"
+},
+"fit_aboriginal": {
+"v": "Mimi ni Maborigine au Mkaazi wa Visiwa vya Torres Strait",
+"h": "b56e6a21f3"
+},
+"fit_aboriginal_women": {
+"v": "Mimi ni mwanamke Maborigine",
+"h": "a796cfb27c"
+},
+"fit_women_nb": {
+"v": "Mimi ni mwanamke au mtu asiye na jinsia mahususi",
+"h": "2ca5fa07c4"
+},
+"fit_60plus": {
+"v": "Nina umri wa miaka 60 au zaidi",
+"h": "ea47f95504"
+},
+"fit_interpreter": {
+"v": "Nahitaji mkalimani",
+"h": "ffb5bd4ac6"
+},
+"fit_can_pay": {
+"v": "Ninaweza kumlipa wakili",
+"h": "b0d1aa0222"
+},
+"results_title": {
+"v": "Hatua yako inayofuata bora",
+"h": "651eae36ca"
+},
+"call_now": {
+"v": "Piga simu sasa",
+"h": "3c225c963e"
+},
+"call": {
+"v": "Piga simu {number}",
+"h": "bff99b719a"
+},
+"open_now": {
+"v": "Iko wazi sasa",
+"h": "d7a05e657a"
+},
+"closed_now": {
+"v": "Imefungwa sasa",
+"h": "7f36689559"
+},
+"opens_next": {
+"v": "Inafunguliwa {when}",
+"h": "82b6b7d3ab"
+},
+"hours_may_vary": {
+"v": "Siku za mapumziko ya umma zinaweza kuwa tofauti.",
+"h": "26651cdf47"
+},
+"hours_unknown": {
+"v": "Saa hazijaandikwa. Piga simu ili kuuliza.",
+"h": "4745c79ece"
+},
+"hours_label": {
+"v": "Saa za kazi",
+"h": "9e25a34e63"
+},
+"free": {
+"v": "Bure",
+"h": "75f527181b"
+},
+"why_title": {
+"v": "Kwa nini hii",
+"h": "96d79c3d34"
+},
+"why_problem": {
+"v": "Inasaidia na: {problem}",
+"h": "80858d7fa7"
+},
+"why_maybe": {
+"v": "Inaweza kusaidia na: {problem}. Piga simu ili kuuliza.",
+"h": "d414dc6bb0"
+},
+"why_general": {
+"v": "Msaada wa kisheria wa jumla. Wanaweza kukuonyesha mahali sahihi.",
+"h": "cccc413a54"
+},
+"why_distance": {
+"v": "Takriban {km} km kutoka {place} (mstari ulionyooka)",
+"h": "c561d78d7d"
+},
+"why_statewide": {
+"v": "Huduma ya simu kwa Victoria yote",
+"h": "00f4c29eb5"
+},
+"why_audience": {
+"v": "Inakufaa: {who}",
+"h": "39540cfdae"
+},
+"why_catchment": {
+"v": "Inafaa eneo lako: {lga}",
+"h": "172e064ba7"
+},
+"who_title": {
+"v": "Nani anaweza kuitumia",
+"h": "127d997818"
+},
+"e_vla": {
+"v": "Mtu yeyote anaweza kupiga simu kwa habari za kisheria za bure. Ushauri wa bure ni kwa watu wanaouhitaji zaidi.",
+"h": "4f75f0c0bc"
+},
+"e_free_cant_afford": {
+"v": "Bure kwa watu ambao hawawezi kulipia wakili.",
+"h": "4b384ac591"
+},
+"e_free_disadvantage": {
+"v": "Bure kwa watu wanaokabiliwa na matatizo ya pesa au vikwazo vingine.",
+"h": "12e5d2a2bb"
+},
+"e_lga": {
+"v": "Lazima uishi, ufanye kazi au usome katika: {v}.",
+"h": "c4b290493a"
+},
+"e_lga_prefer": {
+"v": "Iko wazi kwa wote. Wanaomba watu kutoka maeneo haya waje kwanza: {v}.",
+"h": "286f8e8670"
+},
+"e_region": {
+"v": "Kwa watu katika: {v}.",
+"h": "b4a7fdc59c"
+},
+"e_priority": {
+"v": "Wanasaidia watu wenye vikwazo vingi kwanza. Hawawezi kusaidia kila mtu.",
+"h": "3ac4dc68a5"
+},
+"e_priority_low_income": {
+"v": "Wanasaidia watu wenye kipato cha chini kwanza.",
+"h": "81cdc0e002"
+},
+"e_referral_only": {
+"v": "Hakuna kuingia bila miadi au kupiga simu moja kwa moja. Mfanyakazi wa msaada au Legal Help hutuma maelezo yako.",
+"h": "5bd820e278"
+},
+"e_under25": {
+"v": "Kwa watu walio chini ya miaka 25.",
+"h": "8e6878bbe6"
+},
+"e_aboriginal": {
+"v": "Kwa watu wa Aboriginal na Torres Strait Islander.",
+"h": "0cce0db4f0"
+},
+"e_aboriginal_women": {
+"v": "Kwa wanawake wa Aboriginal, watoto wao, na watu wa jinsia tofauti.",
+"h": "e0da1822a1"
+},
+"e_women_nb": {
+"v": "Kwa wanawake na watu wasio wa jinsia mbili.",
+"h": "173d4226ce"
+},
+"e_60plus": {
+"v": "Kwa watu wenye miaka 60 au zaidi (45 au zaidi ikiwa ni Aboriginal au Torres Strait Islander). Ni kuhusu unyanyasaji wa wazee.",
+"h": "33538a6df8"
+},
+"e_means_test": {
+"v": "Wanachunguza pesa zako na kesi yako kwanza.",
+"h": "18ad3f5c6d"
+},
+"e_refugee": {
+"v": "Kwa mambo ya visa, wakimbizi na hifadhi.",
+"h": "fc5f2601b6"
+},
+"e_workers": {
+"v": "Kwa wafanyakazi katika Victoria, Queensland na Tasmania.",
+"h": "24806cb318"
+},
+"e_vic_resident": {
+"v": "Kwa watu wanaoishi Victoria. Matatizo ya Centrelink na malipo ya familia.",
+"h": "da7c70154e"
+},
+"e_apply_online": {
+"v": "Unaomba mtandaoni. Wanachunguza kama unastahili.",
+"h": "9fbb53d3cb"
+},
+"cost_title": {
+"v": "Gharama",
+"h": "64ae43e8fe"
+},
+"cost_free": {
+"v": "Bure",
+"h": "75f527181b"
+},
+"cost_means": {
+"v": "Ushauri wa bure. Ili kupata wakili kwa kesi yako yote, lazima upite mtihani.",
+"h": "3f43315a2c"
+},
+"how_title": {
+"v": "Jinsi ya kupata msaada",
+"h": "6900061211"
+},
+"a_call": {
+"v": "Wapigie simu.",
+"h": "c986607ca6"
+},
+"a_vla_office": {
+"v": "Piga simu Legal Help ili kuweka miadi. Ofisi za VLA hufanya kazi kwa miadi.",
+"h": "99b9243881"
+},
+"a_form": {
+"v": "Jaza fomu yao ya mtandaoni.",
+"h": "583bd14df6"
+},
+"a_form_or_call": {
+"v": "Tumia fomu yao ya mtandaoni au piga simu.",
+"h": "8b163b6a8a"
+},
+"a_referral_vla": {
+"v": "Piga simu Victoria Legal Aid. Ikiwa unastahili, VLA hutuma maelezo yako kwao.",
+"h": "66a128f855"
+},
+"a_call_or_form": {
+"v": "Piga simu au tumia fomu ya mtandaoni.",
+"h": "21eb5290b2"
+},
+"open_form": {
+"v": "Fungua fomu",
+"h": "5ec377a120"
+},
+"expect_title": {
+"v": "Nini kinatokea baadaye",
+"h": "51ecc5b21f"
+},
+"expect_default": {
+"v": "Wanauliza nini kilitokea, na nani mtu mwingine. Kisha wanasema kama wanaweza kusaidia, au kukutuma kwa mtu mwingine.",
+"h": "5e301aa686"
+},
+"x_conflict": {
+"v": "Wanauliza jina la mtu mwingine au kampuni. Hii ni ili kuhakikisha hakuna mgongano.",
+"h": "edb19beed1"
+},
+"x_best_call_early": {
+"v": "Laini ina shughuli nyingi. Piga simu mapema asubuhi.",
+"h": "d87c5490a3"
+},
+"x_appt_office": {
+"v": "Ikiwa unastahili, wanakuwekea muda ofisini.",
+"h": "180bf385b0"
+},
+"x_appt_only": {
+"v": "Ushauri ni kwa miadi tu.",
+"h": "c0f33b6574"
+},
+"x_45min": {
+"v": "Unapata miadi moja ya dakika 45.",
+"h": "9e7ecc6b9c"
+},
+"x_phone_video_person": {
+"v": "Unaweza kuchagua simu, video au ana kwa ana.",
+"h": "5a11c762e0"
+},
+"x_book_two_weeks": {
+"v": "Miadi huwekwa takriban wiki 2 mapema.",
+"h": "57f93f334f"
+},
+"x_phone_or_person": {
+"v": "Simu au ana kwa ana.",
+"h": "34c882ba4b"
+},
+"x_wait": {
+"v": "Muda wa kusubiri kwenye ukurasa wao: {v}.",
+"h": "ce8d30d525"
+},
+"x_reply_2days": {
+"v": "Wanajibu ndani ya takriban siku 2.",
+"h": "1e04762061"
+},
+"x_face_or_phone": {
+"v": "Ana kwa ana au simu.",
+"h": "db333cf01d"
+},
+"x_vcat_help": {
+"v": "Wanaweza kusaidia na VCAT (baraza la kodi ya nyumba).",
+"h": "82a2090cd4"
+},
+"x_aboriginality": {
+"v": "Mara ya kwanza, unatoa uthibitisho kuwa wewe ni Aboriginal au Torres Strait Islander.",
+"h": "db8e4c38c7"
+},
+"x_info_not_advice": {
+"v": "Wanatoa habari za kisheria, si ushauri wa kisheria. Wanaweza kukuelekeza kwingine.",
+"h": "55c08c5654"
+},
+"x_no_advice_first_call": {
+"v": "Katika simu ya kwanza wanauliza maswali. Hawatoi ushauri wakati huo.",
+"h": "b59692d512"
+},
+"x_referral_first": {
+"v": "Uliza mfanyakazi wa msaada, au piga simu VLA 1300 792 387.",
+"h": "794393007d"
+},
+"x_apply_online": {
+"v": "Omba kwenye tovuti yao.",
+"h": "576b5ca704"
+},
+"w_up_to": {
+"v": "hadi {v}",
+"h": "c518546113"
+}
+}
