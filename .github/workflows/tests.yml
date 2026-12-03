@@ -2,7 +2,7 @@ name: tests
 on:
   push:
     branches: [main]
-  pull_request: {}
+  pull_request:
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -12,7 +12,9 @@ jobs:
         with:
           node-version: "22"
       - run: npm install --no-save jsdom@25
-      - name: Unit/UI tests (jsdom)
-        run: JSDOM_DIR=$PWD node --test test/navigator.test.mjs
-      - name: Browser tests (headless Chrome: privacy network check, PWA install/offline, 360px)
+      - name: Unit and scenario tests (jsdom)
+        run: JSDOM_DIR=$PWD node --test test/navigator.test.mjs test/scenarios.test.mjs
+      - name: Worker unit tests
+        run: node --test worker/test/rules.test.mjs
+      - name: Browser tests (privacy, PWA, 360px)
         run: node --test --test-timeout=60000 test/browser.test.mjs
