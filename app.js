@@ -68,6 +68,7 @@
     var note = $("mt-note");
     if (m.machineTranslated) { note.textContent = t("mt_note"); note.hidden = false; } else { note.hidden = true; }
     $("update-reload").textContent = t("update_reload");
+    if (!$("update-banner").hidden) $("update-text").textContent = t("update_ready");
     renderUrgentChoices(); renderProblemTiles(); renderSteps(); renderFooter(); updateInstallUi();
     if (state.urgent) showUrgent(state.urgent);
     if (state.step === "results" && !silent) renderResults();
@@ -659,7 +660,7 @@
   }
   function expectBlock(s) {
     var L = [];
-    (s.expect || []).forEach(function (c) { if (c === "x_wait" || (c === "x_book_two_weeks" && s.wait)) return; L.push(t(c)); });
+    (s.expect || []).forEach(function (c) { if (c === "x_wait" || ((c === "x_book_two_weeks" || c === "x_reply_2days") && s.wait)) return; L.push(t(c)); });
     if (s.wait) L.push(waitText(s.wait));
     if (s.bestTimes) L.push(t("bt_new_appts_dated", { v: s.bestTimes.map(function (b) { return dayName(b.d) + " " + timeText(b.t); }).join(", "), date: dateLabel(s.verifiedOn) }));
     if (s.dutyNote) L.push(t(s.dutyNote));
@@ -829,7 +830,7 @@
     }
     if (shown.length && R.far) h += '<p class="warn">' + esc(t("far_note")) + "</p>";
     // always-visible VLA phone fallback
-    if (!synthetic) h += '<section class="card"><h2>' + esc(t("fallback_title")) + "</h2><p>" + esc(t("fallback_body")) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { label: t("call_now") }) + '<p class="small muted">' + esc(t("urgent_after_hours")) + " " + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p></section>";
+    if (!synthetic) h += '<section class="card"><h2>' + esc(t("fallback_title")) + "</h2><p>" + esc(t("fallback_body")) + "</p>" + telBtn(VLA_PHONE.number, VLA_PHONE.tel, { label: t("call_now") }) + '<p class="small muted">' + (openStatus([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]).open ? "" : esc(t("urgent_after_hours")) + " ") + statusChip([{ d: [1, 2, 3, 4, 5], o: "08:00", c: "18:00" }]) + "</p></section>";
     if (priv) h += privateBlock(true); // free services (and the free Legal Help phone line) first, paid information after them
     h += "</section>";
     var more = R.maybe.concat(R.referral);
@@ -1051,13 +1052,13 @@
   }
   function renderAllList() {
     var list = allMatches();
-    $("all-count").textContent = t("all_count", { n: nf(list.length) });
     var seen = {}, out = [];
     list.forEach(function (s) {
       var k = s.phones && s.phones[0] && s.phones[0].tel;
       if (k && !s.statewide && s.org && seen[k + "|" + s.org]) { seen[k + "|" + s.org].others.push(s); return; }
       var row = { s: s, others: [] }; if (k && !s.statewide && s.org) seen[k + "|" + s.org] = row; out.push(row);
     });
+    $("all-count").textContent = t("all_count", { n: nf(out.length) });
     $("all-list").innerHTML = out.length ? out.map(function (row) {
       var s = row.s, ph = s.phones && s.phones[0];
       return '<article class="service" data-id="' + esc(s.id) + '"><h3>' + esc(s.name) + '</h3><p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 <bdi>" + esc([s.address, s.suburb, s.postcode].filter(Boolean).join(", ")) + "</bdi>") + " " + statusChip(s.hours) + "</p>"
@@ -1082,7 +1083,33 @@
     b.setAttribute("aria-pressed", on ? "true" : "false");
     var m = $("listen-msg"); if (m) { if (on) { m.textContent = t("listen_playing"); m.hidden = false; } else if (!m.getAttribute("data-err")) m.hidden = true; }
   }
-  function stopSpeech() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} state.speaking = false; setListenUi(false); }
+  function stopSpeech() { state.speaking = false; setListenUi(false); try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} }
+  function speakChunks(chunks, idx) {
+    if (!state.speaking) return;
+    if (idx >= chunks.length) { state.speaking = false; setListenUi(false); return; }
+    var u = new window.SpeechSynthesisUtterance(chunks[idx]);
+    u.lang = SPEECH[state.lang] || "en-AU";
+    u.onend = function () { speakChunks(chunks, idx + 1); };
+    u.onerror = function () {
+      if (!state.speaking) return;
+      state.speaking = false; setListenUi(false);
+      var m = $("listen-msg");
+      if (m) { m.textContent = t("listen_unsupported"); m.setAttribute("data-err", "1"); m.hidden = false; }
+    };
+    window.speechSynthesis.speak(u);
+  }
+  function startSpeaking(text) {
+    var parts = text.split(/([.!?\u3002\uff01\uff1f]\s+)/), chunks = [], cur = "";
+    parts.forEach(function (p) {
+      if (!p) return;
+      if (cur && (cur + p).length > 200) { chunks.push(cur.trim()); cur = p; }
+      else cur += p;
+    });
+    if (cur.trim()) chunks.push(cur.trim());
+    if (!chunks.length) return;
+    state.speaking = true; setListenUi(true);
+    speakChunks(chunks, 0);
+  }
   function toggleSpeech() {
     var m = $("listen-msg");
     if (!(window.speechSynthesis && window.SpeechSynthesisUtterance)) { if (m) { m.textContent = t("listen_unsupported"); m.setAttribute("data-err", "1"); m.hidden = false; } return; }
@@ -1090,11 +1117,24 @@
     var src = $("results-top"); if (!src) return;
     var first = src.querySelector(".service") || src;
     var text = (first.innerText || first.textContent || "").replace(/\s+/g, " ").trim();
-    var u = new window.SpeechSynthesisUtterance(text);
-    u.lang = SPEECH[state.lang] || "en-AU";
-    u.onend = u.onerror = function () { state.speaking = false; setListenUi(false); };
-    state.speaking = true; setListenUi(true);
-    window.speechSynthesis.speak(u);
+    if (!text) return;
+    try { window.speechSynthesis.cancel(); } catch (e) {}
+    try { if (window.speechSynthesis.paused) window.speechSynthesis.resume(); } catch (e) {}
+    var synth = window.speechSynthesis;
+    if (typeof synth.getVoices === "function" && synth.getVoices().length === 0) {
+      var done = false;
+      var timer = setTimeout(function () {
+        if (done) return; done = true;
+        if (m) { m.textContent = t("listen_unsupported"); m.setAttribute("data-err", "1"); m.hidden = false; }
+      }, 3000);
+      synth.addEventListener("voiceschanged", function onVoices() {
+        try { synth.removeEventListener("voiceschanged", onVoices); } catch (e) {}
+        if (done) return; done = true; clearTimeout(timer);
+        startSpeaking(text);
+      });
+      return;
+    }
+    startSpeaking(text);
   }
 
   /* ---------- install (PWA) ---------- */
@@ -1149,8 +1189,8 @@
   }
 
   /* ---------- init ---------- */
-  // Quick exit: open exactly ONE new tab on a neutral site (window.open only; the original tab's history is not touched).
-  // Then clear what is on screen in the original tab. If the browser blocks the new tab, leave in this tab instead.
+  // Quick exit: open exactly ONE new tab on a neutral site (window.open only; the original tab is left exactly as it is, so the user can come back to where they were).
+  // If the browser blocks the new tab, leave in this tab instead.
   var QUICK_EXIT_URL = "https://www.bom.gov.au/";
   function quickExit() {
     var now = Date.now();
@@ -1158,7 +1198,6 @@
     state._qe = now;
     var w = null;
     try { w = window.open(QUICK_EXIT_URL, "_blank"); if (w) { try { w.opener = null; } catch (e2) {} } } catch (e) { w = null; } // (the noopener feature would make open() return null even on success)
-    try { restart(); } catch (e) {}
     if (!w) { try { window.location.replace(QUICK_EXIT_URL); } catch (e) {} }
   }
   function init() {
