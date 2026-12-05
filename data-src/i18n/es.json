@@ -744,12 +744,12 @@
 "h": "a24ed6fd36"
 },
 "q_place_hint": {
-"v": "Escribe un código postal (como 3000) o un suburbio. Solo lo usamos en esta página.",
-"h": "41e648c255"
+"v": "Escribe un código postal (como 3000), un barrio, una estación, un lugar o una dirección. Solo lo usamos en esta página.",
+"h": "f75139b0a1"
 },
 "place_placeholder": {
-"v": "Código postal o suburbio",
-"h": "913285c767"
+"v": "Código postal, barrio, estación o dirección",
+"h": "7a29a56abe"
 },
 "place_use": {
 "v": "Encontrar ayuda cerca de aquí",
@@ -788,8 +788,8 @@
 "h": "832dc45255"
 },
 "place_invalid": {
-"v": "No pudimos encontrar eso en Victoria. Prueba con un código postal de Victoria como 3000.",
-"h": "fa0378bf59"
+"v": "No encontramos “{q}”. Elige una sugerencia o añade un barrio o código postal de Victoria.",
+"h": "37b7cb6b64"
 },
 "place_not_vic": {
 "v": "Ese código postal no está en Victoria. Esta herramienta es solo para Victoria.",
@@ -1450,5 +1450,25 @@
 "h_westjustice_phone": {
 "v": "Llame a la oficina de 9:30am a 1:00pm y de 2:00pm a 4:30pm los días de semana.",
 "h": "16e157672f"
+},
+"loc_approximate": {
+"v": "El dispositivo dio una ubicación aproximada (±{km} km). Confirma o escribe el barrio/código postal.",
+"h": "4892492031"
+},
+"loc_approximate_unknown": {
+"v": "El dispositivo dio una ubicación aproximada. Confirma o escribe el barrio/código postal.",
+"h": "4b4aab6b6b"
+},
+"place_try_english": {
+"v": "No encontramos “{q}”. Prueba un código postal (como 3000) o el nombre en inglés, o elige abajo.",
+"h": "56504c340e"
+},
+"place_did_you_mean": {
+"v": "Usamos {place}.",
+"h": "6656e873a6"
+},
+"open_gmaps": {
+"v": "Cómo llegar en Google Maps",
+"h": "34538587d8"
 }
 }

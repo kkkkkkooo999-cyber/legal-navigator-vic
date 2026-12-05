@@ -172,13 +172,53 @@
   }
 
   /* ---------- place ---------- */
-  function norm(s) { return String(s || "").toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); }
-  var byPostcode = {}, bySuburb = {};
+  function norm(s) { return String(s || "").toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9\u00c0-\u024f\u0370-\ud7ff ]+/g, " ").replace(/\s+/g, " ").trim(); }
+  var STREET_TYPE = /^(street|st|rd|road|ave|avenue|crt|court|ct|dr|drive|pl|place|cres|crescent|hwy|highway|blvd|boulevard|ln|lane|tce|terrace|pde|parade|cct|circuit|way|close|cl|gdn|gdns|gardens|rise|walk|track|sq|square|mall|arcade|grove|gr|crest|loop|mews|row|run|vista|esplanade|esp|promenade|bypass|freeway|fwy|alley|aly|circuit)$/;
+  var UNIT_WORD = /^(unit|apt|apartment|flat|shop|suite|level|lvl|floor|u)$/;
+  var STATE_WORD = /^(vic|victoria|nsw|qld|sa|wa|tas|nt|act|australia|aust|au)$/;
+  var LM = window.NAV_LANDMARKS || [];
+  var NA = window.NAV_NAME_ALIASES || [];
+  var byPostcode = {}, bySuburb = {}, suburbNameKeys = [];
+  var landmarkKeys = {};
+  function addSuburbKey(k, rows) {
+    k = norm(k); if (!k) return;
+    var list = bySuburb[k] = bySuburb[k] || [];
+    (rows || []).forEach(function (r) { if (list.indexOf(r) < 0) list.push(r); });
+  }
+  function suburbVariants(name) {
+    var n = norm(name), set = {};
+    function add(x) { x = norm(x); if (x) set[x] = 1; }
+    add(n);
+    add(n.replace(/\bmount\b/g, "mt")); add(n.replace(/\bmt\b/g, "mount"));
+    add(n.replace(/\bsaint\b/g, "st")); add(n.replace(/\bst\b/g, "saint"));
+    add(n.replace(/\bnorth\b/g, "nth")); add(n.replace(/\bnth\b/g, "north"));
+    add(n.replace(/\bsouth\b/g, "sth")); add(n.replace(/\bsth\b/g, "south"));
+    add(n.replace(/\bpoint\b/g, "pt")); add(n.replace(/\bpt\b/g, "point"));
+    var m = n.match(/^(north|south|east|west|nth|sth)\s+(.+)$/);
+    if (m) add(m[2] + " " + (m[1] === "nth" ? "north" : m[1] === "sth" ? "south" : m[1]));
+    m = n.match(/^(.+)\s+(north|south|east|west|nth|sth)$/);
+    if (m) add((m[2] === "nth" ? "north" : m[2] === "sth" ? "south" : m[2]) + " " + m[1]);
+    return Object.keys(set);
+  }
   PC.forEach(function (r) {
     (byPostcode[r[0]] = byPostcode[r[0]] || []).push(r);
-    var k = norm(r[1]); (bySuburb[k] = bySuburb[k] || []).push(r);
+    suburbVariants(r[1]).forEach(function (k) { addSuburbKey(k, [r]); });
   });
-  var suburbKeys = Object.keys(bySuburb).sort();
+  NA.forEach(function (row) {
+    var name = row[0], alts = row[1] || [], pcode = row[2];
+    var rows = (byPostcode[pcode] || []).filter(function (r) { return norm(r[1]) === norm(name); });
+    if (!rows.length) rows = [[pcode, name, row[3], row[4], 0, row[5]]];
+    alts.forEach(function (a) { addSuburbKey(a, rows); });
+  });
+  suburbNameKeys = Object.keys(bySuburb).sort(function (a, b) { return b.length - a.length || (a < b ? -1 : 1); });
+  function addLandmarkKey(k, row) {
+    k = norm(k); if (!k) return;
+    (landmarkKeys[k] = landmarkKeys[k] || []).push(row);
+  }
+  LM.forEach(function (row) {
+    addLandmarkKey(row[0], row);
+    (row[1] || []).forEach(function (a) { addLandmarkKey(a, row); });
+  });
   function hav(a, b, c, d) {
     var R = 6371, x = (c - a) * Math.PI / 180, y = (d - b) * Math.PI / 180;
     var h = Math.sin(x / 2) * Math.sin(x / 2) + Math.cos(a * Math.PI / 180) * Math.cos(c * Math.PI / 180) * Math.sin(y / 2) * Math.sin(y / 2);
@@ -191,28 +231,231 @@
     return { lat: la / d.length, lng: ln / d.length, rows: d };
   }
   function lgasOf(rows) { var o = {}; rows.forEach(function (r) { if (r[5]) o[r[5]] = 1; }); return Object.keys(o); }
-  function resolvePlace(text) {
-    var q = String(text || "").trim();
-    if (!q) return { error: "place_invalid" };
-    var m = q.match(/\b(\d{4})\b/);
-    if (/^\d{4}$/.test(q) || (m && !/[a-z]/i.test(q.replace(m[1], "")))) {
-      var pcode = m[1], rows = byPostcode[pcode];
-      if (!rows) return { error: pcode.charAt(0) === "3" || pcode.charAt(0) === "8" ? "place_invalid" : "place_not_vic" };
-      var c = centroid(rows), sub = c.rows.slice().sort(function (a, b) { return a[1] < b[1] ? -1 : 1; });
-      var spread = 0; sub.forEach(function (r) { spread = Math.max(spread, hav(c.lat, c.lng, r[2], r[3])); });
-      return { kind: "postcode", name: sub.length === 1 ? sub[0][1] : null, label: pcode + (sub.length === 1 ? " " + sub[0][1] : ""), postcode: pcode, lat: c.lat, lng: c.lng, lgas: lgasOf(c.rows), suburbs: sub.map(function (r) { return { name: r[1], lat: r[2], lng: r[3], lga: r[5], postcode: r[0] }; }), spreadKm: spread, exactSuburb: sub.length === 1 };
+  function lev(a, b) {
+    if (a === b) return 0;
+    if (!a || !b) return (a || b).length;
+    if (Math.abs(a.length - b.length) > 2) return 3;
+    var prev = [], j, i;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      var cur = [i];
+      for (j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+      }
+      prev = cur;
     }
-    var key = norm(q.replace(/\bvic(toria)?\b/i, "").replace(/\b\d{4}\b/, ""));
-    var hits = bySuburb[key];
-    if (!hits) {
-      var starts = suburbKeys.filter(function (k) { return k.indexOf(key) === 0; });
-      if (starts.length === 1) hits = bySuburb[starts[0]];
-    }
-    if (!hits) return { error: "place_invalid" };
+    return prev[b.length];
+  }
+  function isHouseNo(tok) { return /^\d+[a-z]?$/.test(tok) || /^\d+\/\d+[a-z]?$/.test(tok); }
+  function placeFromRows(hits, opts) {
+    opts = opts || {};
     var dh = hits.filter(function (r) { return r[4] === 0; }); if (dh.length) hits = dh;
-    if (m) { var pm = hits.filter(function (r) { return r[0] === m[1]; }); if (pm.length) hits = pm; }
+    if (opts.postcode) {
+      var pm = hits.filter(function (r) { return r[0] === opts.postcode; });
+      if (pm.length) hits = pm;
+    }
     var cc = centroid(hits);
-    return { kind: "suburb", name: hits.length === 1 ? hits[0][1] : null, label: hits[0][1] + (hits.length === 1 ? " " + hits[0][0] : ""), lat: cc.lat, lng: cc.lng, lgas: lgasOf(hits), postcode: hits[0][0], suburbs: [], exactSuburb: true, ambiguous: hits.length > 1 ? hits.map(function (r) { return { name: r[1], postcode: r[0], lat: r[2], lng: r[3], lga: r[5] }; }) : null };
+    var one = hits.length === 1;
+    return { kind: "suburb", name: one ? hits[0][1] : null, label: hits[0][1] + (one ? " " + hits[0][0] : ""), lat: cc.lat, lng: cc.lng, lgas: lgasOf(hits), postcode: hits[0][0], suburbs: [], exactSuburb: one, ambiguous: hits.length > 1 ? hits.map(function (r) { return { name: r[1], postcode: r[0], lat: r[2], lng: r[3], lga: r[5] }; }) : null };
+  }
+  function placeFromPostcode(pcode) {
+    var rows = byPostcode[pcode];
+    if (!rows) return { error: pcode.charAt(0) === "3" || pcode.charAt(0) === "8" ? "place_invalid" : "place_not_vic", query: pcode, suggestions: closestSuggestions(pcode, 5) };
+    var c = centroid(rows), sub = c.rows.slice().sort(function (a, b) { return a[1] < b[1] ? -1 : 1; });
+    var spread = 0; sub.forEach(function (r) { spread = Math.max(spread, hav(c.lat, c.lng, r[2], r[3])); });
+    return { kind: "postcode", name: sub.length === 1 ? sub[0][1] : null, label: pcode + (sub.length === 1 ? " " + sub[0][1] : ""), postcode: pcode, lat: c.lat, lng: c.lng, lgas: lgasOf(c.rows), suburbs: sub.map(function (r) { return { name: r[1], lat: r[2], lng: r[3], lga: r[5], postcode: r[0] }; }), spreadKm: spread, exactSuburb: sub.length === 1 };
+  }
+  function placeFromLandmark(row) {
+    return { kind: "landmark", name: row[4], label: row[0] + " · " + row[4] + " " + row[3], postcode: row[3], lat: row[5], lng: row[6], lgas: row[7] ? [row[7]] : [], suburbs: [], exactSuburb: true, landmark: row[0], landmarkKind: row[2] };
+  }
+  function asciiDigits(s) {
+    return String(s || "").replace(/[\uFF10-\uFF19\u0660-\u0669\u06F0-\u06F9]/g, function (c) {
+      var code = c.charCodeAt(0);
+      if (code >= 0xFF10 && code <= 0xFF19) return String(code - 0xFF10);
+      if (code >= 0x0660 && code <= 0x0669) return String(code - 0x0660);
+      if (code >= 0x06F0 && code <= 0x06F9) return String(code - 0x06F0);
+      return c;
+    });
+  }
+  function extractPostcode(text) {
+    var found = asciiDigits(text).match(/\b(\d{4})\b/g) || [], i, p;
+    for (i = found.length - 1; i >= 0; i--) { p = found[i]; if (byPostcode[p]) return p; }
+    if (found.length) return found[found.length - 1];
+    return null;
+  }
+  function restOfQuery(text, pcode) {
+    var s = asciiDigits(text).replace(/[’']/g, "").replace(/[.,;#/\\|()+]+/g, " ");
+    s = s.replace(/\b(vic|victoria|nsw|qld|sa|wa|tas|nt|act|australia|aust)\b/ig, " ");
+    if (pcode) s = s.replace(new RegExp("\\b" + pcode + "\\b", "g"), " ");
+    s = s.replace(/\b\d{4}\b/g, " ");
+    return norm(s);
+  }
+  function candidatePhrases(rest) {
+    var toks = rest.split(" ").filter(Boolean), out = [], seen = {}, i, n, p;
+    function add(p) { if (p && !seen[p]) { seen[p] = 1; out.push(p); } }
+    for (i = toks.length - 1; i >= 0; i--) { // suffixes first (suburb is usually last in an Australian address)
+      if (isHouseNo(toks[i]) || UNIT_WORD.test(toks[i]) || STATE_WORD.test(toks[i])) continue;
+      add(toks.slice(i).join(" "));
+    }
+    for (i = 0; i < toks.length; i++) {
+      if (isHouseNo(toks[i]) || UNIT_WORD.test(toks[i]) || STREET_TYPE.test(toks[i])) continue;
+      for (n = 1; n <= 5 && i + n <= toks.length; n++) {
+        p = toks.slice(i, i + n);
+        if (p.some(function (t) { return isHouseNo(t) || UNIT_WORD.test(t); })) continue;
+        if (p.length === 1 && STREET_TYPE.test(p[0])) continue;
+        add(p.join(" "));
+      }
+    }
+    return out.sort(function (a, b) { return b.length - a.length; });
+  }
+  function suggestionItem(r, why) {
+    return { text: r[1] + " " + r[0], value: r[1] + " " + r[0], name: r[1], postcode: r[0], why: why || "" };
+  }
+  function uniqueSuggestions(list, limit) {
+    var seen = {}, out = [];
+    list.forEach(function (s) {
+      var k = norm(s.value || s.text);
+      if (seen[k]) return;
+      seen[k] = 1; out.push(s);
+    });
+    return out.slice(0, limit || 5);
+  }
+  function closestSuggestions(q, limit) {
+    q = norm(q); if (!q) return [];
+    var scored = [], seen = {};
+    suburbNameKeys.forEach(function (k) {
+      if (k.length > 40) return;
+      var rows = bySuburb[k]; if (!rows || !rows[0]) return;
+      var r = rows[0], id = r[0] + "|" + r[1];
+      if (seen[id]) return;
+      var d;
+      if (k.indexOf(q) === 0 || q.indexOf(k) === 0) d = 0.2;
+      else if (k.indexOf(q) >= 0) d = 0.5;
+      else d = lev(q, k);
+      if (d > 2) return;
+      seen[id] = 1;
+      scored.push({ d: d, s: suggestionItem(r, "suburb") });
+    });
+    Object.keys(landmarkKeys).forEach(function (k) {
+      if (k.length < 3) return;
+      if (k.indexOf(q) !== 0 && q.indexOf(k) !== 0 && lev(q, k) > 2) return;
+      var row = landmarkKeys[k][0];
+      var d = (k.indexOf(q) === 0 || q.indexOf(k) === 0) ? 0.3 : lev(q, k);
+      scored.push({ d: d, s: { text: row[0] + " · " + row[4] + " " + row[3], value: row[4] + " " + row[3], name: row[4], postcode: row[3], why: "landmark" } });
+    });
+    scored.sort(function (a, b) { return a.d - b.d || (a.s.text < b.s.text ? -1 : 1); });
+    return uniqueSuggestions(scored.map(function (x) { return x.s; }), limit || 5);
+  }
+  var FALLBACK_SUGGESTIONS = [
+    { text: "Melbourne 3000", value: "Melbourne 3000", name: "Melbourne", postcode: "3000" },
+    { text: "Footscray 3011", value: "Footscray 3011", name: "Footscray", postcode: "3011" },
+    { text: "Maribyrnong 3032", value: "Maribyrnong 3032", name: "Maribyrnong", postcode: "3032" },
+    { text: "Dandenong 3175", value: "Dandenong 3175", name: "Dandenong", postcode: "3175" },
+    { text: "Geelong 3220", value: "Geelong 3220", name: "Geelong", postcode: "3220" }
+  ];
+  function miss(query, suggestions, key) {
+    var list = suggestions || [];
+    var nonLatin = /[^\u0000-\u00ff]/.test(query);
+    if (!list.length) list = FALLBACK_SUGGESTIONS;
+    return { error: key || (nonLatin ? "place_try_english" : "place_invalid"), query: query, suggestions: list };
+  }
+  function resolvePlace(text) {
+    var q = asciiDigits(String(text || "")).trim();
+    if (!q) return { error: "place_invalid", query: q, suggestions: [] };
+    var pcode = extractPostcode(q);
+    if (/^\d{4}$/.test(q)) {
+      var only = placeFromPostcode(q);
+      if (only.error) only.suggestions = only.suggestions || closestSuggestions(q, 5);
+      return only;
+    }
+    var rest = restOfQuery(q, pcode && byPostcode[pcode] ? pcode : null);
+    var phrases = rest ? candidatePhrases(rest) : [];
+    var hits = null, matched = null, i, p, rows;
+    for (i = 0; i < phrases.length; i++) {
+      p = phrases[i];
+      rows = bySuburb[p];
+      if (rows && rows.length) { hits = rows; matched = p; break; }
+    }
+    if (hits) {
+      var place = placeFromRows(hits, { postcode: pcode && byPostcode[pcode] ? pcode : null });
+      return place;
+    }
+    if (rest) {
+      for (i = 0; i < phrases.length; i++) {
+        p = phrases[i];
+        if (p.length < 3) continue;
+        rows = landmarkKeys[p];
+        if (rows && rows.length) return placeFromLandmark(rows[0]);
+      }
+    }
+    if (pcode && byPostcode[pcode] && (!rest || !phrases.length || phrases.every(function (ph) { return isHouseNo(ph) || STREET_TYPE.test(ph); }))) {
+      return placeFromPostcode(pcode);
+    }
+    if (pcode && byPostcode[pcode] && rest) {
+      // Address with a known postcode but an unmatched suburb word: still use the postcode, plus suggestions
+      // Prefer this only when the rest looks like a street address (has a house number or street type)
+      var looksAddr = /\b\d+[a-z]?\b/.test(q) || /\b(street|st|rd|road|ave|avenue|drive|dr|court|ct|place|pl)\b/i.test(q);
+      if (looksAddr) {
+        var pc = placeFromPostcode(pcode);
+        var subHint = closestSuggestions(rest, 5);
+        // If a unique typo of a suburb in this postcode, use it
+        var typo = typoSuburb(rest, pcode);
+        if (typo) return typo;
+        return pc;
+      }
+    }
+    var fuzzy = typoSuburb(rest || norm(q), pcode && byPostcode[pcode] ? pcode : null);
+    if (fuzzy) return fuzzy;
+    var lmFuzzy = typoLandmark(rest || norm(q));
+    if (lmFuzzy) return lmFuzzy;
+    if (pcode && byPostcode[pcode]) return placeFromPostcode(pcode);
+    return miss(q, closestSuggestions(rest || q, 5));
+  }
+  function typoSuburb(rest, pcode) {
+    if (!rest || rest.length < 4) return null;
+    var parts = [rest].concat(candidatePhrases(rest).filter(function (p) { return p.length >= 4 && p.split(" ").length <= 3; }));
+    var best = [], bd = 3, seen = {};
+    parts.forEach(function (p) {
+      suburbNameKeys.forEach(function (k) {
+        if (Math.abs(k.length - p.length) > 2) return;
+        if (k.split(" ").length !== p.split(" ").length && lev(k, p) > 1) return;
+        var d = lev(p, k); if (d < 1 || d > 2) return;
+        var rows = bySuburb[k]; if (!rows) return;
+        if (pcode) {
+          var pm = rows.filter(function (r) { return r[0] === pcode; });
+          if (pm.length) rows = pm;
+        }
+        var r = rows[0], id = r[0] + "|" + r[1];
+        if (seen[id]) return; seen[id] = 1;
+        if (d < bd) { bd = d; best = [{ d: d, rows: rows }]; }
+        else if (d === bd) best.push({ d: d, rows: rows });
+      });
+    });
+    if (!best.length) return null;
+    // Unique close typo (1, or 2 if the word is long) — accept; otherwise leave to suggestions
+    var uniq = [];
+    best.forEach(function (b) {
+      b.rows.forEach(function (r) {
+        var id = r[0] + "|" + r[1];
+        if (!uniq.some(function (x) { return x[0] === r[0] && x[1] === r[1]; })) uniq.push(r);
+      });
+    });
+    if (uniq.length === 1 && (bd === 1 || (bd === 2 && rest.length >= 6))) {
+      var out = placeFromRows(uniq, { postcode: pcode });
+      out.corrected = uniq[0][1];
+      return out;
+    }
+    return null;
+  }
+  function typoLandmark(rest) {
+    if (!rest || rest.length < 5) return null;
+    var best = null, bd = 3;
+    Object.keys(landmarkKeys).forEach(function (k) {
+      if (k.length < 5 || Math.abs(k.length - rest.length) > 2) return;
+      var d = lev(rest, k);
+      if (d >= 1 && d <= 2 && d < bd) { bd = d; best = landmarkKeys[k][0]; }
+    });
+    return best && (bd === 1 || rest.length >= 8) ? placeFromLandmark(best) : null;
   }
   function nearestRow(lat, lng) {
     var best = null, bd = 1e9;
@@ -220,12 +463,27 @@
     return { row: best, km: bd };
   }
   function suggestions(text) {
-    var q = norm(text); if (q.length < 2) return [];
+    var q = norm(asciiDigits(text)); if (q.length < 2) return [];
     var out = [];
     if (/^\d+$/.test(q)) {
       Object.keys(byPostcode).sort().forEach(function (p) { if (p.indexOf(q) === 0 && out.length < 8) out.push({ text: p + " " + byPostcode[p][0][1], value: p }); });
     } else {
-      suburbKeys.forEach(function (k) { if (k.indexOf(q) === 0 && out.length < 8) { var r = bySuburb[k][0]; out.push({ text: r[1] + " " + r[0], value: r[1] + " " + r[0] }); } });
+      suburbNameKeys.forEach(function (k) {
+        if (out.length >= 8) return;
+        if (k.indexOf(q) === 0) { var r = bySuburb[k][0]; out.push({ text: r[1] + " " + r[0], value: r[1] + " " + r[0] }); }
+      });
+      if (out.length < 8) {
+        Object.keys(landmarkKeys).some(function (k) {
+          if (k.indexOf(q) !== 0) return false;
+          var row = landmarkKeys[k][0];
+          out.push({ text: row[0] + " · " + row[4] + " " + row[3], value: row[4] + " " + row[3] });
+          return out.length >= 8;
+        });
+      }
+      if (out.length < 5 && q.length >= 4) {
+        closestSuggestions(q, 5).forEach(function (s) { if (out.length < 8) out.push(s); });
+        out = uniqueSuggestions(out, 8);
+      }
     }
     return out;
   }
@@ -427,6 +685,11 @@
       return '<a href="' + esc(mailtoReport(s.id, f[0])) + '">' + esc(t(f[1])) + "</a>";
     }).join("") + '<p class="small"><a href="' + esc(gh) + '" rel="noopener" target="_blank">' + esc(t("report_github")) + "</a></p></details>";
   }
+  function gmapsDir(s) {
+    // Free Maps URL scheme. Destination is the service address only — never the user's origin or device location.
+    var dest = [s.address, s.suburb, s.state, s.postcode].filter(Boolean).join(", ");
+    return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(dest);
+  }
   function serviceCard(r, opts) {
     opts = opts || {};
     var s = r.s;
@@ -455,6 +718,7 @@
     if (s.hours) h += "<h3>" + esc(t("hours_label")) + '</h3><p>' + esc(hoursText(s.hours)) + (s.hoursNote ? "<br><span class=\"small muted\">" + esc(t(s.hoursNote)) + "</span>" : "") + '<br><span class="small muted">' + esc(t("hours_may_vary")) + "</span></p>";
     else h += "<h3>" + esc(t("hours_label")) + "</h3><p>" + esc(t("hours_unknown")) + "</p>";
     if (!s.statewide || s.address) h += "<h3>" + esc(t("address")) + "</h3><p>" + esc([s.address, s.suburb, s.state, s.postcode].filter(Boolean).join(", ")) + ' <a href="https://www.openstreetmap.org/?mlat=' + s.lat + "&mlon=" + s.lng + '#map=16/' + s.lat + "/" + s.lng + '" rel="noopener" target="_blank">' + esc(t("open_maps")) + "</a></p>";
+    if (s.address) h += '<p><a class="btn secondary" href="' + esc(gmapsDir(s)) + '" rel="noopener" target="_blank"><span class="ico" aria-hidden="true">🗺️</span><span>' + esc(t("open_gmaps")) + "</span></a></p>";
     h += '<p><a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(t("website")) + "</a> · <a href=\"" + esc(s.scopeUrl || s.sourceUrl) + '" rel="noopener" target="_blank">' + esc(t("scope_page")) + "</a></p>";
     var checked = (state.status && state.status.checkedOn) || s.verifiedOn;
     h += '<p class="small muted">' + esc(t("last_verified", { date: dateLabel(s.verifiedOn) })) + (state.status && state.status.checkedOn ? " · " + esc(t("live_checked", { date: dateLabel(state.status.checkedOn) })) : "") + "</p>";
@@ -661,10 +925,24 @@
   function placeFromSuburb(s, base) {
     return { kind: "suburb", name: s.name, label: s.name + " " + (s.postcode || base.postcode), postcode: s.postcode || base.postcode, lat: s.lat, lng: s.lng, lgas: s.lga ? [s.lga] : (base.lgas || []), suburbs: base.suburbs && base.suburbs.length ? base.suburbs : (base.ambiguous || []), suburbChosen: true, exactSuburb: true };
   }
+  function showMissSuggestions(list) {
+    var ul = $("place-suggest");
+    if (!ul) return;
+    if (!list || !list.length) { ul.hidden = true; ul.innerHTML = ""; return; }
+    ul.innerHTML = list.map(function (x) { return '<li><button type="button" data-v="' + esc(x.value) + '">' + esc(x.text) + "</button></li>"; }).join("");
+    ul.hidden = false;
+    qsa("button", ul).forEach(function (b) { b.onclick = function () { $("place-input").value = b.getAttribute("data-v"); ul.hidden = true; submitPlace(); }; });
+  }
   function submitPlace() {
-    var res = resolvePlace($("place-input").value);
-    if (res.error) { setPlaceNote(res.error); return; }
-    setPlaceNote(null);
+    var typed = $("place-input").value;
+    var res = resolvePlace(typed);
+    if (res.error) {
+      setPlaceNote(res.error, { q: String(typed || "").trim() });
+      showMissSuggestions(res.suggestions);
+      return;
+    }
+    setPlaceNote(res.corrected ? "place_did_you_mean" : null, res.corrected ? { place: res.corrected } : null);
+    $("place-suggest").hidden = true; $("place-suggest").innerHTML = "";
     $("suburb-pick").hidden = true;
     if (res.ambiguous && res.ambiguous.length > 1) res.suburbs = res.ambiguous;
     if (res.kind === "postcode" && res.suburbs && res.suburbs.length > 1) {
@@ -785,6 +1063,7 @@
       return '<article class="service" data-id="' + esc(s.id) + '"><h3>' + esc(s.name) + '</h3><p class="small">' + (s.statewide ? "🌏 " + esc(t("statewide_badge")) : "📍 <bdi>" + esc([s.address, s.suburb, s.postcode].filter(Boolean).join(", ")) + "</bdi>") + " " + statusChip(s.hours) + "</p>"
         + (row.others.length ? '<p class="small others">' + esc(t("other_offices", { list: row.others.map(function (o) { return o.suburb; }).join(", ") })) + "</p>" : "")
         + (ph && !s.noDirectCall ? telBtn(ph.number, ph.tel, { label: t("call_word") }) : "")
+        + (s.address ? '<p><a class="btn secondary" href="' + esc(gmapsDir(s)) + '" rel="noopener" target="_blank"><span class="ico" aria-hidden="true">🗺️</span><span>' + esc(t("open_gmaps")) + "</span></a></p>" : "")
         + '<p class="small"><a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(t("website")) + '</a> · <a href="' + esc(s.scopeUrl || s.sourceUrl || s.url) + '" rel="noopener" target="_blank">' + esc(t("scope_page")) + "</a></p></article>";
     }).join("") : '<p class="warn">' + esc(t("all_none")) + "</p>";
   }
@@ -897,7 +1176,7 @@
       }).catch(function () {});
     }
     window.addEventListener("online", loadStatus);
-    window.__nav = { lgaOk: lgaOk, resolvePlace: resolvePlace, state: state, buildResults: buildResults, openStatus: openStatus, hoursText: hoursText, t: t, setLang: setLang, GEO_CONFIRM_ACC_M: GEO_CONFIRM_ACC_M };
+    window.__nav = { lgaOk: lgaOk, resolvePlace: resolvePlace, state: state, buildResults: buildResults, openStatus: openStatus, hoursText: hoursText, t: t, setLang: setLang, GEO_CONFIRM_ACC_M: GEO_CONFIRM_ACC_M, gmapsDir: gmapsDir, asciiDigits: asciiDigits };
   }
   init();
 })();

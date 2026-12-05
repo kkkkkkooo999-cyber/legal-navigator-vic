@@ -344,12 +344,12 @@
 "h": "a24ed6fd36"
 },
 "q_place_hint": {
-"v": "Nhập mã bưu chính (như 3000) hoặc tên vùng. Chúng tôi chỉ dùng trên trang này.",
-"h": "41e648c255"
+"v": "Nhập mã bưu điện (như 3000), ngoại ô, ga, địa danh hoặc địa chỉ đường. Chỉ dùng trên trang này.",
+"h": "f75139b0a1"
 },
 "place_placeholder": {
-"v": "Mã bưu chính hoặc tên vùng",
-"h": "913285c767"
+"v": "Mã bưu điện, ngoại ô, ga hoặc địa chỉ",
+"h": "7a29a56abe"
 },
 "place_use": {
 "v": "Tìm trợ giúp ở gần đây",
@@ -388,8 +388,8 @@
 "h": "832dc45255"
 },
 "place_invalid": {
-"v": "Không tìm thấy địa điểm đó ở Victoria. Hãy thử mã bưu chính Victoria như 3000.",
-"h": "fa0378bf59"
+"v": "Không khớp “{q}”. Chọn gợi ý bên dưới, hoặc thêm ngoại ô hay mã bưu điện ở Victoria.",
+"h": "37b7cb6b64"
 },
 "place_not_vic": {
 "v": "Mã bưu chính đó không thuộc Victoria. Công cụ này chỉ dành cho Victoria.",
@@ -1454,5 +1454,25 @@
 "private_after_free": {
 "v": "Đây là tùy chọn trả phí. Các dịch vụ miễn phí và đường dây điện thoại Legal Help miễn phí được liệt kê trước.",
 "h": "63cba78633"
+},
+"loc_approximate": {
+"v": "Thiết bị cho vị trí gần đúng (±{km} km). Hãy xác nhận, hoặc nhập ngoại ô/mã bưu điện.",
+"h": "4892492031"
+},
+"loc_approximate_unknown": {
+"v": "Thiết bị cho vị trí gần đúng. Hãy xác nhận, hoặc nhập ngoại ô/mã bưu điện.",
+"h": "4b4aab6b6b"
+},
+"place_try_english": {
+"v": "Không khớp “{q}”. Thử mã bưu điện (như 3000) hoặc tên ngoại ô bằng tiếng Anh, hoặc chọn bên dưới.",
+"h": "56504c340e"
+},
+"place_did_you_mean": {
+"v": "Đang dùng {place}.",
+"h": "6656e873a6"
+},
+"open_gmaps": {
+"v": "Chỉ đường trên Google Maps",
+"h": "34538587d8"
 }
 }

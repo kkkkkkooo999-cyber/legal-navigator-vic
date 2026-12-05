@@ -1,0 +1,2546 @@
+[
+ {
+  "name": "Yea",
+  "aliases": [
+   "イア",
+   "یی، ویکتوریا"
+  ],
+  "postcode": "3717",
+  "suburb": "Yea",
+  "lat": -37.2238,
+  "lng": 145.4179,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Yarrawonga",
+  "aliases": [
+   "Ярравонга"
+  ],
+  "postcode": "3730",
+  "suburb": "Yarrawonga",
+  "lat": -36.0152,
+  "lng": 146.0179,
+  "lga": "Moira"
+ },
+ {
+  "name": "Yarram",
+  "aliases": [
+   "Яррам"
+  ],
+  "postcode": "3971",
+  "suburb": "Yarram",
+  "lat": -38.5634,
+  "lng": 146.68,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Yarragon",
+  "aliases": [
+   "亞拉貢",
+   "ヤラゴン",
+   "Яррагон"
+  ],
+  "postcode": "3823",
+  "suburb": "Yarragon",
+  "lat": -38.2067,
+  "lng": 146.0643,
+  "lga": "Baw Baw"
+ },
+ {
+  "name": "Woodside",
+  "aliases": [
+   "Вудсайд"
+  ],
+  "postcode": "3874",
+  "suburb": "Woodside",
+  "lat": -38.5274,
+  "lng": 146.8766,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Woodend",
+  "aliases": [
+   "伍登",
+   "ウッドエンド",
+   "وودند، ویکتوریا",
+   "Ууденд"
+  ],
+  "postcode": "3442",
+  "suburb": "Woodend",
+  "lat": -37.3601,
+  "lng": 144.5303,
+  "lga": "Macedon Ranges"
+ },
+ {
+  "name": "Wonthaggi",
+  "aliases": [
+   "Уонтагги"
+  ],
+  "postcode": "3995",
+  "suburb": "Wonthaggi",
+  "lat": -38.6077,
+  "lng": 145.5941,
+  "lga": "Bass Coast"
+ },
+ {
+  "name": "Wodonga",
+  "aliases": [
+   "沃东加",
+   "禾東加",
+   "窝同搿",
+   "워동가",
+   "ウォドンガ",
+   "ವೊಡಂಗ",
+   "ওদোংগা",
+   "వోడోంగ",
+   "وودونجا",
+   "وودونغا",
+   "وودونگا",
+   "ووڈونگا",
+   "ویڈانگا",
+   "وێدانگا",
+   "वोडॉंगा",
+   "वोडोंगा"
+  ],
+  "postcode": "3689",
+  "suburb": "Wodonga",
+  "lat": -36.1218,
+  "lng": 146.8881,
+  "lga": "Wodonga"
+ },
+ {
+  "name": "Williamstown",
+  "aliases": [
+   "威廉斯頓",
+   "ولیمزٹاؤن، وکٹوریہ",
+   "Уильямстаун",
+   "Уилльямстаун"
+  ],
+  "postcode": "3016",
+  "suburb": "Williamstown",
+  "lat": -37.8601,
+  "lng": 144.8925,
+  "lga": "Hobsons Bay"
+ },
+ {
+  "name": "Whittlesea",
+  "aliases": [
+   "Уитлси"
+  ],
+  "postcode": "3757",
+  "suburb": "Whittlesea",
+  "lat": -37.5056,
+  "lng": 145.12,
+  "lga": "Whittlesea"
+ },
+ {
+  "name": "Werribee",
+  "aliases": [
+   "威勒比"
+  ],
+  "postcode": "3030",
+  "suburb": "Werribee",
+  "lat": -37.9007,
+  "lng": 144.6474,
+  "lga": "Wyndham"
+ },
+ {
+  "name": "Wedderburn",
+  "aliases": [
+   "ウェダーバーン",
+   "ویڈربرن، وکٹوریہ",
+   "Уэддерберн"
+  ],
+  "postcode": "3518",
+  "suburb": "Wedderburn",
+  "lat": -36.416,
+  "lng": 143.6141,
+  "lga": "Loddon"
+ },
+ {
+  "name": "Warrnambool",
+  "aliases": [
+   "瓦南布爾",
+   "華南布林",
+   "華南布爾",
+   "와람불",
+   "ウォーナンブール",
+   "वॉरनमूब",
+   "وارنمبول",
+   "वॉरनमबूल",
+   "વૉરનમબૂલ",
+   "وارنامبول",
+   "وارنمبووڵ",
+   "वारनांबूल",
+   "వర్ణంబూల్",
+   "ওয়ারনামবুল",
+   "வார்னம்பூள்",
+   "วอรร์นามบูล"
+  ],
+  "postcode": "3280",
+  "suburb": "Warrnambool",
+  "lat": -38.376,
+  "lng": 142.4901,
+  "lga": "Warrnambool"
+ },
+ {
+  "name": "Warrandyte",
+  "aliases": [
+   "伐朗代脫"
+  ],
+  "postcode": "3113",
+  "suburb": "Warrandyte",
+  "lat": -37.7469,
+  "lng": 145.2066,
+  "lga": "Manningham"
+ },
+ {
+  "name": "Warragul",
+  "aliases": [
+   "伐拉古嘞",
+   "واراگل",
+   "Уоррагул"
+  ],
+  "postcode": "3820",
+  "suburb": "Warragul",
+  "lat": -38.1548,
+  "lng": 145.9342,
+  "lga": "Baw Baw"
+ },
+ {
+  "name": "Warracknabeal",
+  "aliases": [
+   "Уорракнабил"
+  ],
+  "postcode": "3393",
+  "suburb": "Warracknabeal",
+  "lat": -36.2527,
+  "lng": 142.3954,
+  "lga": "Yarriambiack"
+ },
+ {
+  "name": "Warburton",
+  "aliases": [
+   "Уорбертон"
+  ],
+  "postcode": "3799",
+  "suburb": "Warburton",
+  "lat": -37.7531,
+  "lng": 145.6935,
+  "lga": "Yarra Ranges"
+ },
+ {
+  "name": "Wangaratta",
+  "aliases": [
+   "旺加拉塔",
+   "왕가라타",
+   "ワンガラタ",
+   "वांजरटा",
+   "وانجارتا",
+   "وانگاراتا",
+   "وانگاراٹا",
+   "వాంగారట్ట",
+   "ವಂಗರಾಟ್ಟಾ",
+   "वांगारट्टा",
+   "વાંગારત્તા",
+   "வான்கரைட்டா",
+   "วางกาแรตต้า",
+   "ওয়াংগারাত্তা",
+   "وانگاراٹا، وکٹوریہ",
+   "وانگراتا، ڤیکتۆریا"
+  ],
+  "postcode": "3676",
+  "suburb": "Wangaratta",
+  "lat": -36.3585,
+  "lng": 146.3206,
+  "lga": "Wangaratta"
+ },
+ {
+  "name": "Wallan",
+  "aliases": [
+   "伐朗",
+   "沃兰",
+   "والان، ویکتوریا"
+  ],
+  "postcode": "3756",
+  "suburb": "Wallan",
+  "lat": -37.4122,
+  "lng": 144.9816,
+  "lga": "Mitchell"
+ },
+ {
+  "name": "Tullamarine",
+  "aliases": [
+   "טולהמרין"
+  ],
+  "postcode": "3043",
+  "suburb": "Tullamarine",
+  "lat": -37.7022,
+  "lng": 144.874,
+  "lga": "Hume"
+ },
+ {
+  "name": "Trawalla",
+  "aliases": [
+   "تراوالا، ویکتوریا",
+   "Травалла",
+   "טראוואלה"
+  ],
+  "postcode": "3373",
+  "suburb": "Trawalla",
+  "lat": -37.4392,
+  "lng": 143.4627,
+  "lga": "Pyrenees"
+ },
+ {
+  "name": "Traralgon",
+  "aliases": [
+   "他拉嘞共",
+   "特拉拉尔根",
+   "特拉拉爾根",
+   "트럴래건",
+   "トラルゴン",
+   "ترارالگن",
+   "ٹرارالگن",
+   "ترارالجون",
+   "ترارالغون",
+   "ترارالگون",
+   "ٹرارالگون",
+   "ट्रायलॉगन",
+   "त्रिलागोन",
+   "ટ્રારલગોન",
+   "ทรารัลกอน",
+   "ত্রারাল্গন"
+  ],
+  "postcode": "3844",
+  "suburb": "Traralgon",
+  "lat": -38.1937,
+  "lng": 146.5322,
+  "lga": "Latrobe (Vic.)"
+ },
+ {
+  "name": "Trafalgar",
+  "aliases": [
+   "Трафалгар"
+  ],
+  "postcode": "3824",
+  "suburb": "Trafalgar",
+  "lat": -38.2076,
+  "lng": 146.1558,
+  "lga": "Baw Baw"
+ },
+ {
+  "name": "Torquay",
+  "aliases": [
+   "Торки",
+   "טורקי"
+  ],
+  "postcode": "3228",
+  "suburb": "Torquay",
+  "lat": -38.3202,
+  "lng": 144.325,
+  "lga": "Surf Coast"
+ },
+ {
+  "name": "Toora",
+  "aliases": [
+   "Тура"
+  ],
+  "postcode": "3962",
+  "suburb": "Toora",
+  "lat": -38.6629,
+  "lng": 146.3228,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Toongabbie",
+  "aliases": [
+   "Тунгабби"
+  ],
+  "postcode": "3856",
+  "suburb": "Toongabbie",
+  "lat": -38.0542,
+  "lng": 146.6278,
+  "lga": "Latrobe (Vic.)"
+ },
+ {
+  "name": "Timboon",
+  "aliases": [
+   "Тимбун"
+  ],
+  "postcode": "3268",
+  "suburb": "Timboon",
+  "lat": -38.4842,
+  "lng": 142.9752,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Terang",
+  "aliases": [
+   "Теранг"
+  ],
+  "postcode": "3264",
+  "suburb": "Terang",
+  "lat": -38.2394,
+  "lng": 142.9145,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Tatura",
+  "aliases": [
+   "Татура"
+  ],
+  "postcode": "3616",
+  "suburb": "Tatura",
+  "lat": -36.4405,
+  "lng": 145.2308,
+  "lga": "Greater Shepparton"
+ },
+ {
+  "name": "Tallangatta",
+  "aliases": [
+   "Таллангатта"
+  ],
+  "postcode": "3700",
+  "suburb": "Tallangatta",
+  "lat": -36.2183,
+  "lng": 147.1812,
+  "lga": "Towong"
+ },
+ {
+  "name": "Talbot",
+  "aliases": [
+   "タルボット"
+  ],
+  "postcode": "3371",
+  "suburb": "Talbot",
+  "lat": -37.1763,
+  "lng": 143.6986,
+  "lga": "Central Goldfields"
+ },
+ {
+  "name": "Swifts Creek",
+  "aliases": [
+   "Суифтс-Крик"
+  ],
+  "postcode": "3896",
+  "suburb": "Swifts Creek",
+  "lat": -37.2624,
+  "lng": 147.7069,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Swan Hill",
+  "aliases": [
+   "斯旺希尔",
+   "スワンヒル",
+   "سوان ہل",
+   "سوان هیل",
+   "مدينة سوان هيل",
+   "سوان ہل، وکٹوریہ",
+   "Свон Гилл",
+   "Суон-Хилл",
+   "Սուոն Հիլ",
+   "სუონ-ჰილი"
+  ],
+  "postcode": "3585",
+  "suburb": "Swan Hill",
+  "lat": -35.3418,
+  "lng": 143.5496,
+  "lga": "Swan Hill"
+ },
+ {
+  "name": "Sutton",
+  "aliases": [
+   "Sutton’s"
+  ],
+  "postcode": "3530",
+  "suburb": "Sutton",
+  "lat": -35.7426,
+  "lng": 142.9736,
+  "lga": "Buloke"
+ },
+ {
+  "name": "Sunbury",
+  "aliases": [
+   "Санбери",
+   "სუნბური"
+  ],
+  "postcode": "3429",
+  "suburb": "Sunbury",
+  "lat": -37.5789,
+  "lng": 144.7256,
+  "lga": "Hume"
+ },
+ {
+  "name": "Stratford",
+  "aliases": [
+   "ストラトフォード",
+   "Стрэтфорд"
+  ],
+  "postcode": "3862",
+  "suburb": "Stratford",
+  "lat": -37.9656,
+  "lng": 147.0896,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Stawell",
+  "aliases": [
+   "Стоэлл"
+  ],
+  "postcode": "3380",
+  "suburb": "Stawell",
+  "lat": -37.0591,
+  "lng": 142.7766,
+  "lga": "Northern Grampians"
+ },
+ {
+  "name": "Stanley",
+  "aliases": [
+   "Стэнли"
+  ],
+  "postcode": "3747",
+  "suburb": "Stanley",
+  "lat": -36.4063,
+  "lng": 146.756,
+  "lga": "Indigo"
+ },
+ {
+  "name": "Sorrento",
+  "aliases": [
+   "Сорренто"
+  ],
+  "postcode": "3943",
+  "suburb": "Sorrento",
+  "lat": -38.3451,
+  "lng": 144.7438,
+  "lga": "Mornington Peninsula"
+ },
+ {
+  "name": "Skipton",
+  "aliases": [
+   "Скиптон"
+  ],
+  "postcode": "3361",
+  "suburb": "Skipton",
+  "lat": -37.6866,
+  "lng": 143.3593,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Shepparton",
+  "aliases": [
+   "謝珀頓",
+   "谢珀顿",
+   "셰퍼튼",
+   "シェパートン",
+   "शेपटन",
+   "شپارتون",
+   "شیپارٹن",
+   "شيبارتون",
+   "शेपार्टन",
+   "શેપાર્ટન",
+   "শেপ্পার্টন",
+   "షెప్పర్ట్న్",
+   "ಶೆಪ್ಪಾರ್ಟನ್",
+   "เชปเปอร์ตัน",
+   "ஷேப்பார்டோன்",
+   "شێپێرتن، ڤیکتۆریا"
+  ],
+  "postcode": "3630",
+  "suburb": "Shepparton",
+  "lat": -36.3787,
+  "lng": 145.4049,
+  "lga": "Greater Shepparton"
+ },
+ {
+  "name": "Seymour",
+  "aliases": [
+   "西摩",
+   "セイモア",
+   "سيمور",
+   "سیمور، ویکتوریا",
+   "Симор"
+  ],
+  "postcode": "3660",
+  "suburb": "Seymour",
+  "lat": -37.0262,
+  "lng": 145.1464,
+  "lga": "Mitchell"
+ },
+ {
+  "name": "Sea Lake",
+  "aliases": [
+   "Си Лейк"
+  ],
+  "postcode": "3533",
+  "suburb": "Sea Lake",
+  "lat": -35.5036,
+  "lng": 142.8543,
+  "lga": "Buloke"
+ },
+ {
+  "name": "San Remo",
+  "aliases": [
+   "Сан Ремо"
+  ],
+  "postcode": "3925",
+  "suburb": "San Remo",
+  "lat": -38.525,
+  "lng": 145.3793,
+  "lga": "Bass Coast"
+ },
+ {
+  "name": "Sale",
+  "aliases": [
+   "세일",
+   "سیل",
+   "سیل، وکٹوریہ",
+   "سێیڵ، ڤیکتۆریا",
+   "Сейл",
+   "სალე"
+  ],
+  "postcode": "3850",
+  "suburb": "Sale",
+  "lat": -38.1022,
+  "lng": 147.0746,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Rutherglen",
+  "aliases": [
+   "Ратерглен"
+  ],
+  "postcode": "3685",
+  "suburb": "Rutherglen",
+  "lat": -36.055,
+  "lng": 146.4629,
+  "lga": "Indigo"
+ },
+ {
+  "name": "Rosedale",
+  "aliases": [
+   "Роздейл"
+  ],
+  "postcode": "3847",
+  "suburb": "Rosedale",
+  "lat": -38.1556,
+  "lng": 146.7839,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Rochester",
+  "aliases": [
+   "ロチェスター",
+   "روتشستر",
+   "راچستر، ویکتوریا",
+   "روچیسٹر، وکٹوریہ",
+   "רושסטר",
+   "Рочестер",
+   "Ռոչեսթեր"
+  ],
+  "postcode": "3561",
+  "suburb": "Rochester",
+  "lat": -36.3594,
+  "lng": 144.6983,
+  "lga": "Campaspe"
+ },
+ {
+  "name": "Red Cliffs",
+  "aliases": [
+   "Ред-Клифс"
+  ],
+  "postcode": "3496",
+  "suburb": "Red Cliffs",
+  "lat": -34.2908,
+  "lng": 141.6131,
+  "lga": "Mildura"
+ },
+ {
+  "name": "Queenscliff",
+  "aliases": [
+   "Квинсклифф"
+  ],
+  "postcode": "3225",
+  "suburb": "Queenscliff",
+  "lat": -38.2689,
+  "lng": 144.6486,
+  "lga": "Queenscliffe"
+ },
+ {
+  "name": "Pyalong",
+  "aliases": [
+   "Пайлонг"
+  ],
+  "postcode": "3521",
+  "suburb": "Pyalong",
+  "lat": -37.1215,
+  "lng": 144.8579,
+  "lga": "Mitchell"
+ },
+ {
+  "name": "Portland",
+  "aliases": [
+   "پورٹلینڈ",
+   "پورٹلینڈ، وکٹوریہ",
+   "پۆرتلەند، ڤیکتۆریا",
+   "Портленд"
+  ],
+  "postcode": "3305",
+  "suburb": "Portland",
+  "lat": -38.3503,
+  "lng": 141.6021,
+  "lga": "Glenelg"
+ },
+ {
+  "name": "Port Fairy",
+  "aliases": [
+   "Порт-Фэри"
+  ],
+  "postcode": "3284",
+  "suburb": "Port Fairy",
+  "lat": -38.3809,
+  "lng": 142.2319,
+  "lga": "Moyne"
+ },
+ {
+  "name": "Port Campbell",
+  "aliases": [
+   "Порт Кэмпбелл"
+  ],
+  "postcode": "3269",
+  "suburb": "Port Campbell",
+  "lat": -38.6161,
+  "lng": 143.0019,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Portarlington",
+  "aliases": [
+   "Портарлингтон"
+  ],
+  "postcode": "3223",
+  "suburb": "Portarlington",
+  "lat": -38.1183,
+  "lng": 144.651,
+  "lga": "Greater Geelong"
+ },
+ {
+  "name": "Port Albert",
+  "aliases": [
+   "Порт Альберт"
+  ],
+  "postcode": "3971",
+  "suburb": "Port Albert",
+  "lat": -38.6681,
+  "lng": 146.6917,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Oxley",
+  "aliases": [
+   "Оксли"
+  ],
+  "postcode": "3678",
+  "suburb": "Oxley",
+  "lat": -36.4454,
+  "lng": 146.3797,
+  "lga": "Wangaratta"
+ },
+ {
+  "name": "Ouyen",
+  "aliases": [
+   "Оуйен"
+  ],
+  "postcode": "3490",
+  "suburb": "Ouyen",
+  "lat": -35.16455,
+  "lng": 141.77165,
+  "lga": "Mildura"
+ },
+ {
+  "name": "Orbost",
+  "aliases": [
+   "オーボスト",
+   "آربوست",
+   "Орбост",
+   "אורבוסט"
+  ],
+  "postcode": "3888",
+  "suburb": "Orbost",
+  "lat": -37.7024,
+  "lng": 148.4622,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Nutfield",
+  "aliases": [
+   "Linton’s Bridge"
+  ],
+  "postcode": "3099",
+  "suburb": "Nutfield",
+  "lat": -37.6044,
+  "lng": 145.186,
+  "lga": "Nillumbik"
+ },
+ {
+  "name": "Numurkah",
+  "aliases": [
+   "Ньюмерка"
+  ],
+  "postcode": "3636",
+  "suburb": "Numurkah",
+  "lat": -36.0866,
+  "lng": 145.4422,
+  "lga": "Moira"
+ },
+ {
+  "name": "Noorat",
+  "aliases": [
+   "Нурат"
+  ],
+  "postcode": "3265",
+  "suburb": "Noorat",
+  "lat": -38.1914,
+  "lng": 142.9322,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Nhill",
+  "aliases": [
+   "尼爾",
+   "Нилл"
+  ],
+  "postcode": "3418",
+  "suburb": "Nhill",
+  "lat": -36.3292,
+  "lng": 141.6443,
+  "lga": "Hindmarsh"
+ },
+ {
+  "name": "Natimuk",
+  "aliases": [
+   "Натимук"
+  ],
+  "postcode": "3409",
+  "suburb": "Natimuk",
+  "lat": -36.7402,
+  "lng": 141.9421,
+  "lga": "Horsham"
+ },
+ {
+  "name": "Myrtleford",
+  "aliases": [
+   "مایرتلفورد"
+  ],
+  "postcode": "3736",
+  "suburb": "Myrtleford",
+  "lat": -36.561,
+  "lng": 146.7237,
+  "lga": "Alpine"
+ },
+ {
+  "name": "Murtoa",
+  "aliases": [
+   "Мертоа"
+  ],
+  "postcode": "3390",
+  "suburb": "Murtoa",
+  "lat": -36.6157,
+  "lng": 142.4702,
+  "lga": "Yarriambiack"
+ },
+ {
+  "name": "Murchison",
+  "aliases": [
+   "Мурчисон"
+  ],
+  "postcode": "3610",
+  "suburb": "Murchison",
+  "lat": -36.6211,
+  "lng": 145.2026,
+  "lga": "Greater Shepparton"
+ },
+ {
+  "name": "Morwell",
+  "aliases": [
+   "モーウェル",
+   "مورول",
+   "موریل، وکٹوریہ",
+   "مۆروێڵ، ڤیکتۆریا",
+   "Моруел",
+   "Моруэлл",
+   "მორუელი"
+  ],
+  "postcode": "3840",
+  "suburb": "Morwell",
+  "lat": -38.2303,
+  "lng": 146.4143,
+  "lga": "Latrobe (Vic.)"
+ },
+ {
+  "name": "Mortlake",
+  "aliases": [
+   "Мортлейк"
+  ],
+  "postcode": "3272",
+  "suburb": "Mortlake",
+  "lat": -38.077,
+  "lng": 142.8074,
+  "lga": "Moyne"
+ },
+ {
+  "name": "Mornington",
+  "aliases": [
+   "Морнингтон"
+  ],
+  "postcode": "3931",
+  "suburb": "Mornington",
+  "lat": -38.2297,
+  "lng": 145.0479,
+  "lga": "Mornington Peninsula"
+ },
+ {
+  "name": "Mooroopna",
+  "aliases": [
+   "Мурупна"
+  ],
+  "postcode": "3629",
+  "suburb": "Mooroopna",
+  "lat": -36.3882,
+  "lng": 145.3476,
+  "lga": "Greater Shepparton"
+ },
+ {
+  "name": "Moonee Ponds",
+  "aliases": [
+   "Μόνι Ποντζ"
+  ],
+  "postcode": "3039",
+  "suburb": "Moonee Ponds",
+  "lat": -37.7655,
+  "lng": 144.921,
+  "lga": "Moonee Valley"
+ },
+ {
+  "name": "Moe",
+  "aliases": [
+   "モウィー",
+   "مو",
+   "मो",
+   "موء",
+   "مو، ویکتوریا",
+   "مۆیی، ڤیکتۆریا",
+   "Мои",
+   "მოე"
+  ],
+  "postcode": "3825",
+  "suburb": "Moe",
+  "lat": -38.1803,
+  "lng": 146.2558,
+  "lga": "Latrobe (Vic.)"
+ },
+ {
+  "name": "Mirboo North",
+  "aliases": [
+   "Мербу-Норт"
+  ],
+  "postcode": "3871",
+  "suburb": "Mirboo North",
+  "lat": -38.3967,
+  "lng": 146.1547,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Mildura",
+  "aliases": [
+   "米爾杜拉",
+   "밀두라",
+   "ミルデューラ",
+   "ملدورا",
+   "ملڈورہ",
+   "میلدۆرا",
+   "मिल्ड्युरा",
+   "מילדורה",
+   "Милдьюра",
+   "Милдјура",
+   "Միլդուրա",
+   "მილდიურა"
+  ],
+  "postcode": "3500",
+  "suburb": "Mildura",
+  "lat": -34.1967,
+  "lng": 142.1447,
+  "lga": "Mildura"
+ },
+ {
+  "name": "Metung",
+  "aliases": [
+   "Метунг"
+  ],
+  "postcode": "3904",
+  "suburb": "Metung",
+  "lat": -37.8795,
+  "lng": 147.8419,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Merino",
+  "aliases": [
+   "Мерино"
+  ],
+  "postcode": "3310",
+  "suburb": "Merino",
+  "lat": -37.7197,
+  "lng": 141.5539,
+  "lga": "Glenelg"
+ },
+ {
+  "name": "Meredith",
+  "aliases": [
+   "Мередит"
+  ],
+  "postcode": "3333",
+  "suburb": "Meredith",
+  "lat": -37.8522,
+  "lng": 144.068,
+  "lga": "Golden Plains"
+ },
+ {
+  "name": "Melton",
+  "aliases": [
+   "میلٹن",
+   "میلٹن، وکٹوریہ",
+   "Мелтон",
+   "მელტონი"
+  ],
+  "postcode": "3337",
+  "suburb": "Melton",
+  "lat": -37.6838,
+  "lng": 144.5848,
+  "lga": "Melton"
+ },
+ {
+  "name": "Melbourne",
+  "aliases": [
+   "墨尔本",
+   "墨爾本",
+   "新金山",
+   "멜번",
+   "멜버른",
+   "メルボルン",
+   "ملبورن",
+   "میلبرن",
+   "ਮੈਲਬਰਨ",
+   "مېلبۇرن",
+   "मेलबोर्न",
+   "মেলবোর্ন",
+   "เมลเบิร์น",
+   "மெல்போர்ன்",
+   "መልበርን",
+   "מלבורן"
+  ],
+  "postcode": "3000",
+  "suburb": "Melbourne",
+  "lat": -37.8132,
+  "lng": 144.9608,
+  "lga": "Melbourne"
+ },
+ {
+  "name": "Marysville",
+  "aliases": [
+   "马里斯维嘞",
+   "میریزویل، وکٹوریہ",
+   "Мерісвіль",
+   "Мэрисвилль"
+  ],
+  "postcode": "3779",
+  "suburb": "Marysville",
+  "lat": -37.5105,
+  "lng": 145.7483,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Maryborough",
+  "aliases": [
+   "玛丽伯勒",
+   "瑪麗伯勒",
+   "ماريبوروه",
+   "میریبورو، وکٹوریہ",
+   "مەریبۆرۆ، ڤیکتۆریا",
+   "ماری‌بورو، ویکتوریا",
+   "Мэриборо",
+   "מאריבורו"
+  ],
+  "postcode": "3465",
+  "suburb": "Maryborough",
+  "lat": -37.0446,
+  "lng": 143.7394,
+  "lga": "Central Goldfields"
+ },
+ {
+  "name": "Marlo",
+  "aliases": [
+   "Марло"
+  ],
+  "postcode": "3888",
+  "suburb": "Marlo",
+  "lat": -37.7908,
+  "lng": 148.5541,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Mansfield",
+  "aliases": [
+   "Мансфилд"
+  ],
+  "postcode": "3722",
+  "suburb": "Mansfield",
+  "lat": -37.0587,
+  "lng": 146.0848,
+  "lga": "Mansfield"
+ },
+ {
+  "name": "Manangatang",
+  "aliases": [
+   "Манангатанг"
+  ],
+  "postcode": "3546",
+  "suburb": "Manangatang",
+  "lat": -35.0522,
+  "lng": 142.8838,
+  "lga": "Swan Hill"
+ },
+ {
+  "name": "Malmsbury",
+  "aliases": [
+   "مالمزبری، ویکتوریا"
+  ],
+  "postcode": "3446",
+  "suburb": "Malmsbury",
+  "lat": -37.1896,
+  "lng": 144.3827,
+  "lga": "Macedon Ranges"
+ },
+ {
+  "name": "Mallacoota",
+  "aliases": [
+   "Маллакута"
+  ],
+  "postcode": "3892",
+  "suburb": "Mallacoota",
+  "lat": -37.5547,
+  "lng": 149.7529,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Maldon",
+  "aliases": [
+   "Молдон"
+  ],
+  "postcode": "3463",
+  "suburb": "Maldon",
+  "lat": -36.9953,
+  "lng": 144.0693,
+  "lga": "Mount Alexander"
+ },
+ {
+  "name": "Maffra",
+  "aliases": [
+   "Мафра"
+  ],
+  "postcode": "3860",
+  "suburb": "Maffra",
+  "lat": -37.9602,
+  "lng": 146.9835,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Macedon",
+  "aliases": [
+   "ماسدون، ویکتوریا",
+   "ᱢᱮᱥᱮᱰᱳᱱ"
+  ],
+  "postcode": "3440",
+  "suburb": "Macedon",
+  "lat": -37.4264,
+  "lng": 144.5631,
+  "lga": "Macedon Ranges"
+ },
+ {
+  "name": "Lorne",
+  "aliases": [
+   "Лорн"
+  ],
+  "postcode": "3232",
+  "suburb": "Lorne",
+  "lat": -38.5381,
+  "lng": 143.9743,
+  "lga": "Surf Coast"
+ },
+ {
+  "name": "Linton",
+  "aliases": [
+   "Линтон"
+  ],
+  "postcode": "3360",
+  "suburb": "Linton",
+  "lat": -37.6843,
+  "lng": 143.5575,
+  "lga": "Golden Plains"
+ },
+ {
+  "name": "Lethbridge",
+  "aliases": [
+   "Летбридж"
+  ],
+  "postcode": "3332",
+  "suburb": "Lethbridge",
+  "lat": -37.9618,
+  "lng": 144.1304,
+  "lga": "Golden Plains"
+ },
+ {
+  "name": "Leopold",
+  "aliases": [
+   "Леопольд"
+  ],
+  "postcode": "3224",
+  "suburb": "Leopold",
+  "lat": -38.1882,
+  "lng": 144.4663,
+  "lga": "Greater Geelong"
+ },
+ {
+  "name": "Leongatha",
+  "aliases": [
+   "Леонгата"
+  ],
+  "postcode": "3953",
+  "suburb": "Leongatha",
+  "lat": -38.478,
+  "lng": 145.9494,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Lang Lang",
+  "aliases": [
+   "Лэнг -Лэнг"
+  ],
+  "postcode": "3984",
+  "suburb": "Lang Lang",
+  "lat": -38.27,
+  "lng": 145.5685,
+  "lga": "Cardinia"
+ },
+ {
+  "name": "Lakes Entrance",
+  "aliases": [
+   "Лейкс-Энтранс"
+  ],
+  "postcode": "3909",
+  "suburb": "Lakes Entrance",
+  "lat": -37.8704,
+  "lng": 148.0007,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Lake Boga",
+  "aliases": [
+   "Лейк Бога"
+  ],
+  "postcode": "3584",
+  "suburb": "Lake Boga",
+  "lat": -35.4555,
+  "lng": 143.6367,
+  "lga": "Swan Hill"
+ },
+ {
+  "name": "Kyneton",
+  "aliases": [
+   "凯恩顿（维多利亚省）",
+   "凱恩頓（維多利亞省）",
+   "کائنیٹن",
+   "کاینتون",
+   "Кайнтон",
+   "קנייטון"
+  ],
+  "postcode": "3444",
+  "suburb": "Kyneton",
+  "lat": -37.2458,
+  "lng": 144.4566,
+  "lga": "Macedon Ranges"
+ },
+ {
+  "name": "Korumburra",
+  "aliases": [
+   "Корумбурра"
+  ],
+  "postcode": "3950",
+  "suburb": "Korumburra",
+  "lat": -38.4361,
+  "lng": 145.8215,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Koroit",
+  "aliases": [
+   "Короит"
+  ],
+  "postcode": "3282",
+  "suburb": "Koroit",
+  "lat": -38.295,
+  "lng": 142.3639,
+  "lga": "Moyne"
+ },
+ {
+  "name": "Koondrook",
+  "aliases": [
+   "Кундрук"
+  ],
+  "postcode": "3580",
+  "suburb": "Koondrook",
+  "lat": -35.6397,
+  "lng": 144.124,
+  "lga": "Gannawarra"
+ },
+ {
+  "name": "Kinglake West",
+  "aliases": [
+   "Tommy’s Hut"
+  ],
+  "postcode": "3757",
+  "suburb": "Kinglake West",
+  "lat": -37.4812,
+  "lng": 145.2563,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Kinglake",
+  "aliases": [
+   "Кинглейк"
+  ],
+  "postcode": "3763",
+  "suburb": "Kinglake",
+  "lat": -37.5258,
+  "lng": 145.3518,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Kilmore",
+  "aliases": [
+   "奇摩镇",
+   "楷模镇"
+  ],
+  "postcode": "3764",
+  "suburb": "Kilmore",
+  "lat": -37.2997,
+  "lng": 144.9501,
+  "lga": "Mitchell"
+ },
+ {
+  "name": "Kilcunda",
+  "aliases": [
+   "Килкунда"
+  ],
+  "postcode": "3995",
+  "suburb": "Kilcunda",
+  "lat": -38.5469,
+  "lng": 145.4748,
+  "lga": "Bass Coast"
+ },
+ {
+  "name": "Keysborough",
+  "aliases": [
+   "基斯堡",
+   "キーズボロ",
+   "คีย์ส์บอโร"
+  ],
+  "postcode": "3173",
+  "suburb": "Keysborough",
+  "lat": -37.9972,
+  "lng": 145.1686,
+  "lga": "Greater Dandenong"
+ },
+ {
+  "name": "Kew",
+  "aliases": [
+   "Кю"
+  ],
+  "postcode": "3101",
+  "suburb": "Kew",
+  "lat": -37.805,
+  "lng": 145.0371,
+  "lga": "Boroondara"
+ },
+ {
+  "name": "Kerang",
+  "aliases": [
+   "Керанг"
+  ],
+  "postcode": "3579",
+  "suburb": "Kerang",
+  "lat": -35.7322,
+  "lng": 143.9224,
+  "lga": "Gannawarra"
+ },
+ {
+  "name": "Kensington",
+  "aliases": [
+   "Кенсингтон"
+  ],
+  "postcode": "3031",
+  "suburb": "Kensington",
+  "lat": -37.7938,
+  "lng": 144.9272,
+  "lga": "Melbourne"
+ },
+ {
+  "name": "Kaniva",
+  "aliases": [
+   "Канайва"
+  ],
+  "postcode": "3419",
+  "suburb": "Kaniva",
+  "lat": -36.3733,
+  "lng": 141.2439,
+  "lga": "West Wimmera"
+ },
+ {
+  "name": "Jeparit",
+  "aliases": [
+   "Джепарит"
+  ],
+  "postcode": "3423",
+  "suburb": "Jeparit",
+  "lat": -36.1354,
+  "lng": 141.987,
+  "lga": "Hindmarsh"
+ },
+ {
+  "name": "Irymple",
+  "aliases": [
+   "伊林普爾",
+   "اریمپل، ویکتوریا"
+  ],
+  "postcode": "3498",
+  "suburb": "Irymple",
+  "lat": -34.2381,
+  "lng": 142.1685,
+  "lga": "Mildura"
+ },
+ {
+  "name": "Hurstbridge",
+  "aliases": [
+   "Херстбридж"
+  ],
+  "postcode": "3099",
+  "suburb": "Hurstbridge",
+  "lat": -37.6376,
+  "lng": 145.1941,
+  "lga": "Nillumbik"
+ },
+ {
+  "name": "Horsham",
+  "aliases": [
+   "霍舍姆",
+   "호샴",
+   "ホーシャム",
+   "ہورشم",
+   "হরশাম",
+   "هورشام",
+   "हॉर्शम",
+   "હોર્શમ",
+   "ஹார்ஷம்",
+   "హోర్ షం",
+   "ಹಾರ್ಶಾಂ",
+   "ฮอร์ชัม",
+   "ہوشیم، وکٹوریہ",
+   "هورشام، ویکتوریا",
+   "ھۆرشەم، ڤیکتۆریا",
+   "הורשם"
+  ],
+  "postcode": "3400",
+  "suburb": "Horsham",
+  "lat": -36.7156,
+  "lng": 142.1975,
+  "lga": "Horsham"
+ },
+ {
+  "name": "Heywood",
+  "aliases": [
+   "Хейвуд"
+  ],
+  "postcode": "3304",
+  "suburb": "Heywood",
+  "lat": -38.1333,
+  "lng": 141.6292,
+  "lga": "Glenelg"
+ },
+ {
+  "name": "Heathcote",
+  "aliases": [
+   "Хиткот"
+  ],
+  "postcode": "3523",
+  "suburb": "Heathcote",
+  "lat": -36.9218,
+  "lng": 144.7181,
+  "lga": "Greater Bendigo"
+ },
+ {
+  "name": "Healesville",
+  "aliases": [
+   "希嘞士维嘞",
+   "Хилсвилл"
+  ],
+  "postcode": "3777",
+  "suburb": "Healesville",
+  "lat": -37.6562,
+  "lng": 145.5197,
+  "lga": "Yarra Ranges"
+ },
+ {
+  "name": "Hamilton",
+  "aliases": [
+   "哈米嘞吞",
+   "해밀턴",
+   "ハミルトン",
+   "ہیملٹن",
+   "ہیملٹن، وکٹوریہ",
+   "ھەمیڵتن، ڤیکتۆریا",
+   "המילטון",
+   "Хамилтон",
+   "Гамильтон",
+   "ჰამილტონი"
+  ],
+  "postcode": "3300",
+  "suburb": "Hamilton",
+  "lat": -37.7384,
+  "lng": 142.0252,
+  "lga": "Southern Grampians"
+ },
+ {
+  "name": "Halls Gap",
+  "aliases": [
+   "Холлс Гэп"
+  ],
+  "postcode": "3381",
+  "suburb": "Halls Gap",
+  "lat": -37.1436,
+  "lng": 142.5279,
+  "lga": "Northern Grampians"
+ },
+ {
+  "name": "Gordon",
+  "aliases": [
+   "Гордон"
+  ],
+  "postcode": "3345",
+  "suburb": "Gordon",
+  "lat": -37.5769,
+  "lng": 144.1071,
+  "lga": "Moorabool"
+ },
+ {
+  "name": "Glen Waverley",
+  "aliases": [
+   "搿连威华利"
+  ],
+  "postcode": "3150",
+  "suburb": "Glen Waverley",
+  "lat": -37.881,
+  "lng": 145.1653,
+  "lga": "Monash"
+ },
+ {
+  "name": "Gisborne",
+  "aliases": [
+   "ギズボーン",
+   "گیسبورن، وکٹوریہ",
+   "گیسبورن، ویکتوریا",
+   "ᱜᱤᱥᱵᱳᱨᱱ"
+  ],
+  "postcode": "3437",
+  "suburb": "Gisborne",
+  "lat": -37.4961,
+  "lng": 144.5958,
+  "lga": "Macedon Ranges"
+ },
+ {
+  "name": "Genoa",
+  "aliases": [
+   "Дженоа"
+  ],
+  "postcode": "3891",
+  "suburb": "Genoa",
+  "lat": -37.4735,
+  "lng": 149.6259,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Geelong",
+  "aliases": [
+   "吉朗",
+   "절롱",
+   "ジーロング",
+   "جیلانق",
+   "جیلانگ",
+   "جیڵانگ",
+   "غيلونغ",
+   "گیلانگ",
+   "गीलोंग",
+   "गीलोङ्ग",
+   "Желон",
+   "Џилонг",
+   "גילונג",
+   "Ĵelongo",
+   "Джелонг",
+   "Джилонг"
+  ],
+  "postcode": "3220",
+  "suburb": "Geelong",
+  "lat": -38.1493,
+  "lng": 144.3612,
+  "lga": "Greater Geelong"
+ },
+ {
+  "name": "Garfield",
+  "aliases": [
+   "Гарфилд"
+  ],
+  "postcode": "3814",
+  "suburb": "Garfield",
+  "lat": -38.0918,
+  "lng": 145.6777,
+  "lga": "Cardinia"
+ },
+ {
+  "name": "Frankston East",
+  "aliases": [
+   "Френкстон"
+  ],
+  "postcode": "3199",
+  "suburb": "Frankston East",
+  "lat": -38.1333,
+  "lng": 145.1333,
+  "lga": "Frankston"
+ },
+ {
+  "name": "Frankston",
+  "aliases": [
+   "弗兰克斯顿",
+   "프랭크스턴",
+   "フランクストン",
+   "فرینکسٹان",
+   "فرینکسٹن، وکٹوریہ",
+   "ფრანკსტონი"
+  ],
+  "postcode": "3199",
+  "suburb": "Frankston",
+  "lat": -38.1479,
+  "lng": 145.1408,
+  "lga": "Frankston"
+ },
+ {
+  "name": "Foster",
+  "aliases": [
+   "Фостер"
+  ],
+  "postcode": "3960",
+  "suburb": "Foster",
+  "lat": -38.658,
+  "lng": 146.2017,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Euroa",
+  "aliases": [
+   "尤罗亚（维多利亚省）",
+   "尤羅亞（維多利亞省）",
+   "اروئا",
+   "یوروا",
+   "Юроа"
+  ],
+  "postcode": "3666",
+  "suburb": "Euroa",
+  "lat": -36.7554,
+  "lng": 145.5717,
+  "lga": "Strathbogie"
+ },
+ {
+  "name": "Emerald",
+  "aliases": [
+   "Эмералд"
+  ],
+  "postcode": "3782",
+  "suburb": "Emerald",
+  "lat": -37.9283,
+  "lng": 145.4483,
+  "lga": "Cardinia"
+ },
+ {
+  "name": "Eildon",
+  "aliases": [
+   "Айлдон"
+  ],
+  "postcode": "3713",
+  "suburb": "Eildon",
+  "lat": -37.241,
+  "lng": 145.9041,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Edenhope",
+  "aliases": [
+   "Эденхоп"
+  ],
+  "postcode": "3318",
+  "suburb": "Edenhope",
+  "lat": -37.0381,
+  "lng": 141.2934,
+  "lga": "West Wimmera"
+ },
+ {
+  "name": "Echuca",
+  "aliases": [
+   "埃楚卡",
+   "エチューカ",
+   "اکوکا",
+   "إتشوكا",
+   "اتشوكا",
+   "ایچوکا",
+   "Eçuka",
+   "Ичука",
+   "Էչուկա",
+   "אצ'וקה"
+  ],
+  "postcode": "3564",
+  "suburb": "Echuca",
+  "lat": -36.1377,
+  "lng": 144.7457,
+  "lga": "Campaspe"
+ },
+ {
+  "name": "Drouin",
+  "aliases": [
+   "ڈروین، وکٹوریہ",
+   "درویین، استرالیا"
+  ],
+  "postcode": "3818",
+  "suburb": "Drouin",
+  "lat": -38.1309,
+  "lng": 145.852,
+  "lga": "Baw Baw"
+ },
+ {
+  "name": "Donald",
+  "aliases": [
+   "Доналд"
+  ],
+  "postcode": "3480",
+  "suburb": "Donald",
+  "lat": -36.3706,
+  "lng": 142.9858,
+  "lga": "Buloke"
+ },
+ {
+  "name": "Dimboola",
+  "aliases": [
+   "Димбула"
+  ],
+  "postcode": "3414",
+  "suburb": "Dimboola",
+  "lat": -36.447,
+  "lng": 142.0329,
+  "lga": "Hindmarsh"
+ },
+ {
+  "name": "Daylesford",
+  "aliases": [
+   "Дейлсфорд"
+  ],
+  "postcode": "3460",
+  "suburb": "Daylesford",
+  "lat": -37.3437,
+  "lng": 144.144,
+  "lga": "Hepburn"
+ },
+ {
+  "name": "Dartmoor",
+  "aliases": [
+   "Дартмур"
+  ],
+  "postcode": "3304",
+  "suburb": "Dartmoor",
+  "lat": -37.9158,
+  "lng": 141.2736,
+  "lga": "Glenelg"
+ },
+ {
+  "name": "Darnum",
+  "aliases": [
+   "Дарнум"
+  ],
+  "postcode": "3822",
+  "suburb": "Darnum",
+  "lat": -38.1842,
+  "lng": 146.0103,
+  "lga": "Baw Baw"
+ },
+ {
+  "name": "Dargo",
+  "aliases": [
+   "Дарго"
+  ],
+  "postcode": "3862",
+  "suburb": "Dargo",
+  "lat": -37.4824,
+  "lng": 147.243,
+  "lga": "Wellington"
+ },
+ {
+  "name": "Dandenong",
+  "aliases": [
+   "ダンデノング",
+   "ڈینڈینانگ",
+   "ڈینڈینونگ، وکٹوریہ",
+   "Данденонг",
+   "დანდენონგი"
+  ],
+  "postcode": "3175",
+  "suburb": "Dandenong",
+  "lat": -37.9851,
+  "lng": 145.2114,
+  "lga": "Greater Dandenong"
+ },
+ {
+  "name": "Creswick",
+  "aliases": [
+   "Кресвік"
+  ],
+  "postcode": "3363",
+  "suburb": "Creswick",
+  "lat": -37.422,
+  "lng": 143.8895,
+  "lga": "Hepburn"
+ },
+ {
+  "name": "Cowes",
+  "aliases": [
+   "کوز ویکتوریا",
+   "Каус"
+  ],
+  "postcode": "3922",
+  "suburb": "Cowes",
+  "lat": -38.4566,
+  "lng": 145.2301,
+  "lga": "Bass Coast"
+ },
+ {
+  "name": "Cottles Bridge",
+  "aliases": [
+   "Cottell’s Bridge"
+  ],
+  "postcode": "3099",
+  "suburb": "Cottles Bridge",
+  "lat": -37.6084,
+  "lng": 145.2227,
+  "lga": "Nillumbik"
+ },
+ {
+  "name": "Corryong",
+  "aliases": [
+   "科裏揚",
+   "科里扬",
+   "科里揚",
+   "コリヨング",
+   "کوریانگ",
+   "Коррийонг"
+  ],
+  "postcode": "3707",
+  "suburb": "Corryong",
+  "lat": -36.1962,
+  "lng": 147.9021,
+  "lga": "Towong"
+ },
+ {
+  "name": "Coleraine",
+  "aliases": [
+   "Колрейн"
+  ],
+  "postcode": "3315",
+  "suburb": "Coleraine",
+  "lat": -37.6009,
+  "lng": 141.6899,
+  "lga": "Southern Grampians"
+ },
+ {
+  "name": "Colac",
+  "aliases": [
+   "科拉克",
+   "コーラック",
+   "كولاك",
+   "کولک، ویکتوریا",
+   "کۆلاک، ڤیکتۆریا",
+   "Колак"
+  ],
+  "postcode": "3250",
+  "suburb": "Colac",
+  "lat": -38.3404,
+  "lng": 143.584,
+  "lga": "Colac Otway"
+ },
+ {
+  "name": "Cohuna",
+  "aliases": [
+   "Кохьюна"
+  ],
+  "postcode": "3568",
+  "suburb": "Cohuna",
+  "lat": -35.8077,
+  "lng": 144.218,
+  "lga": "Gannawarra"
+ },
+ {
+  "name": "Cobram",
+  "aliases": [
+   "Кобрам"
+  ],
+  "postcode": "3643",
+  "suburb": "Cobram",
+  "lat": -35.9207,
+  "lng": 145.6407,
+  "lga": "Moira"
+ },
+ {
+  "name": "Cobden",
+  "aliases": [
+   "Кобден"
+  ],
+  "postcode": "3266",
+  "suburb": "Cobden",
+  "lat": -38.3283,
+  "lng": 143.0763,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Clunes",
+  "aliases": [
+   "クルーンズ",
+   "کلونس، ویکتوریا",
+   "קלונז"
+  ],
+  "postcode": "3370",
+  "suburb": "Clunes",
+  "lat": -37.291,
+  "lng": 143.7843,
+  "lga": "Hepburn"
+ },
+ {
+  "name": "Clifton Springs",
+  "aliases": [
+   "Клифтон Спрингс"
+  ],
+  "postcode": "3222",
+  "suburb": "Clifton Springs",
+  "lat": -38.157,
+  "lng": 144.5686,
+  "lga": "Greater Geelong"
+ },
+ {
+  "name": "Chiltern",
+  "aliases": [
+   "喫嘞吞",
+   "奇尔特恩",
+   "奇爾特恩",
+   "چیلترن، ویکتوریا",
+   "Чылтэрн",
+   "צ'ילטרן"
+  ],
+  "postcode": "3683",
+  "suburb": "Chiltern",
+  "lat": -36.16,
+  "lng": 146.6078,
+  "lga": "Indigo"
+ },
+ {
+  "name": "Charlton",
+  "aliases": [
+   "Чарлтон"
+  ],
+  "postcode": "3525",
+  "suburb": "Charlton",
+  "lat": -36.2683,
+  "lng": 143.3502,
+  "lga": "Buloke"
+ },
+ {
+  "name": "Caulfield",
+  "aliases": [
+   "考菲爾德",
+   "コーフィールド",
+   "كولفيلد",
+   "کالفیلڈ، وکٹوریہ",
+   "کالفیلد، ویکتوریا",
+   "קופילד",
+   "Колфилд"
+  ],
+  "postcode": "3162",
+  "suburb": "Caulfield",
+  "lat": -37.8844,
+  "lng": 145.0259,
+  "lga": "Glen Eira"
+ },
+ {
+  "name": "Castlemaine",
+  "aliases": [
+   "卡索曼",
+   "キャッスルメイン",
+   "کاسٹلمین",
+   "کیسل مین، وکٹوریہ",
+   "کستلماین، ویکتوریا",
+   "کەسڵمێین، ڤیکتۆریا",
+   "Каслмейн",
+   "קאסלמיין"
+  ],
+  "postcode": "3450",
+  "suburb": "Castlemaine",
+  "lat": -37.0646,
+  "lng": 144.2174,
+  "lga": "Mount Alexander"
+ },
+ {
+  "name": "Casterton",
+  "aliases": [
+   "Кастертон"
+  ],
+  "postcode": "3311",
+  "suburb": "Casterton",
+  "lat": -37.5882,
+  "lng": 141.3985,
+  "lga": "Glenelg"
+ },
+ {
+  "name": "Carlton",
+  "aliases": [
+   "Κάρλτον"
+  ],
+  "postcode": "3053",
+  "suburb": "Carlton",
+  "lat": -37.801,
+  "lng": 144.9661,
+  "lga": "Melbourne"
+ },
+ {
+  "name": "Cann River",
+  "aliases": [
+   "Канн-Ривер"
+  ],
+  "postcode": "3890",
+  "suburb": "Cann River",
+  "lat": -37.5666,
+  "lng": 149.1528,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Camperdown",
+  "aliases": [
+   "کامپرداون، ویکتوریا",
+   "Кампердаун"
+  ],
+  "postcode": "3260",
+  "suburb": "Camperdown",
+  "lat": -38.2341,
+  "lng": 143.1433,
+  "lga": "Corangamite"
+ },
+ {
+  "name": "Buxton",
+  "aliases": [
+   "Бакстон"
+  ],
+  "postcode": "3711",
+  "suburb": "Buxton",
+  "lat": -37.4277,
+  "lng": 145.7078,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Bundalong",
+  "aliases": [
+   "Бундалонг"
+  ],
+  "postcode": "3730",
+  "suburb": "Bundalong",
+  "lat": -36.0358,
+  "lng": 146.163,
+  "lga": "Moira"
+ },
+ {
+  "name": "Buchan",
+  "aliases": [
+   "Бакан"
+  ],
+  "postcode": "3885",
+  "suburb": "Buchan",
+  "lat": -37.4758,
+  "lng": 148.1737,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Brunswick",
+  "aliases": [
+   "برنزوک، وکٹوریہ"
+  ],
+  "postcode": "3056",
+  "suburb": "Brunswick",
+  "lat": -37.767,
+  "lng": 144.9616,
+  "lga": "Merri-bek"
+ },
+ {
+  "name": "Broadford",
+  "aliases": [
+   "Бродфорд"
+  ],
+  "postcode": "3658",
+  "suburb": "Broadford",
+  "lat": -37.208,
+  "lng": 145.0491,
+  "lga": "Mitchell"
+ },
+ {
+  "name": "Brighton",
+  "aliases": [
+   "برائٹن، وکٹوریہ"
+  ],
+  "postcode": "3186",
+  "suburb": "Brighton",
+  "lat": -37.9086,
+  "lng": 144.9972,
+  "lga": "Bayside (Vic.)"
+ },
+ {
+  "name": "Bright",
+  "aliases": [
+   "برایت، ویکتوریا",
+   "Брайт"
+  ],
+  "postcode": "3741",
+  "suburb": "Bright",
+  "lat": -36.7294,
+  "lng": 146.9634,
+  "lga": "Alpine"
+ },
+ {
+  "name": "Boolarra",
+  "aliases": [
+   "Буларра"
+  ],
+  "postcode": "3870",
+  "suburb": "Boolarra",
+  "lat": -38.38,
+  "lng": 146.2719,
+  "lga": "Latrobe (Vic.)"
+ },
+ {
+  "name": "Birchip",
+  "aliases": [
+   "Берчип"
+  ],
+  "postcode": "3483",
+  "suburb": "Birchip",
+  "lat": -35.9818,
+  "lng": 142.9162,
+  "lga": "Buloke"
+ },
+ {
+  "name": "Bendigo",
+  "aliases": [
+   "本迪戈",
+   "班地戈",
+   "벤디고",
+   "ベンディゴ",
+   "bndyګw",
+   "بنديګو",
+   "بندیگو",
+   "بینڈگو",
+   "بينديغو",
+   "بینڈیگو",
+   "بێندیگۆ",
+   "बेंडिगो",
+   "ਬੇਂਡਿਗੋ",
+   "बेन्डिगो",
+   "বেন্ডিগো",
+   "ቤንዲጎ"
+  ],
+  "postcode": "3550",
+  "suburb": "Bendigo",
+  "lat": -36.7583,
+  "lng": 144.2787,
+  "lga": "Greater Bendigo"
+ },
+ {
+  "name": "Benalla",
+  "aliases": [
+   "貝納拉",
+   "贝纳拉",
+   "بنالا",
+   "بينالا",
+   "بینالہ",
+   "بێنالا",
+   "بینالہ، وکٹوریہ",
+   "Բենալա",
+   "ბენალა",
+   "Беналла"
+  ],
+  "postcode": "3671",
+  "suburb": "Benalla",
+  "lat": -36.5511,
+  "lng": 145.9843,
+  "lga": "Benalla"
+ },
+ {
+  "name": "Belgrave",
+  "aliases": [
+   "班嘞格雷夫"
+  ],
+  "postcode": "3160",
+  "suburb": "Belgrave",
+  "lat": -37.9121,
+  "lng": 145.354,
+  "lga": "Yarra Ranges"
+ },
+ {
+  "name": "Beechworth",
+  "aliases": [
+   "比奇沃斯（維多利亞省）",
+   "比奇沃斯（维多利亚省）",
+   "ビーチワース",
+   "بیچ‌ورث",
+   "Бичуэрт",
+   "Μπιτσγουορθ"
+  ],
+  "postcode": "3747",
+  "suburb": "Beechworth",
+  "lat": -36.3616,
+  "lng": 146.6883,
+  "lga": "Indigo"
+ },
+ {
+  "name": "Beaufort",
+  "aliases": [
+   "Бофорт"
+  ],
+  "postcode": "3373",
+  "suburb": "Beaufort",
+  "lat": -37.431,
+  "lng": 143.3776,
+  "lga": "Pyrenees"
+ },
+ {
+  "name": "Beaconsfield",
+  "aliases": [
+   "Беконсфилд"
+  ],
+  "postcode": "3807",
+  "suburb": "Beaconsfield",
+  "lat": -38.0498,
+  "lng": 145.3778,
+  "lga": "Cardinia"
+ },
+ {
+  "name": "Ballarat",
+  "aliases": [
+   "巴罅辣",
+   "巴拉瑞特",
+   "巴拉腊特",
+   "밸러랫",
+   "バララット",
+   "بلرت",
+   "بالارت",
+   "بالارات",
+   "بالاراٹ",
+   "بەلێرات",
+   "बल्लारत",
+   "બેલારાત",
+   "பல்லரட்",
+   "बेल्लारत",
+   "బల్లరాట్",
+   "ಬಲ್ಲಾರಟ್"
+  ],
+  "postcode": "3350",
+  "suburb": "Ballarat",
+  "lat": -37.5662,
+  "lng": 143.8496,
+  "lga": "Ballarat"
+ },
+ {
+  "name": "Bairnsdale",
+  "aliases": [
+   "بیرنزدێل",
+   "بیرنزڈیل",
+   "برینزڈیل، وکٹوریہ",
+   "Бернсдейл",
+   "Бэрнсдейл"
+  ],
+  "postcode": "3875",
+  "suburb": "Bairnsdale",
+  "lat": -37.8284,
+  "lng": 147.6088,
+  "lga": "East Gippsland"
+ },
+ {
+  "name": "Bacchus Marsh",
+  "aliases": [
+   "ビクトリア州",
+   "باکس مارش",
+   "Баккус-Марш"
+  ],
+  "postcode": "3340",
+  "suburb": "Bacchus Marsh",
+  "lat": -37.6727,
+  "lng": 144.4299,
+  "lga": "Moorabool"
+ },
+ {
+  "name": "Avoca",
+  "aliases": [
+   "Авока"
+  ],
+  "postcode": "3467",
+  "suburb": "Avoca",
+  "lat": -37.0875,
+  "lng": 143.4744,
+  "lga": "Pyrenees"
+ },
+ {
+  "name": "Avenel",
+  "aliases": [
+   "艾文內爾（維多利亞省）",
+   "艾文内尔（维多利亚省）",
+   "اونل، ویکتوریا",
+   "ایونیل، وکٹوریہ",
+   "Авенел"
+  ],
+  "postcode": "3664",
+  "suburb": "Avenel",
+  "lat": -36.9005,
+  "lng": 145.2367,
+  "lga": "Strathbogie"
+ },
+ {
+  "name": "Ararat",
+  "aliases": [
+   "亚拉拉特",
+   "亞拉拉特",
+   "アララト",
+   "آراراٹ",
+   "أرارات",
+   "ارارات",
+   "ارارات، وکٹوریہ",
+   "آرارات، ویکتوریا",
+   "ئارارات، ڤیکتۆریا",
+   "Арарат",
+   "Արարատ",
+   "არარატი"
+  ],
+  "postcode": "3377",
+  "suburb": "Ararat",
+  "lat": -37.2832,
+  "lng": 142.9307,
+  "lga": "Ararat"
+ },
+ {
+  "name": "Apollo Bay",
+  "aliases": [
+   "Аполло Бэй"
+  ],
+  "postcode": "3233",
+  "suburb": "Apollo Bay",
+  "lat": -38.7519,
+  "lng": 143.6645,
+  "lga": "Colac Otway"
+ },
+ {
+  "name": "Anglesea",
+  "aliases": [
+   "Энглси"
+  ],
+  "postcode": "3230",
+  "suburb": "Anglesea",
+  "lat": -38.4106,
+  "lng": 144.1814,
+  "lga": "Surf Coast"
+ },
+ {
+  "name": "Allansford",
+  "aliases": [
+   "النزفورد، ویکتوریا",
+   "ایلانس فورڈ، وکٹوریہ"
+  ],
+  "postcode": "3277",
+  "suburb": "Allansford",
+  "lat": -38.3932,
+  "lng": 142.5925,
+  "lga": "Warrnambool"
+ },
+ {
+  "name": "Alexandra",
+  "aliases": [
+   "الیگزینڈرا، وکٹوریہ",
+   "Алегзандра"
+  ],
+  "postcode": "3714",
+  "suburb": "Alexandra",
+  "lat": -37.1938,
+  "lng": 145.7106,
+  "lga": "Murrindindi"
+ },
+ {
+  "name": "Laverton",
+  "aliases": [
+   "莱沃顿",
+   "लावेर्तों",
+   "Лавертон"
+  ],
+  "postcode": "3028",
+  "suburb": "Laverton",
+  "lat": -37.8584,
+  "lng": 144.7717,
+  "lga": "Hobsons Bay"
+ },
+ {
+  "name": "Mount Buller",
+  "aliases": [
+   "Маунт Булла",
+   "Маунт-Буллер-Алпайн-Резорт"
+  ],
+  "postcode": "3723",
+  "suburb": "Mount Buller",
+  "lat": -37.147,
+  "lng": 146.4479,
+  "lga": "Unincorporated Vic"
+ },
+ {
+  "name": "Ferntree Gully",
+  "aliases": [
+   "פרנטרי גלי"
+  ],
+  "postcode": "3156",
+  "suburb": "Ferntree Gully",
+  "lat": -37.8831,
+  "lng": 145.2795,
+  "lga": "Knox"
+ },
+ {
+  "name": "Southbank",
+  "aliases": [
+   "南岸",
+   "Саутбенк"
+  ],
+  "postcode": "3006",
+  "suburb": "Southbank",
+  "lat": -37.8253,
+  "lng": 144.9625,
+  "lga": "Melbourne"
+ },
+ {
+  "name": "Docklands",
+  "aliases": [
+   "墨爾本濱海港區",
+   "Доклендс"
+  ],
+  "postcode": "3008",
+  "suburb": "Docklands",
+  "lat": -37.8185,
+  "lng": 144.9453,
+  "lga": "Melbourne"
+ },
+ {
+  "name": "Balwyn North",
+  "aliases": [
+   "博文北",
+   "バルウィン・ノース",
+   "بالوین شمالی"
+  ],
+  "postcode": "3104",
+  "suburb": "Balwyn North",
+  "lat": -37.7931,
+  "lng": 145.084,
+  "lga": "Boroondara"
+ },
+ {
+  "name": "Caulfield South",
+  "aliases": [
+   "Колфилд-Саут"
+  ],
+  "postcode": "3162",
+  "suburb": "Caulfield South",
+  "lat": -37.8936,
+  "lng": 145.0249,
+  "lga": "Glen Eira"
+ },
+ {
+  "name": "Nathalia",
+  "aliases": [
+   "Натейлия"
+  ],
+  "postcode": "3638",
+  "suburb": "Nathalia",
+  "lat": -36.0561,
+  "lng": 145.2045,
+  "lga": "Moira"
+ },
+ {
+  "name": "Robinvale",
+  "aliases": [
+   "رابین‌ویل",
+   "رابن ویل، وکٹوریہ",
+   "Робинвейл"
+  ],
+  "postcode": "3549",
+  "suburb": "Robinvale",
+  "lat": -34.5997,
+  "lng": 142.7719,
+  "lga": "Swan Hill"
+ },
+ {
+  "name": "Ivanhoe",
+  "aliases": [
+   "艾啘霍"
+  ],
+  "postcode": "3079",
+  "suburb": "Ivanhoe",
+  "lat": -37.7644,
+  "lng": 145.044,
+  "lga": "Banyule"
+ },
+ {
+  "name": "Wilsons Promontory",
+  "aliases": [
+   "Península Wilsons",
+   "Péninsule de Wilson",
+   "Вильсонс-Промонтори",
+   "Вільсонс-Промонторі"
+  ],
+  "postcode": "3960",
+  "suburb": "Wilsons Promontory",
+  "lat": -38.8588,
+  "lng": 146.2476,
+  "lga": "South Gippsland"
+ },
+ {
+  "name": "Albert Park",
+  "aliases": [
+   "Άλμπερτ Παρκ"
+  ],
+  "postcode": "3206",
+  "suburb": "Albert Park",
+  "lat": -37.8445,
+  "lng": 144.953,
+  "lga": "Port Phillip"
+ }
+]

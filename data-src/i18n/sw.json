@@ -852,12 +852,12 @@
 "h": "a24ed6fd36"
 },
 "q_place_hint": {
-"v": "Andika msimbo wa posta (kama 3000) au mtaa. Tunautumia kwenye ukurasa huu pekee.",
-"h": "41e648c255"
+"v": "Andika nambari ya posta (kama 3000), kitongoji, kituo, mahali au anwani. Inatumika katika ukurasa huu tu.",
+"h": "f75139b0a1"
 },
 "place_placeholder": {
-"v": "Msimbo wa posta au mtaa",
-"h": "913285c767"
+"v": "Nambari ya posta, kitongoji, kituo au anwani",
+"h": "7a29a56abe"
 },
 "place_use": {
 "v": "Tafuta msaada karibu na hapa",
@@ -896,8 +896,8 @@
 "h": "832dc45255"
 },
 "place_invalid": {
-"v": "Hatukuweza kupata hilo huko Victoria. Jaribu msimbo wa posta wa Victoria kama 3000.",
-"h": "fa0378bf59"
+"v": "Hatukupata “{q}”. Chagua chini, au ongeza kitongoji au nambari ya posta ya Victoria.",
+"h": "37b7cb6b64"
 },
 "place_not_vic": {
 "v": "Msimbo huo wa posta hauko Victoria. Chombo hiki ni kwa ajili ya Victoria pekee.",
@@ -1450,5 +1450,25 @@
 "privacy_body": {
 "v": "Ukurasa huu unafanya kazi kwenye kivinjari chako. Postikodi yako, mahali na chaguo zako hazitumwi popote. Hatuhifadhi chochote. Hatutumii vidakuzi wala vifuatiliaji. Utafutaji wa mahali hutumia orodha iliyo ndani ya ukurasa huu.",
 "h": "a6bf577bdb"
+},
+"loc_approximate": {
+"v": "Kifaa kilitoa eneo la makadirio (±{km} km). Thibitisha, au andika kitongoji/nambari ya posta.",
+"h": "4892492031"
+},
+"loc_approximate_unknown": {
+"v": "Kifaa kilitoa eneo la makadirio. Thibitisha, au andika kitongoji/nambari ya posta.",
+"h": "4b4aab6b6b"
+},
+"place_try_english": {
+"v": "Hatukupata “{q}”. Jaribu nambari (kama 3000) au jina la Kiingereza, au chagua chini.",
+"h": "56504c340e"
+},
+"place_did_you_mean": {
+"v": "Tunatumia {place}.",
+"h": "6656e873a6"
+},
+"open_gmaps": {
+"v": "Maelekezo katika Google Maps",
+"h": "34538587d8"
 }
 }

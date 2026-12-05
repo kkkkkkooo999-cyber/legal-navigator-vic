@@ -184,12 +184,12 @@
 "h": "a24ed6fd36"
 },
 "q_place_hint": {
-"v": "Ketik kode pos (seperti 3000) atau nama daerah. Kami hanya menggunakannya di halaman ini.",
-"h": "41e648c255"
+"v": "Ketik kode pos (misalnya 3000), suburb, stasiun, tempat, atau alamat jalan. Hanya dipakai di halaman ini.",
+"h": "f75139b0a1"
 },
 "place_placeholder": {
-"v": "Kode pos atau nama daerah",
-"h": "913285c767"
+"v": "Kode pos, suburb, stasiun, atau alamat",
+"h": "7a29a56abe"
 },
 "place_use": {
 "v": "Cari bantuan di dekat sini",
@@ -228,8 +228,8 @@
 "h": "832dc45255"
 },
 "place_invalid": {
-"v": "Kami tidak bisa menemukannya di Victoria. Coba kode pos Victoria seperti 3000.",
-"h": "fa0378bf59"
+"v": "Tidak menemukan “{q}”. Pilih saran di bawah, atau tambahkan suburb atau kode pos di Victoria.",
+"h": "37b7cb6b64"
 },
 "place_not_vic": {
 "v": "Kode pos itu tidak ada di Victoria. Alat ini hanya untuk Victoria.",
@@ -1450,5 +1450,25 @@
 "h_westjustice_phone": {
 "v": "Telepon kantor jam 9:30 pagi–1:00 siang dan 2:00 siang–4:30 sore pada hari kerja.",
 "h": "16e157672f"
+},
+"loc_approximate": {
+"v": "Perangkat memberi lokasi perkiraan (±{km} km). Konfirmasi, atau ketik suburb/kode pos.",
+"h": "4892492031"
+},
+"loc_approximate_unknown": {
+"v": "Perangkat memberi lokasi perkiraan. Konfirmasi, atau ketik suburb/kode pos.",
+"h": "4b4aab6b6b"
+},
+"place_try_english": {
+"v": "Tidak menemukan “{q}”. Coba kode pos (misalnya 3000) atau nama bahasa Inggris, atau pilih di bawah.",
+"h": "56504c340e"
+},
+"place_did_you_mean": {
+"v": "Menggunakan {place}.",
+"h": "6656e873a6"
+},
+"open_gmaps": {
+"v": "Petunjuk arah di Google Maps",
+"h": "34538587d8"
 }
 }

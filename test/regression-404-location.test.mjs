@@ -64,7 +64,7 @@ test("no broken internal links in pages, manifest, service worker precache, or a
   }
   assert.deepEqual(missing, [], "broken internal paths: " + missing.join(", "));
   assert.ok(found.has("404.html") || /404\.html/.test(sw), "404.html is in the precache list");
-  assert.match(sw, /legal-nav-v7/);
+  assert.match(sw, /legal-nav-v8/);
   assert.match(read("app.js"), /NAV_CONFIG\.statusUrl|"data\/status.json"/);
   assert.ok(existsSync(join(root, "data/status.json")));
 });

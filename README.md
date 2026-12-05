@@ -9,7 +9,7 @@ This is **not legal advice**. The site is not a law practice and does not choose
 ## What it does
 1. **Emergency first** (danger now / court in 7 days / eviction letter / held by police): shows 000, Safe Steps, VLA Legal Help or the tenant lines at once.
 2. **What is the problem?** 11 big icon buttons.
-3. **Where are you?** Type a postcode or suburb first (the main option). Multi-suburb postcodes ask for the suburb. “Use my location” is secondary: a fix accurate to 1.5 km or better is used; a coarser fix (common on desktops) is only a suggestion you confirm. A point outside Victoria is not used. The location stays in the browser.
+3. **Where are you?** Type a postcode, suburb, station, landmark or street address first (the main option). A full address such as a street with a suburb or postcode is read on the page (no network call). Multi-suburb postcodes ask for the suburb. “Use my location” is secondary: a fix accurate to 1.5 km or better is used; a coarser fix (common on desktops) is only a suggestion you confirm. A point outside Victoria is not used. The location stays in the browser. Results with an address have a “Directions in Google Maps” link (service address only, never your origin).
 4. **Results (2-3 options + the VLA phone line):** why it was chosen (problem match, distance in km, area), who can use it, cost, how to get help, what happens next, hours with open-now, official links, last-checked date, "Something wrong?" report. Plain badges link to the official page (free, interpreter, Aboriginal service, referral only…). No ratings, no success rates.
 5. **Before you call** checklist (VLA's list), a **what to say** script (English plus your language), generic **time-limit reminders** (Fair Work 21 days), federal and NSW-border routing, a scam warning, and a link-out to **LIV Find Your Lawyer**, the **LIV Accredited Specialist directory** and the **VLSB+C register**. No individual private lawyer is copied or rated.
 6. **Listen** button (browser speech), **Quick exit** button (also double-Escape), 39 languages (see `data-src/i18n-coverage.json`; Arabic, Urdu, Persian, Dari and Pashto are right-to-left).
@@ -29,6 +29,7 @@ Nothing the visitor chooses leaves the browser: no cookies, no storage, no analy
 ```bash
 python3 -m http.server 8000
 python3 tools/build_places.py        # data/vic-postcodes.* from data-src/geonames-AU-vic.tsv (GeoNames, CC BY 4.0)
+python3 tools/build_landmarks.py     # data/vic-landmarks.* + name aliases from the GeoNames AU gazetteer (CC BY 4.0)
 python3 tools/build_services.py      # data/services.* from tools/services-base.json + audited facts
 python3 tools/build_pages.py         # sources.html, about.html, privacy.html from data/services.json
 python3 tools/build_i18n.py translate [lang…]   # draft translations (machine; free tier is slow), then build
@@ -36,4 +37,4 @@ python3 tools/legal-nav-verify.py    # live checks, writes data/status.json
 NODE_PATH=<jsdom dir> node --test test/navigator.test.mjs test/scenarios.test.mjs worker/test/rules.test.mjs
 node --test --test-timeout=60000 test/browser.test.mjs   # needs Google Chrome
 ```
-Data licence note: postcode and suburb data is GeoNames (CC BY 4.0, credit GeoNames, geonames.org); a few outliers were corrected with OpenStreetMap (ODbL). See `sources.md` and the in-site Sources page.
+Data licence note: postcode, suburb, station and landmark data is GeoNames (CC BY 4.0, credit GeoNames, geonames.org); a few postcode outliers were corrected with OpenStreetMap (ODbL). See `sources.md` and the in-site Sources page.

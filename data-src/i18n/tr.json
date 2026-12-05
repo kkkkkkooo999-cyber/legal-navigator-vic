@@ -184,12 +184,12 @@
 "h": "a24ed6fd36"
 },
 "q_place_hint": {
-"v": "Bir posta kodu (3000 gibi) veya semt yazın. Bunu sadece bu sayfada kullanıyoruz.",
-"h": "41e648c255"
+"v": "Posta kodu (örneğin 3000), semt, istasyon, yer veya sokak adresi yazın. Yalnızca bu sayfada kullanılır.",
+"h": "f75139b0a1"
 },
 "place_placeholder": {
-"v": "Posta kodu veya semt",
-"h": "913285c767"
+"v": "Posta kodu, semt, istasyon veya adres",
+"h": "7a29a56abe"
 },
 "place_use": {
 "v": "Buraya yakın yardım bulun",
@@ -228,8 +228,8 @@
 "h": "832dc45255"
 },
 "place_invalid": {
-"v": "Bunu Victoria'da bulamadık. 3000 gibi bir Victoria posta kodu deneyin.",
-"h": "fa0378bf59"
+"v": "“{q}” bulunamadı. Aşağıdan seçin veya Victoria’da bir semt ya da posta kodu ekleyin.",
+"h": "37b7cb6b64"
 },
 "place_not_vic": {
 "v": "Bu posta kodu Victoria'da değil. Bu araç sadece Victoria içindir.",
@@ -1450,5 +1450,25 @@
 "h_westjustice_phone": {
 "v": "Ofisi hafta içi 09:30–13:00 ve 14:00–16:30 saatleri arasında arayın.",
 "h": "16e157672f"
+},
+"loc_approximate": {
+"v": "Cihaz yaklaşık bir konum verdi (±{km} km). Onaylayın veya semt/posta kodu yazın.",
+"h": "4892492031"
+},
+"loc_approximate_unknown": {
+"v": "Cihaz yaklaşık bir konum verdi. Onaylayın veya semt/posta kodu yazın.",
+"h": "4b4aab6b6b"
+},
+"place_try_english": {
+"v": "“{q}” bulunamadı. Posta kodu (örneğin 3000) veya İngilizce semt adı deneyin, ya da aşağıdan seçin.",
+"h": "56504c340e"
+},
+"place_did_you_mean": {
+"v": "{place} kullanılıyor.",
+"h": "6656e873a6"
+},
+"open_gmaps": {
+"v": "Google Haritalar’da yol tarifi",
+"h": "34538587d8"
 }
 }

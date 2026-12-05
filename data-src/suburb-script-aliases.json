@@ -1,0 +1,338 @@
+{
+  "source": "Short, commonly used names for well-known Victorian places in zh, ko, ja, vi and ar, so a typed search can stay on the page. English names match the bundled GeoNames postal-code file.",
+  "aliases": [
+    {
+      "suburb": "Melbourne",
+      "postcode": "3000",
+      "names": [
+        "墨尔本",
+        "墨爾本",
+        "新金山",
+        "멜버른",
+        "メルボルン",
+        "Thành phố Melbourne",
+        "ملبورن",
+        "Мельбурн",
+        "Мелбурн",
+        "Мелбърн"
+      ]
+    },
+    {
+      "suburb": "Maribyrnong",
+      "postcode": "3032",
+      "names": [
+        "麥里比談",
+        "麦里比谈",
+        "麦里比农",
+        "麥里比農",
+        "马里比农",
+        "马里比農",
+        "매리비농",
+        "마리비농",
+        "マリビノン"
+      ]
+    },
+    {
+      "suburb": "Footscray",
+      "postcode": "3011",
+      "names": [
+        "富茨克雷",
+        "福特斯克雷",
+        "풋스크레이",
+        "フットスクレイ"
+      ]
+    },
+    {
+      "suburb": "St Kilda",
+      "postcode": "3182",
+      "names": [
+        "圣基尔达",
+        "聖基爾達",
+        "세인트킬다",
+        "セントキルダ"
+      ]
+    },
+    {
+      "suburb": "Richmond",
+      "postcode": "3121",
+      "names": [
+        "里士满",
+        "里士滿",
+        "리치먼드",
+        "リッチモンド"
+      ]
+    },
+    {
+      "suburb": "Carlton",
+      "postcode": "3053",
+      "names": [
+        "卡尔顿",
+        "卡爾頓",
+        "칼튼",
+        "カールトン"
+      ]
+    },
+    {
+      "suburb": "Brunswick",
+      "postcode": "3056",
+      "names": [
+        "布朗斯维克",
+        "布朗斯維克",
+        "브런즈윅"
+      ]
+    },
+    {
+      "suburb": "Fitzroy",
+      "postcode": "3065",
+      "names": [
+        "菲茨罗伊",
+        "菲茨羅伊",
+        "피츠로이"
+      ]
+    },
+    {
+      "suburb": "Collingwood",
+      "postcode": "3066",
+      "names": [
+        "科林伍德",
+        "콜링우드"
+      ]
+    },
+    {
+      "suburb": "Box Hill",
+      "postcode": "3128",
+      "names": [
+        "博士山",
+        "박스힐",
+        "ボックスヒル"
+      ]
+    },
+    {
+      "suburb": "Springvale",
+      "postcode": "3171",
+      "names": [
+        "史宾威",
+        "史賓威",
+        "스프링베일"
+      ]
+    },
+    {
+      "suburb": "Glen Waverley",
+      "postcode": "3150",
+      "names": [
+        "格林威勒",
+        "格伦韦弗利",
+        "글렌웨이벌리"
+      ]
+    },
+    {
+      "suburb": "Mount Waverley",
+      "postcode": "3149",
+      "names": [
+        "芒特韦弗利",
+        "蒙特韋弗利",
+        "마운트웨이벌리"
+      ]
+    },
+    {
+      "suburb": "Doncaster",
+      "postcode": "3108",
+      "names": [
+        "当卡斯特",
+        "當卡斯特",
+        "돈캐스터"
+      ]
+    },
+    {
+      "suburb": "Point Cook",
+      "postcode": "3030",
+      "names": [
+        "点库克",
+        "點科克",
+        "포인트쿡"
+      ]
+    },
+    {
+      "suburb": "Dandenong",
+      "postcode": "3175",
+      "names": [
+        "丹德农",
+        "丹德農",
+        "단데농",
+        "ダンデノン"
+      ]
+    },
+    {
+      "suburb": "Frankston",
+      "postcode": "3199",
+      "names": [
+        "弗兰克斯顿",
+        "弗蘭克頓",
+        "프랭크스턴"
+      ]
+    },
+    {
+      "suburb": "Geelong",
+      "postcode": "3220",
+      "names": [
+        "吉朗",
+        "질롱",
+        "ジーロング"
+      ]
+    },
+    {
+      "suburb": "Ballarat",
+      "postcode": "3350",
+      "names": [
+        "巴拉瑞特",
+        "발라라트",
+        "バララット"
+      ]
+    },
+    {
+      "suburb": "Bendigo",
+      "postcode": "3550",
+      "names": [
+        "本迪戈",
+        "벤디고",
+        "ベンディゴ"
+      ]
+    },
+    {
+      "suburb": "Sunshine",
+      "postcode": "3020",
+      "names": [
+        "阳光区",
+        "陽光區",
+        "선샤인"
+      ]
+    },
+    {
+      "suburb": "Werribee",
+      "postcode": "3030",
+      "names": [
+        "韦里比",
+        "韋里比",
+        "웨리비"
+      ]
+    },
+    {
+      "suburb": "Broadmeadows",
+      "postcode": "3047",
+      "names": [
+        "布罗德梅多斯",
+        "브로드메도스"
+      ]
+    },
+    {
+      "suburb": "Preston",
+      "postcode": "3072",
+      "names": [
+        "普雷斯顿",
+        "普雷斯頓",
+        "프레스턴"
+      ]
+    },
+    {
+      "suburb": "South Yarra",
+      "postcode": "3141",
+      "names": [
+        "南亚拉",
+        "南亞拉",
+        "사우스야라"
+      ]
+    },
+    {
+      "suburb": "Docklands",
+      "postcode": "3008",
+      "names": [
+        "港区",
+        "港區",
+        "독랜즈"
+      ]
+    },
+    {
+      "suburb": "Southbank",
+      "postcode": "3006",
+      "names": [
+        "南岸",
+        "사우스뱅크"
+      ]
+    },
+    {
+      "suburb": "Cranbourne",
+      "postcode": "3977",
+      "names": [
+        "克兰本",
+        "크랜본"
+      ]
+    },
+    {
+      "suburb": "Berwick",
+      "postcode": "3806",
+      "names": [
+        "贝维克",
+        "貝維克",
+        "버윅"
+      ]
+    },
+    {
+      "suburb": "Pakenham",
+      "postcode": "3810",
+      "names": [
+        "帕肯汉",
+        "帕肯漢",
+        "패큰햄"
+      ]
+    },
+    {
+      "suburb": "Craigieburn",
+      "postcode": "3064",
+      "names": [
+        "克雷吉本",
+        "크레이지번"
+      ]
+    },
+    {
+      "suburb": "Tarneit",
+      "postcode": "3029",
+      "names": [
+        "塔内特",
+        "타닛"
+      ]
+    },
+    {
+      "suburb": "Shepparton",
+      "postcode": "3630",
+      "names": [
+        "谢珀顿",
+        "謝珀頓",
+        "셰퍼턴"
+      ]
+    },
+    {
+      "suburb": "Mildura",
+      "postcode": "3500",
+      "names": [
+        "米尔迪拉",
+        "밀두라"
+      ]
+    },
+    {
+      "suburb": "Wodonga",
+      "postcode": "3690",
+      "names": [
+        "沃东加",
+        "워동가"
+      ]
+    },
+    {
+      "suburb": "Ringwood",
+      "postcode": "3134",
+      "names": [
+        "灵伍德",
+        "링우드"
+      ]
+    }
+  ]
+}

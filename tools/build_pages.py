@@ -57,7 +57,7 @@ We are <strong>not a law firm</strong>. We are <strong>not a government service<
 '''
 # ---------- privacy
 privacy = f'''
-<p class="muted">Last updated: 3 December 2026</p>
+<p class="muted">Last updated: 5 December 2026</p>
 <h2>The short version</h2>
 <ul>
 <li>We do not collect your personal information. The page runs in your browser.</li>
@@ -66,14 +66,14 @@ privacy = f'''
 <li>We do not store what you type or choose, not even in your browser (the language you pick is not saved either).</li>
 </ul>
 <h2>Place search and “Use my location”</h2>
-<p>Postcode and suburb search uses a list that is part of the page. If you tap “Use my location”, your browser asks you first. The position is used on your device to find the nearest postcode area and is never sent anywhere. You can type a postcode instead.</p>
+<p>You can type a postcode, a suburb, a train station, a landmark, or a street address (for example a street name with a suburb or postcode). This search uses a list that is part of the page. Nothing you type is sent to us or to anyone else. If you tap “Use my location”, your browser asks you first. The position is used on your device to find the nearest postcode area and is never sent anywhere.</p>
 <h2>The page, hosting and your device</h2>
 <p>The site is hosted on GitHub Pages. When you open the site, GitHub’s servers receive your request in the normal way, as for any web page, and may keep technical logs (for example your IP address). We do not receive those logs and we cannot see who visits. See GitHub’s privacy statement for details.</p>
 <p>If you install the site or open it more than once, your browser may keep a copy of the site files on your device (a “service worker” cache) so that it loads faster and may open with no internet. It contains the public lists only, not your choices. You can clear it in your browser settings.</p>
 <h2>Reporting a mistake</h2>
 <p>If you tap “Something wrong?” or “Report a mistake”, your email app opens with a message that has only the service ID (for example “Service ID: fls-fitzroy”). Nothing is sent until you press send. Your email address will be visible to us if you send it. Please do not write your story. We use reports only to fix the list. The GitHub option creates a public page, so do not write anything private there.</p>
 <h2>Links to other sites</h2>
-<p>Phone numbers and website links go to the service’s own site, or to TIS National, the Law Institute of Victoria, the Fair Work Commission, OpenStreetMap or LawDepot. Those sites have their own privacy rules. Once you leave this page, we do not control them.</p>
+<p>Phone numbers and website links go to the service’s own site, or to TIS National, the Law Institute of Victoria, the Fair Work Commission, OpenStreetMap, Google Maps (if you tap Directions; the link contains only the service address, never your location) or LawDepot. Those sites have their own privacy rules. Once you leave this page, we do not control them.</p>
 <h2>Children and sensitive situations</h2>
 <p>The “Quick exit” button opens a weather website in a new tab and clears the answers on this page. It cannot clear your browser history: close the tab or use a private window if you need to hide that you visited.</p>
 <h2>Contact</h2>
@@ -110,7 +110,8 @@ sources = f'''
 <h2>Postcodes, suburbs and distances</h2>
 <ul>
 <li>Postcode, suburb and council data: {a('https://www.geonames.org/', 'GeoNames')} postal code data for Australia, licence {a('https://creativecommons.org/licenses/by/4.0/', 'Creative Commons Attribution 4.0')}. A small number of places that GeoNames put in the wrong part of the state were corrected with {a('https://www.openstreetmap.org/copyright', '© OpenStreetMap contributors')} data (licence ODbL).</li>
-<li>Service addresses were turned into map points using OpenStreetMap Nominatim, once, ahead of time. Nothing about you is looked up when you use the site.</li>
+<li>Train stations and landmarks used in place search: GeoNames Australia gazetteer (same licence, CC BY 4.0; credit GeoNames, www.geonames.org). Each point is matched to a bundled suburb and postcode. A short list of common names in other languages for well-known suburbs is included so a typed search can stay on the page.</li>
+<li>Service addresses were turned into map points using OpenStreetMap Nominatim, once, ahead of time. Nothing about you is looked up when you use the site. “Directions in Google Maps” is a link only (no map is loaded on this page, and your location is not put in the link).</li>
 <li>A distance is a straight line from the middle of your postcode or suburb to the service. It is an estimate (“about 5 km”). It is not a travel distance, and it can be off by several kilometres for large postcodes.</li>
 <li>Which council area a place is in comes from the GeoNames file. A few services help only people in certain council areas or suburbs. If we cannot be sure you are in the area, the service moves to “Not sure these match” and is never shown first.</li>
 </ul>

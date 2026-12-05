@@ -108,7 +108,8 @@ The old check script reported 43 of 47 services as failed. All 43 were false ala
 - One postcode can have many suburbs. The tool asks the person to pick a suburb, or to type their suburb, or to keep using the postcode only (then it uses the middle of the postcode area and says distances can be off).
 - “Use my location”: the accuracy is shown. If the accuracy is worse than 5 km, or the point is outside Victoria, it is **not used** and the person is asked for a postcode.
 - Council area (LGA) is one value per suburb from GeoNames (the council now named Merri-bek is called that). Border suburbs can be wrong. Rules for services that only help people in an area (“must live, work or study in …”): the service is shown as a main result only if the place is in the area; if the place is within 12 km of the area but not in it, the service is moved to “Not sure these match” and is never first; farther away it is hidden. Moonee Valley Legal Service also uses the council’s official suburb list (https://www.vic.gov.au/know-your-council-moonee-valley-city-council).
-- All lookups run in the browser against `data/vic-postcodes.js`. No geocoding service is called while the site is used.
+- Train stations and landmarks for typed search: **GeoNames Australia gazetteer** (same AU dump, licence **CC BY 4.0**, credit GeoNames, www.geonames.org), filtered to Victoria (`data-src/geonames-AU-vic-landmarks.tsv`) and snapped to a bundled suburb/postcode. A short hand list of commonly used names in Chinese, Korean, Japanese, Vietnamese and Arabic for well-known suburbs is in `data-src/suburb-script-aliases.json`.
+- All lookups run in the browser against `data/vic-postcodes.js`, `data/vic-landmarks.js` and `data/vic-name-aliases.js`. No geocoding service is called while the site is used. “Directions in Google Maps” is an ordinary link with only the service address (never the visitor’s origin).
 
 ## Language ranking (recent data, not only the 2021 Census)
 

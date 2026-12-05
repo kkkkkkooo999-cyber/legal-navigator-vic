@@ -1,6 +1,6 @@
 /* Service worker: static files only (no user data). Network first so data stays fresh; cache is the offline fallback. */
-const CACHE = "legal-nav-v7";
-const FILES = ["./", "index.html", "about.html", "privacy.html", "sources.html", "404.html", "style.css", "config.js", "app.js", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "manifest.webmanifest", "icon.svg", "data/services.js", "data/vic-postcodes.js", "data/i18n.js", "data/status.json"];
+const CACHE = "legal-nav-v8";
+const FILES = ["./", "index.html", "about.html", "privacy.html", "sources.html", "404.html", "style.css", "config.js", "app.js", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "manifest.webmanifest", "icon.svg", "data/services.js", "data/vic-postcodes.js", "data/vic-landmarks.js", "data/vic-name-aliases.js", "data/i18n.js", "data/status.json"];
 function isNavigate(req) {
   if (req.mode === "navigate") return true;
   const accept = req.headers.get("accept") || "";

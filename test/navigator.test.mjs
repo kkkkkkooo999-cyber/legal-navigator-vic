@@ -419,7 +419,7 @@ test("quick exit button exists and double Escape triggers it", () => {
 test("manifest, icons and service worker files exist and agree", () => {
   const m = JSON.parse(read("manifest.webmanifest"));
   assert.equal(m.display, "standalone"); assert.ok(m.icons.some((i) => i.sizes === "192x192") && m.icons.some((i) => i.sizes === "512x512") && m.icons.some((i) => i.purpose === "maskable"));
-  const sw = read("sw.js"); for (const f of ["index.html", "app.js", "style.css", "data/services.js", "data/vic-postcodes.js", "data/i18n.js", "data/status.json"]) assert.ok(sw.includes(`"${f}"`), f);
+  const sw = read("sw.js"); for (const f of ["index.html", "app.js", "style.css", "data/services.js", "data/vic-postcodes.js", "data/vic-landmarks.js", "data/vic-name-aliases.js", "data/i18n.js", "data/status.json"]) assert.ok(sw.includes(`"${f}"`), f);
 });
 test("CSS has a 360px-friendly layout: viewport meta, 44px+ buttons, no fixed widths over 360px", () => {
   const css = read("style.css"), html = read("index.html");

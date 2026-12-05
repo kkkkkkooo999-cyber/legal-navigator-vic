@@ -129,7 +129,7 @@ test("PWA: service worker installs and the app works fully offline", async () =>
   await sleep(1500); // let precache finish
   const names = await ev("caches.keys().then(k=>k.length)"); assert.ok(names >= 1);
   const cached = await ev(`(async()=>{const c=await caches.open((await caches.keys())[0]);return (await c.keys()).map(r=>new URL(r.url).pathname)})()`);
-  for (const f of ["/index.html", "/app.js", "/style.css", "/data/services.js", "/data/vic-postcodes.js", "/data/i18n.js", "/manifest.webmanifest", "/data/status.json"]) assert.ok(cached.includes(f), "precached " + f);
+  for (const f of ["/index.html", "/app.js", "/style.css", "/data/services.js", "/data/vic-postcodes.js", "/data/vic-landmarks.js", "/data/vic-name-aliases.js", "/data/i18n.js", "/manifest.webmanifest", "/data/status.json"]) assert.ok(cached.includes(f), "precached " + f);
   await cdp("Network.emulateNetworkConditions", { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
   await goto(ORIGIN + "/");
   await click("#urgent-none"); await click('[data-cat="housing"]');

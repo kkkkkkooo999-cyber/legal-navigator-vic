@@ -23,7 +23,7 @@ export const VirtualConsole = __jsdom.VirtualConsole;
 
 export function pageHtml() {
   let html = readFileSync(join(root, "index.html"), "utf8");
-  for (const f of ["data/services.js", "data/vic-postcodes.js", "data/i18n.js", "app.js"]) {
+  for (const f of ["data/services.js", "data/vic-postcodes.js", "data/vic-landmarks.js", "data/vic-name-aliases.js", "data/i18n.js", "app.js"]) {
     const js = readFileSync(join(root, f), "utf8");
     html = html.replace(`<script src="${f}"></script>`, () => `<script>\n${js}\n</script>`);
   }
