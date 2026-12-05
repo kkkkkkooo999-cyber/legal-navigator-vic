@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Makine çevirisi. İngilizce orijinal metindir. Sözlü tercümana mı ihtiyacınız var? 131 450'yi arayın (ücretsiz, 24 saat).",
-"h": "4fdc391ef0"
+"v": "Bu sayfa makine çevirisidir. Bilgisayar tarafından yapılmıştır. Kimse kontrol etmediği için hatalar olabilir. İngilizce orijinal metindir. Sözlü tercümana mı ihtiyacınız var? 131 450'yi arayın (ücretsiz, 24 saat).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Hemen tavsiye alın",
-"h": "3352578a79"
+"v": "Tahliye bildirimi hakkında kimi aramalı",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Legal Help'i arayın. Bu kiracı tavsiye hatları Fitzroy Legal Service tarafından listelenmiştir:",
-"h": "ba5da2aa88"
+"v": "Yapabiliyorsanız ikisini de arayın. İkisi de ücretsizdir. Erken arayın.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Özel kiralama: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Tenants Victoria'yı arayın (kiracılar)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Sosyal konut veya pansiyon: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Tenants Victoria'yı arayın (sosyal veya toplum konutu, pansiyon)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Legal Help'i arayın",
-"h": "94b49075d6"
+"v": "Polis tarafından tutulmak",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Legal Help'i arayın. Bir aile üyesi veya bir çalışan sizin yerinize arayabilir. Legal Help hafta içi 08:00 - 18:00 saatleri arasında açıktır.",
-"h": "00e31b03ab"
+"v": "Siz veya tanıdığınız biri polisle birlikte. Bir aile üyesi veya bir çalışan sizin yerinize arayabilir.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help şu an kapalı. Bir sonraki açılış saatinde arayın. Birisi tehlikedeyse 000'ı arayın.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Bu posta kodu birden fazla semti kapsıyor. Daha iyi mesafeler için kendinizinkini seçin:",
-"h": "250082f685"
+"v": "Bu posta kodu birden fazla semti kapsıyor. Daha doğru bir mesafe için semtinize dokunun.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Semtim burada yok",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Mesafeler {place} merkezinden hesaplanmıştır. {km} km kadar sapma olabilir.",
-"h": "292a442b60"
+"v": "Mesafeler {place} merkezinden tahminidir. {km} km kadar sapma olabilir.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Bunlardan herhangi biri size uyuyor mu? (isteğe bağlı)",
@@ -464,8 +464,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Bir akşam geç saate kadar açık",
-"h": "c69b54f7f3"
+"v": "Geç açık",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Mahkemede nöbetçi avukat",
@@ -620,8 +620,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "{place} yerinden yaklaşık {km} km uzakta (kuş uçuşu)",
-"h": "c561d78d7d"
+"v": "{place} merkezinden yaklaşık {km} km uzaklıkta (düz hat, tahmini)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Tüm Victoria için telefon hizmeti",
@@ -884,16 +884,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "“Bir sorun mu var?” kısmına basarsanız, bir GitHub sayfası açılır. Orada sadece hizmetin adı ve konu bulunur. Hikayenizi oraya yazmayın. GitHub başka bir şirket tarafından yönetilir.",
-"h": "fbb920d639"
+"v": "“Bir sorun mu var?” düğmesine dokunursanız, sadece hizmet kimliğini içeren bir mesajla e-posta uygulamanız açılır. Siz gönder tuşuna basana kadar hiçbir şey gönderilmez. Hikayenizi veya kişisel bilgilerinizi yazmayın. İsterseniz, bunun yerine herkese açık bir GitHub sayfası vardır. GitHub başka bir şirket tarafından yönetilmektedir.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Telefonunuza ekleyin",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Ana ekranınıza ekleyin. İnternet yokken de çalışır.",
-"h": "d03c2ab381"
+"v": "Tek dokunuşla açmak için ana ekranınıza ekleyin. İnternet ile bir kez açtıktan sonra, internet olmadan da açılabilir. Bunu sadece Chrome tarayıcısında test ettik. Aramalar hala telefon sinyali gerektirir.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Uygulamayı yükle",
@@ -992,8 +992,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "The Law Institute of Victoria (LIV) ilk 30 dakikayı ücretsiz verir. O sürede tavsiye verilmez. Sonra avukat ücreti söyler.",
-"h": "7c450ce551"
+"v": "LIV Find Your Lawyer hizmeti bir yönlendirme hizmetidir. Hukuki bir hizmet değildir. E-posta ile 3 adede kadar yönlendirme mektubu alabilirsiniz. Her mektup, bir LIV üyesi firma ile 30 dakikaya kadar ücretsiz görüşme sağlar. O görüşmede avukat hukuki tavsiye vermez. Sorununuz, sonraki adımlar ve ücretler hakkında konuşursunuz. Ondan sonraki her türlü tavsiye veya iş, firmanın normal ücretleri üzerinden faturalandırılır. Mektubu görüşmeden önce veya görüşme sırasında gösterin.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "LIV aramasında şunları seçebilirsiniz: dil, mesai saatleri dışı, ücretsiz veya gönüllü (pro bono), kazanmazsan ödeme yok ve Uzman Avukat.",
@@ -1116,8 +1116,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Veriler son kontrol tarihi: {date}. Canlı kontroller her gece çalışır.",
-"h": "66379279db"
+"v": "Hizmet detayları en son {date} tarihinde kontrol edildi.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Bu hukuki tavsiye değildir. Bu site bir hukuk bürosu değildir.",
@@ -1230,5 +1230,225 @@
 "fit_title": {
 "v": "Bunlardan herhangi biri size uyuyor mu? (isteğe bağlı)",
 "h": "e64af7e35f"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria kiracılar içindir. Ücretsiz bir toplum hukuk merkezidir. Telefon hatları: hafta içi 09:30–12:30 ve 14:30–16:30 arası. Salı günleri 18:30'a kadar açıktır.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help her türlü hukuki sorun içindir. Hafta içi sabah 8'den akşam 6'ya kadar açıktır.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "2 telefon görüşmesi yapma hakkınız vardır: biri avukatla, diğeri bir arkadaş veya akrabayla. Polis size özel bir alan vermelidir.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Sorulardan önce bir avukatla konuşmayı isteyebilirsiniz. Görüşmenin bitmesini beklemeyin.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "İngilizceyi iyi anlamıyorsanız, uzman bir tercüman isteyebilirsiniz. Polis ödemesini yapar. Akrabanız olmamalıdır.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Aborjin veya Torres Strait Adalı iseniz, polis Victorian Aboriginal Legal Service (VALS) kurumuna haber vermelidir. VALS'ın 24 saatlik gözaltı hizmeti vardır.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "VALS'ı arayın (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help mesai saatleri içinde sizinle konuşabilir. Bazı özel avukatlar mesai saatleri dışında cevap verir.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Kaynak: Victoria Legal Aid, Tutuklanmak",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "{place} için aramayı başlattık. Daha doğru bir mesafe istiyorsanız aşağıdan semtinize dokunun.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "{place} için sonuçlar gösteriliyor. Değiştirmek için farklı bir semte dokunun.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Tüm hizmetleri gör",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Listelediğimiz tüm hizmetler",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "İsim, semt veya posta kodu ile arayın. Bu liste konumunuzu kullanmaz.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Ara",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Konu",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Herhangi bir konu",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Nerede",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Herhangi bir yer",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Telefon veya çevrimiçi, tüm Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Ziyaret edebileceğiniz bir ofis",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} hizmet",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Eşleşen hizmet yok. Daha az kelime deneyin.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Aynı telefon numarasına sahip diğer ofisler: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Sesli okunuyor…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Bu tarayıcı sesli okuyamıyor. Başka bir tarayıcı deneyin.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Uo Automation Lab tarafından bağımsız bir proje. Biz bir hukuk firması değiliz. Biz bir devlet hizmeti değiliz.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Hakkımızda ve iletişim",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Gizlilik politikası",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Çeviriler bilgisayar tarafından yapılmıştır. Kimse kontrol etmemiştir. İngilizce orijinal metindir.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "yaklaşık {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "bugün {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "yarın ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Yeni randevular: {v}. Bu, {date} tarihinde web sitelerinde yer almıştır. Değişmiş olabilir.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Bir bilgisayar ayrıca her web sitesini ve telefon numarasını bir programa göre kontrol eder. Yeni çalışma saatleri gibi her değişikliği göremez. Lütfen onaylamak için arayın.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "E-posta ile hata bildirin",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "veya GitHub üzerinde (herkese açık)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "E-posta sadece hizmet kimliği ile açılır. Hikayenizi veya kişisel bilgilerinizi yazmayın.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 hafta",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 hafta",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 iş günü",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 gün",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Semtinizi yazın",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Semtiniz listede yok mu? Aşağıya yazın. Sadece posta kodu ile devam edebilirsiniz. O zaman posta kodu alanının ortasını kullanırız.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Bu semti kullan",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Sadece posta kodunu kullanmaya devam et",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Victoria'da bu semti bulamadık. Yazımı kontrol edin veya sadece posta kodu ile devam edin.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "{v} değerinden fazla",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 dakika",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Her kiracı için ücretsiz hukuki bilgi. Uygunluk durumunuza göre hukuki tavsiye (bir adet 30 dakikalık telefon randevusu). Yardım hattı karar verir.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Geç açık: {day} - {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Akşam: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Bu ücretli seçenektir. Ücretsiz hizmetler ve ücretsiz Legal Help telefon hattı önce listelenmiştir.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Ofisi hafta içi 09:30–13:00 ve 14:00–16:30 saatleri arasında arayın.",
+"h": "16e157672f"
 }
 }

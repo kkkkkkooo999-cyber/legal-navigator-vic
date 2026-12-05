@@ -40,8 +40,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Ang Law Institute of Victoria (LIV) ay nagbibigay ng libreng unang 30 minuto. Walang advice na ibibigay sa oras na iyon. Pagkatapos, sasabihin ng lawyer ang bayad.",
-"h": "7c450ce551"
+"v": "Ang LIV Find Your Lawyer service ay isang referral service. Hindi ito legal na serbisyo. Maaari kang makakuha ng hanggang 3 referral letter sa pamamagitan ng email. Ang bawat sulat ay nagbibigay sa iyo ng libreng meeting na hanggang 30 minuto kasama ang isang LIV member firm. Sa meeting na iyon, hindi nagbibigay ng legal na payo ang abogado. Pag-uusapan ninyo ang iyong problema, ang mga susunod na hakbang at ang mga bayad. Anumang payo o trabaho pagkatapos nito ay sisingilin ayon sa normal na bayad ng firm. Ipakita ang sulat bago o sa oras ng meeting.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Sa LIV search, maaari kang pumili: wika, pagkatapos ng oras ng trabaho, libre o pro bono, no win no fee, at Accredited Specialist.",
@@ -164,8 +164,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Huling sinuri ang data: {date}. May mga live check tuwing gabi.",
-"h": "66379279db"
+"v": "Ang mga detalye ng serbisyo ay huling na-check noong {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Hindi ito legal advice. Ang site na ito ay hindi isang law practice.",
@@ -464,8 +464,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Bukas hanggang gabi",
-"h": "c69b54f7f3"
+"v": "Bukas nang huli",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Duty lawyer sa korte",
@@ -572,8 +572,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Salin ng makina. Ingles ang orihinal. Kailangan ng tagasalin ng salita? Tumawag sa 131 450 (libre, 24 oras).",
-"h": "4fdc391ef0"
+"v": "Ang pahinang ito ay isinalin ng computer. Isang computer ang gumawa nito. Walang taong nag-check nito, kaya maaaring may mga mali. Ang Ingles ang orihinal. Kailangan ng interpreter na nagsasalita? Tumawag sa 131 450 (libre, 24 oras).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Mabilis na pag-alis",
@@ -656,28 +656,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Kumuha ng payo ngayon",
-"h": "3352578a79"
+"v": "Sino ang tatawagan tungkol sa abiso para umalis",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Tumawag sa Legal Help. Ang mga linya para sa payo sa nangungupahan ay mula sa Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Tumawag sa dalawa kung kaya mo. Parehong libre. Tumawag nang maaga.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Nangungupahan nang pribado: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Tumawag sa Tenants Victoria (mga nangungupahan)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Pampublikong pabahay o rooming house: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Tumawag sa Tenants Victoria (pampubliko o community housing, rooming house)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Tumawag sa Legal Help",
-"h": "94b49075d6"
+"v": "Hawak ng pulis",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Tumawag sa Legal Help. Pwedeng tumawag para sa iyo ang isang miyembro ng pamilya o manggagawa. Bukas ang Legal Help mula 8am hanggang 6pm sa mga araw ng linggo.",
-"h": "00e31b03ab"
+"v": "Ikaw o ang taong kakilala mo ay kasama ng pulis. Ang kapamilya o worker ay maaaring tumawag para sa iyo.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Sarado na ang Legal Help ngayon. Tumawag sa susunod na oras ng pagbubukas. Kung may taong nasa panganib, tumawag sa 000.",
@@ -808,8 +808,8 @@
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Ang mga distansya ay mula sa gitna ng {place}. Maaaring mag-iba ito nang hanggang {km} km.",
-"h": "292a442b60"
+"v": "Ang mga distansya ay pagtatantya mula sa gitna ng {place}. Maaari itong magbago ng hanggang {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Angkop ba sa iyo ang alinman dito? (opsyonal)",
@@ -884,16 +884,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Kung pipindutin mo ang “May maling bagay?”, magbubukas ang isang pahina ng GitHub. Taglay lang nito ang pangalan ng serbisyo at ang paksa. Huwag i-type ang iyong kuwento doon. Ang GitHub ay pinapatakbo ng ibang kumpanya.",
-"h": "fbb920d639"
+"v": "Kung i-tap mo ang “Something wrong?”, magbubukas ang iyong email app na may mensaheng may service ID lang. Walang ipapadala hangga't hindi mo pinipindot ang send. Huwag isulat ang iyong kwento o personal na detalye. Kung gusto mo, may pampublikong GitHub page sa halip. Ang GitHub ay pinapatakbo ng ibang kumpanya.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Ilagay ito sa iyong telepono",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Idagdag ito sa iyong home screen. Gumagana rin ito kahit walang internet.",
-"h": "d03c2ab381"
+"v": "Idagdag ito sa iyong home screen para mabuksan sa isang tap. Pagkatapos mong buksan ito nang isang beses gamit ang internet, maaari na rin itong bumukas nang walang internet. Sinubukan lang namin ito sa Chrome browser. Ang mga tawag ay nangangailangan pa rin ng signal ng telepono.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "I-install ang app",
@@ -1012,8 +1012,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Mga {km} km mula sa {place} (direktang linya)",
-"h": "c561d78d7d"
+"v": "Mga {km} km mula sa gitna ng {place} (tuwid na linya, isang pagtatantya)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Serbisyo sa telepono para sa buong Victoria",
@@ -1286,5 +1286,173 @@
 "h_westjustice_phone": {
 "v": "Tawagan ang opisina mula 9:30am–1:00pm at 2:00pm–4:30pm tuwing araw ng trabaho.",
 "h": "16e157672f"
+},
+"evict_tv_who": {
+"v": "Ang Tenants Victoria ay para sa mga nangungupahan. Ito ay isang libreng community legal centre. Mga linya ng telepono: weekdays 9:30am–12:30pm at 2:30pm–4:30pm. Bukas ang Martes hanggang 6:30pm.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Ang Victoria Legal Aid Legal Help ay para sa anumang problemang legal. Bukas mula 8am hanggang 6pm tuwing weekdays.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "May karapatan kang tumawag ng 2 beses: isa sa abogado at isa sa kaibigan o kamag-anak. Dapat bigyan ka ng pulis ng pribadong lugar.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Maaari kang humiling na makausap ang abogado bago ang anumang tanong. Huwag maghintay hanggang matapos ang interview.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Kung hindi mo naiintindihan nang mabuti ang Ingles, maaari kang humingi ng qualified interpreter. Ang pulis ang magbabayad nito. Hindi ito dapat kamag-anak.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Kung ikaw ay Aboriginal o Torres Strait Islander, dapat sabihan ng pulis ang Victorian Aboriginal Legal Service (VALS). Ang VALS ay may 24-oras na serbisyo para sa mga nasa kustodiya.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Tumawag sa VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Ang Victoria Legal Aid Legal Help ay maaaring makausap sa oras ng trabaho. Ang ilang pribadong abogado ay sumasagot pagkatapos ng oras ng trabaho.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Source: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"see_all": {
+"v": "Tingnan ang lahat ng serbisyo",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Lahat ng serbisyong nakalista namin",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Maghanap ayon sa pangalan, suburb o postcode. Ang listahang ito ay hindi gumagamit ng iyong lugar.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Maghanap",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Paksa",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Anumang paksa",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Saan",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Kahit saan",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Telepono o online, buong Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Opisina na maaari mong puntahan",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} serbisyo",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Walang tugmang serbisyo. Subukan ang mas kaunting salita.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Ibang opisina na may parehong numero ng telepono: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Binabasa nang malakas…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Hindi kayang magbasa nang malakas ng browser na ito. Subukan ang ibang browser.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Isang independent na proyekto ng Uo Automation Lab. Hindi kami law firm. Hindi kami serbisyo ng gobyerno.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Tungkol sa amin at contact",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Patakaran sa privacy",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Ang mga salin ay ginawa ng computer. Walang taong nag-check nito. Ang Ingles ang orihinal.",
+"h": "492e9ce0f6"
+},
+"km_about": {
+"v": "mga {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "ngayon {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "bukas ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Ang mga bagong appointment ay sa: {v}. Ito ay nasa kanilang website noong {date}. Maaaring nagbago na ito.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Ang computer din ang nag-che-check sa bawat website at numero ng telepono ayon sa schedule. Hindi nito nakikita ang bawat pagbabago, gaya ng bagong oras ng pagbubukas. Mangyaring tumawag para kumpirmahin.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "I-report ang mali sa pamamagitan ng email",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "o sa GitHub (pampubliko)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Magbubukas ang email na may service ID lang. Huwag isulat ang iyong kwento o personal na detalye.",
+"h": "04082805e7"
+},
+"w_more_than": {
+"v": "higit sa {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 minuto",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Libreng legal na impormasyon para sa bawat nangungupahan. Legal na payo (isang 30-minutong appointment sa telepono) kung ikaw ay kwalipikado. Ang help line ang magpapasya.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Bukas nang huli: {day} hanggang {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Gabi: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Ito ang bayad na opsyon. Ang mga libreng serbisyo at ang libreng Legal Help phone line ang unang nakalista.",
+"h": "63cba78633"
 }
 }

@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Maschinelle Übersetzung. Das englische Original ist maßgeblich. Benötigen Sie einen Dolmetscher? Rufen Sie 131 450 an (kostenlos, 24 Stunden).",
-"h": "4fdc391ef0"
+"v": "Diese Seite ist eine maschinelle Übersetzung. Ein Computer hat sie erstellt. Niemand hat sie geprüft, daher kann sie Fehler enthalten. Das englische Original ist maßgeblich. Benötigen Sie einen Dolmetscher? Rufen Sie 131 450 an (kostenlos, 24 Stunden).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Holen Sie sich jetzt Rat",
-"h": "3352578a79"
+"v": "Wen Sie bei einer Räumungsaufforderung anrufen können",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Rufen Sie Legal Help an. Diese Beratungsstellen für Mieter wurden vom Fitzroy Legal Service aufgelistet:",
-"h": "ba5da2aa88"
+"v": "Rufen Sie beide an, wenn Sie können. Beide sind kostenlos. Rufen Sie früh an.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Private Miete: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Rufen Sie Tenants Victoria an (Mieter)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Sozialwohnung oder Zimmervermietung: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Rufen Sie Tenants Victoria an (öffentlicher oder sozialer Wohnungsbau, Zimmervermietung)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Rufen Sie Legal Help an",
-"h": "94b49075d6"
+"v": "Von der Polizei festgehalten",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Rufen Sie Legal Help an. Ein Familienmitglied oder ein Mitarbeiter kann für Sie anrufen. Legal Help ist wochentags von 8 bis 18 Uhr geöffnet.",
-"h": "00e31b03ab"
+"v": "Sie oder eine Person, die Sie kennen, ist bei der Polizei. Ein Familienmitglied oder ein Mitarbeiter kann für Sie anrufen.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help hat jetzt geschlossen. Rufen Sie zu den nächsten Öffnungszeiten an. Wenn jemand in Gefahr ist, rufen Sie 000 an.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Diese Postleitzahl umfasst mehrere Vororte. Wählen Sie Ihren für genauere Entfernungen aus:",
-"h": "250082f685"
+"v": "Diese Postleitzahl umfasst mehr als einen Vorort. Tippen Sie auf Ihren Vorort für eine genauere Entfernung.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Mein Vorort ist nicht dabei",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Die Entfernungen beziehen sich auf die Mitte von {place}. Sie können bis zu {km} km abweichen.",
-"h": "292a442b60"
+"v": "Entfernungen sind Schätzungen von der Mitte von {place}. Sie können bis zu {km} km abweichen.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Trifft etwas davon auf Sie zu? (optional)",
@@ -340,8 +340,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Etwa {km} km von {place} entfernt (Luftlinie)",
-"h": "c561d78d7d"
+"v": "Etwa {km} km von der Mitte von {place} entfernt (Luftlinie, eine Schätzung)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Telefondienst für ganz Victoria",
@@ -744,8 +744,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Einen Abend lang spät geöffnet",
-"h": "c69b54f7f3"
+"v": "Lange geöffnet",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Anwalt vor Gericht",
@@ -880,8 +880,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Das Law Institute of Victoria (LIV) bietet die ersten 30 Minuten kostenlos an. In dieser Zeit gibt es keine Beratung. Danach nennt der Anwalt die Gebühr.",
-"h": "7c450ce551"
+"v": "Der LIV Find Your Lawyer Dienst ist ein Vermittlungsdienst. Es ist kein Rechtsdienst. Sie können bis zu 3 Überweisungsschreiben per E-Mail erhalten. Jeder Brief gibt Ihnen ein kostenloses Treffen von bis zu 30 Minuten mit einer Kanzlei, die Mitglied bei LIV ist. Bei diesem Treffen gibt der Anwalt keine Rechtsberatung. Sie sprechen über Ihr Problem, die nächsten Schritte und die Gebühren. Jede Beratung oder Arbeit danach wird zu den normalen Gebühren der Kanzlei berechnet. Zeigen Sie den Brief vor oder während des Treffens.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "In der LIV-Suche können Sie wählen: Sprache, außerhalb der Geschäftszeiten, kostenlos oder pro bono, kein Erfolg keine Gebühr und akkreditierter Spezialist.",
@@ -1004,8 +1004,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Daten zuletzt geprüft: {date}. Live-Prüfungen laufen jede Nacht.",
-"h": "66379279db"
+"v": "Die Dienstdetails wurden zuletzt am {date} überprüft.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Dies ist keine Rechtsberatung. Diese Seite ist keine Anwaltskanzlei.",
@@ -1164,16 +1164,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Wenn du auf „Etwas stimmt nicht?“ tippst, öffnet sich eine GitHub Seite. Dort stehen nur der Name des Dienstes und das Thema. Schreibe dort nicht deine Geschichte auf. GitHub wird von einer anderen Firma betrieben.",
-"h": "fbb920d639"
+"v": "Wenn Sie auf „Etwas stimmt nicht?“ tippen, öffnet sich Ihre E-Mail-App mit einer Nachricht, die nur die Dienst-ID enthält. Nichts wird gesendet, bevor Sie auf Senden drücken. Schreiben Sie nicht Ihre Geschichte oder persönliche Daten hinein. Wenn Sie möchten, gibt es stattdessen eine öffentliche GitHub-Seite. GitHub wird von einem anderen Unternehmen betrieben.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Auf dein Handy laden",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Füge es zu deinem Startbildschirm hinzu. Es funktioniert auch ohne Internet.",
-"h": "d03c2ab381"
+"v": "Fügen Sie es Ihrem Startbildschirm hinzu, um es mit einem Tippen zu öffnen. Nachdem Sie es einmal mit Internet geöffnet haben, kann es sich auch ohne Internet öffnen. Wir haben dies nur im Chrome-Browser getestet. Für Anrufe benötigen Sie weiterhin ein Handysignal.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "App installieren",
@@ -1230,5 +1230,225 @@
 "docs_lawdepot": {
 "v": "LawDepot Vorlagen (wir erhalten vielleicht eine Provision)",
 "h": "fee45f1f02"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria ist für Mieter. Es ist ein kostenloses juristisches Gemeindezentrum. Telefonzeiten: werktags 9:30–12:30 Uhr und 14:30–16:30 Uhr. Dienstags bis 18:30 Uhr geöffnet.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help ist für jedes rechtliche Problem. Geöffnet werktags von 8 bis 18 Uhr.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Sie haben das Recht auf 2 Telefonanrufe: einen zu einem Anwalt und einen zu einem Freund oder Verwandten. Die Polizei muss Ihnen einen privaten Raum geben.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Sie können verlangen, vor allen Fragen mit einem Anwalt zu sprechen. Warten Sie nicht, bis das Gespräch vorbei ist.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Wenn Sie Englisch nicht gut verstehen, können Sie einen qualifizierten Dolmetscher verlangen. Die Polizei bezahlt dafür. Es darf kein Verwandter sein.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Wenn Sie Aborigine oder Torres-Strait-Insulaner sind, muss die Polizei den Victorian Aboriginal Legal Service (VALS) informieren. VALS hat einen 24-Stunden-Dienst für Inhaftierte.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Rufen Sie VALS an (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help kann während der Geschäftszeiten mit Ihnen sprechen. Einige private Anwälte antworten auch außerhalb der Geschäftszeiten.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Quelle: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Wir haben die Suche für {place} gestartet. Tippen Sie unten auf Ihren Vorort, wenn Sie eine genauere Entfernung wünschen.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Ergebnisse für {place} werden angezeigt. Tippen Sie auf einen anderen Vorort, um zu wechseln.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Alle Dienste anzeigen",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Alle Dienste, die wir auflisten",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Suche nach Name, Vorort oder Postleitzahl. Diese Liste verwendet nicht Ihren Standort.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Suchen",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Thema",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Jedes Thema",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Wo",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Überall",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Telefonisch oder online, ganz Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Ein Büro, das Sie besuchen können",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} Dienste",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Kein Dienst passt. Versuchen Sie es mit weniger Wörtern.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Andere Büros mit derselben Telefonnummer: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Wird vorgelesen…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Dieser Browser kann nicht vorlesen. Versuchen Sie einen anderen Browser.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Ein unabhängiges Projekt des Uo Automation Lab. Wir sind keine Anwaltskanzlei. Wir sind kein staatlicher Dienst.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Über uns und Kontakt",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Datenschutzrichtlinie",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Übersetzungen werden von einem Computer erstellt. Niemand hat sie geprüft. Das englische Original ist maßgeblich.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "etwa {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "heute {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "morgen ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Neue Termine sind am: {v}. Dies stand am {date} auf ihrer Website. Es kann sich geändert haben.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Ein Computer prüft außerdem regelmäßig jede Website und Telefonnummer. Er kann nicht jede Änderung sehen, wie zum Beispiel neue Öffnungszeiten. Bitte rufen Sie an, um dies zu bestätigen.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Fehler per E-Mail melden",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "oder auf GitHub (öffentlich)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Die E-Mail öffnet sich nur mit der Dienst-ID. Schreiben Sie nicht Ihre Geschichte oder persönliche Daten hinein.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 Wochen",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 Woche",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 Werktage",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 Tage",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Geben Sie Ihren Vorort ein",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Ihr Vorort ist nicht in der Liste? Geben Sie ihn unten ein. Sie können auch nur mit der Postleitzahl fortfahren. Wir verwenden dann die Mitte des Postleitzahlengebiets.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Diesen Vorort verwenden",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Nur die Postleitzahl weiter verwenden",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Wir konnten diesen Vorort in Victoria nicht finden. Überprüfen Sie die Schreibweise oder verwenden Sie weiterhin nur die Postleitzahl.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "mehr als {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 Minuten",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Kostenlose Rechtsinformationen für jeden Mieter. Rechtsberatung (ein 30-minütiger Telefontermin), wenn Sie berechtigt sind. Die Hotline entscheidet.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Lange geöffnet: {day} bis {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Abend: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Dies ist die kostenpflichtige Option. Die kostenlosen Dienste und die kostenlose Legal Help Hotline sind zuerst aufgeführt.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Rufen Sie das Büro werktags von 9:30–13:00 Uhr und 14:00–16:30 Uhr an.",
+"h": "16e157672f"
 }
 }

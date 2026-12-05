@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Tradução automática. O inglês é o original. Precisa de um intérprete? Ligue para 131 450 (gratuito, 24 horas).",
-"h": "4fdc391ef0"
+"v": "Esta página é uma tradução automática. Um computador a fez. Ninguém a conferiu, por isso pode ter erros. O inglês é o original. Precisa de um intérprete? Ligue para 131 450 (grátis, 24 horas).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Saída rápida",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Obtenha aconselhamento agora",
-"h": "3352578a79"
+"v": "Para quem ligar sobre um aviso de despejo",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Ligue para Legal Help. Estas linhas de aconselhamento para inquilinos foram listadas pelo Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Ligue para os dois se puder. Ambos são grátis. Ligue cedo.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Aluguel privado: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Ligue para Tenants Victoria (inquilinos)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Habitação pública ou casa de cômodos: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Ligue para Tenants Victoria (habitação pública ou comunitária, pensão)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Ligue para Legal Help",
-"h": "94b49075d6"
+"v": "Detido pela polícia",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Ligue para Legal Help. Um familiar ou um trabalhador pode ligar por você. Legal Help funciona das 8h às 18h em dias úteis.",
-"h": "00e31b03ab"
+"v": "Você ou alguém que você conhece está com a polícia. Um familiar ou um trabalhador pode ligar por você.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help está fechado agora. Ligue no próximo horário de atendimento. Se alguém estiver em perigo, ligue para 000.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Este código postal cobre mais de um subúrbio. Escolha o seu para distâncias melhores:",
-"h": "250082f685"
+"v": "Este código postal cobre mais de um subúrbio. Toque no seu subúrbio para uma distância mais precisa.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Meu subúrbio não está aqui",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "As distâncias são a partir do centro de {place}. Podem ter até {km} km de erro.",
-"h": "292a442b60"
+"v": "As distâncias são estimativas a partir do centro de {place}. Podem ter uma diferença de até {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Alguma destas opções se aplica a você? (opcional)",
@@ -340,8 +340,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Cerca de {km} km de {place} (em linha reta)",
-"h": "c561d78d7d"
+"v": "Cerca de {km} km do centro de {place} (linha reta, uma estimativa)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Serviço por telefone para toda Victoria",
@@ -600,8 +600,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "O Law Institute of Victoria (LIV) oferece os primeiros 30 minutos de graça. Nenhum conselho é dado nesse tempo. Depois, o advogado informa o valor.",
-"h": "7c450ce551"
+"v": "O serviço LIV Find Your Lawyer é um serviço de encaminhamento. Não é um serviço jurídico. Você pode obter até 3 cartas de encaminhamento por e-mail. Cada carta lhe dá uma reunião gratuita de até 30 minutos com um escritório membro do LIV. Nessa reunião, o advogado não dá orientação jurídica. Você fala sobre seu problema, os próximos passos e as taxas. Qualquer orientação ou trabalho depois disso é cobrado conforme as taxas normais do escritório. Mostre a carta antes ou durante a reunião.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Na busca do LIV você pode escolher: idioma, horário estendido, gratuito ou pro bono, sem vitória sem taxa, e Especialista Credenciado.",
@@ -724,8 +724,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Dados verificados pela última vez: {date}. Verificações ao vivo ocorrem todas as noites.",
-"h": "66379279db"
+"v": "Os detalhes do serviço foram verificados pela última vez em {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Isso não é aconselhamento jurídico. Este site não é um escritório de advocacia.",
@@ -1024,8 +1024,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Aberto até tarde uma noite",
-"h": "c69b54f7f3"
+"v": "Aberto até tarde",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Advogado de plantão no tribunal",
@@ -1164,16 +1164,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Se você tocar em “Algo errado?”, uma página do GitHub abre. Ela tem apenas o nome do serviço e o tópico. Não escreva sua história lá. O GitHub é administrado por outra empresa.",
-"h": "fbb920d639"
+"v": "Se você tocar em “Algo errado?”, seu aplicativo de e-mail abre com uma mensagem que tem apenas o ID do serviço. Nada é enviado até que você pressione enviar. Não escreva sua história ou dados pessoais. Se preferir, há uma página pública no GitHub. O GitHub é administrado por outra empresa.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Coloque isto no seu celular",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Adicione à sua tela inicial. Também funciona sem internet.",
-"h": "d03c2ab381"
+"v": "Adicione à sua tela inicial para abrir com um toque. Depois de abrir uma vez com internet, pode abrir sem internet. Testamos isso apenas no navegador Chrome. As chamadas ainda precisam de sinal de telefone.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Instalar o aplicativo",
@@ -1230,5 +1230,225 @@
 "docs_lawdepot": {
 "v": "Modelos do LawDepot (podemos ganhar uma comissão)",
 "h": "fee45f1f02"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria é para inquilinos. É um centro jurídico comunitário gratuito. Linhas telefônicas: dias úteis das 9h30 às 12h30 e das 14h30 às 16h30. Terças-feiras aberto até as 18h30.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help é para qualquer problema jurídico. Aberto das 8h às 18h em dias úteis.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Você tem direito a 2 telefonemas: um para um advogado e outro para um amigo ou parente. A polícia deve lhe dar um espaço privado.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Você pode pedir para falar com um advogado antes de qualquer pergunta. Não espere a entrevista terminar.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Se você não entende bem o inglês, pode pedir um intérprete qualificado. A polícia paga por isso. Não pode ser um parente.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Se você é aborígene ou das Ilhas do Estreito de Torres, a polícia deve avisar o Victorian Aboriginal Legal Service (VALS). O VALS tem um serviço de custódia 24 horas.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Ligue para o VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help pode falar com você em horário comercial. Alguns advogados particulares atendem fora do horário.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Fonte: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Começamos a busca por {place}. Toque no seu subúrbio abaixo se quiser uma distância mais precisa.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Mostrando resultados para {place}. Toque em um subúrbio diferente para mudar.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Ver todos os serviços",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Todos os serviços que listamos",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Busque por nome, subúrbio ou código postal. Esta lista não usa sua localização.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Buscar",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Tópico",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Qualquer tópico",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Onde",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Em qualquer lugar",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Por telefone ou online, em toda Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Um escritório que você pode visitar",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} serviços",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Nenhum serviço encontrado. Tente menos palavras.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Outros escritórios com o mesmo número de telefone: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Lendo em voz alta...",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Este navegador não consegue ler em voz alta. Tente outro navegador.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Um projeto independente do Uo Automation Lab. Não somos um escritório de advocacia. Não somos um serviço do governo.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Sobre nós e contato",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Política de privacidade",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "As traduções são feitas por um computador. Ninguém as conferiu. O inglês é o original.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "cerca de {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "hoje {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "amanhã ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Novos agendamentos são em: {v}. Isso estava no site deles em {date}. Pode ter mudado.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Um computador também verifica cada site e número de telefone em uma agenda. Ele não consegue ver todas as mudanças, como novos horários de funcionamento. Por favor, ligue para confirmar.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Relatar um erro por e-mail",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "ou no GitHub (público)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "O e-mail abre apenas com o ID do serviço. Não escreva sua história ou dados pessoais.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 semanas",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 semana",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 dias úteis",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1 a 2 dias",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Digite seu subúrbio",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Seu subúrbio não está na lista? Digite abaixo. Você também pode continuar apenas com o código postal. Usaremos o centro da área do código postal.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Usar este subúrbio",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Continuar usando apenas o código postal",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Não conseguimos encontrar esse subúrbio em Victoria. Verifique a grafia ou continue usando apenas o código postal.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "mais de {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 minutos",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Informações jurídicas gratuitas para todo inquilino. Orientação jurídica (um agendamento telefônico de 30 minutos) se você for elegível. A linha de ajuda decide.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Aberto até tarde: {day} até {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Noite: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Esta é a opção paga. Os serviços gratuitos e a linha telefônica gratuita Legal Help são listados primeiro.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Ligue para o escritório das 9h30 às 13h00 e das 14h00 às 16h30 em dias úteis.",
+"h": "16e157672f"
 }
 }

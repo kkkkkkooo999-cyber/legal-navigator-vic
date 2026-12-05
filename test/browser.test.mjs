@@ -17,7 +17,11 @@ const server = http.createServer((req, res) => {
   serverLog.push({ method: req.method, url: req.url, hasBody: Number(req.headers["content-length"] || 0) > 0, cookie: !!req.headers.cookie });
   let p = decodeURIComponent(req.url.split("?")[0]); if (p.endsWith("/")) p += "index.html";
   const f = join(root, p);
-  if (!f.startsWith(root) || !existsSync(f) || !statSync(f).isFile()) { res.writeHead(404); return res.end("no"); }
+  if (!f.startsWith(root) || !existsSync(f) || !statSync(f).isFile()) {
+    const nfo = join(root, "404.html");
+    if (existsSync(nfo)) { res.writeHead(404, { "Content-Type": "text/html; charset=utf-8" }); return res.end(readFileSync(nfo)); }
+    res.writeHead(404); return res.end("no");
+  }
   res.writeHead(200, { "content-type": MIME[extname(f)] || "application/octet-stream" }); res.end(readFileSync(f));
 });
 await new Promise((r) => server.listen(0, "127.0.0.1", r));
@@ -86,12 +90,14 @@ test("privacy: Use my location (browser geolocation) is processed locally only",
   assert.deepEqual(bad(all), []);
   for (const r of all) assert.ok(!/-37\.6|144\.9|lat=|lng=|lon=/i.test(r.url), "coords in URL " + r.url);
   assert.match(await ev("document.getElementById('results').innerText"), /accurate to about/i);
-  // poor accuracy falls back to postcode entry
+  // poor accuracy must not auto-pick a suburb; it prefills a suggestion to confirm
   await cdp("Emulation.setGeolocationOverride", { latitude: -37.6834, longitude: 144.9190, accuracy: 9000 });
   await goto(ORIGIN + "/");
   await click("#urgent-none"); await click('[data-cat="housing"]'); await click("#use-location");
-  await waitFor('!document.getElementById("place-note").hidden && /postcode/i.test(document.getElementById("place-note").innerText)', 15000);
+  await waitFor('!document.getElementById("place-note").hidden && /approximate location/i.test(document.getElementById("place-note").innerText)', 15000);
   assert.equal(await ev('!document.getElementById("step-place").hidden'), true, "stays on the place step");
+  assert.match(await ev('document.getElementById("place-input").value'), /\d{4}/);
+  assert.equal(await ev('document.querySelector("#results:not([hidden]) .service") ? true : false'), false, "no silent results");
 });
 
 test("privacy: no third-party scripts, fonts, trackers or iframes in the page source, and a strict CSP is set", () => {
@@ -221,4 +227,22 @@ test("install help: iPhone steps are visible on a desktop browser too", async ()
   await goto(ORIGIN + "/");
   assert.equal(await ev('!document.getElementById("ios-help").hidden && !document.getElementById("install-card").hidden'), true);
   assert.match(await ev('document.getElementById("ios-help").textContent'), /Add to Home Screen/);
+});
+
+test("404 page: 404.html shows a home button; a missing path is sent back to the app", async () => {
+  // The file itself
+  events.length = 0;
+  await cdp("Page.navigate", { url: ORIGIN + "/404.html" });
+  await waitFor("document.readyState==='complete' && !!document.getElementById('nf-home')");
+  const status = await ev("document.getElementById('nf-home').textContent");
+  assert.match(status, /Legal Navigator home|Legal Navigator/);
+  const href = await ev("document.getElementById('nf-home').getAttribute('href')");
+  assert.ok(href === "/" || href === ORIGIN + "/" || href.endsWith("/"), "home href is the site root, got " + href);
+  // A missing path: the service worker (if already installed by earlier tests) redirects to the app home.
+  // If the SW is not in control yet, the server still returns 404.html.
+  events.length = 0;
+  await cdp("Page.navigate", { url: ORIGIN + "/this-page-does-not-exist" });
+  await waitFor("document.readyState==='complete' && !!(document.getElementById('lang-select') || document.getElementById('nf-home'))");
+  const landed = await ev("!!document.getElementById('lang-select') ? 'home' : (document.getElementById('nf-home') ? '404' : 'other')");
+  assert.ok(landed === "home" || landed === "404", "missing path should reach the app or the 404 page, got " + landed);
 });

@@ -95,3 +95,10 @@ html[dir="rtl"] .arrow{display:inline-block;transform:scaleX(-1)}
 .static-page{max-width:46rem;margin:0 auto;padding:1rem}
 .static-page h1{margin-top:.5rem}
 .static-page li{margin:.25rem 0}
+
+/* Type a postcode/suburb is the main way to set a place; device location is secondary. */
+.place-manual { margin:0 0 1rem; padding:0.85rem 0.85rem 0.35rem; border:2px solid var(--accent); border-radius:0.8rem; background:#eef6f5; }
+.place-manual input[type=text] { border-color:var(--accent); }
+.place-manual #place-use { margin:0 0 0.7rem; }
+.place-alt { margin:0; }
+

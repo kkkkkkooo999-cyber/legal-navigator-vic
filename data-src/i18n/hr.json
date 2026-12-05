@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Strojni prijevod. Engleski je izvornik. Trebate usmenog prevoditelja? Nazovite 131 450 (besplatno, 24 sata).",
-"h": "4fdc391ef0"
+"v": "Ova stranica je strojno prevedena. Preveo ju je kompjuter. Nitko je nije provjerio, pa može imati pogrešaka. Engleski je izvornik. Trebate li usmenog prevoditelja? Nazovite 131 450 (besplatno, 24 sata).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Brzi izlaz",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Potražite savjet odmah",
-"h": "3352578a79"
+"v": "Koga nazvati u vezi obavijesti o iseljenju",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Nazovite Legal Help. Ove linije za savjet stanara naveo je Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Nazovite oboje ako možete. Oboje je besplatno. Nazovite rano.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Privatni najam: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Nazovite Tenants Victoria (stanari)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Javni smještaj ili iznajmljena soba: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Nazovite Tenants Victoria (javni ili društveni smještaj, unajmljena soba)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Nazovite Legal Help",
-"h": "94b49075d6"
+"v": "U policijskom pritvoru",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Nazovite Legal Help. Član obitelji ili radnik može nazvati umjesto vas. Legal Help je otvoren od 8 do 18 sati radnim danom.",
-"h": "00e31b03ab"
+"v": "Vi ili osoba koju poznajete ste s policijom. Član obitelji ili radnik može nazvati umjesto vas.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help je sada zatvoren. Nazovite u sljedeće radno vrijeme. Ako je netko u opasnosti, nazovite 000.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Ovaj poštanski broj obuhvaća više od jednog predgrađa. Odaberite svoje za bolju udaljenost:",
-"h": "250082f685"
+"v": "Ovaj poštanski broj pokriva više od jednog predgrađa. Dodirnite svoje predgrađe za točniju udaljenost.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Moje predgrađe nije ovdje",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Udaljenosti su od središta {place}. Mogu odstupati do {km} km.",
-"h": "292a442b60"
+"v": "Udaljenosti su procjene od središta {place}. Mogu odstupati do {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Odgovara li vam nešto od ovoga? (neobavezno)",
@@ -340,8 +340,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Oko {km} km od {place} (zračna linija)",
-"h": "c561d78d7d"
+"v": "Oko {km} km od središta {place} (ravna linija, procjena)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Telefonska služba za cijelu Victoriju",
@@ -744,8 +744,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Otvoreno kasno jednu večer",
-"h": "c69b54f7f3"
+"v": "Otvoreno kasno",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Dežurni odvjetnik na sudu",
@@ -884,16 +884,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Ako dodirnete „Nešto nije u redu?”, otvara se GitHub stranica. Ona sadrži samo naziv usluge i temu. Ne pišite tamo svoju priču. GitHub vodi druga tvrtka.",
-"h": "fbb920d639"
+"v": "Ako dodirnete „Nešto nije u redu?”, otvara se vaša aplikacija za e-poštu s porukom koja sadrži samo ID usluge. Ništa se ne šalje dok ne pritisnete pošalji. Nemojte pisati svoju priču ili osobne podatke. Ako želite, postoji javna GitHub stranica. GitHub vodi druga tvrtka.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Stavite ovo na svoj telefon",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Dodajte na početni zaslon. Radi i bez interneta.",
-"h": "d03c2ab381"
+"v": "Dodajte na početni zaslon da biste otvorili jednim dodirom. Nakon što ga jednom otvorite s internetom, možda će se otvoriti i bez interneta. Testirali smo ovo samo u pregledniku Chrome. Za pozive je i dalje potreban telefonski signal.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Instaliraj aplikaciju",
@@ -992,8 +992,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Law Institute of Victoria (LIV) nudi besplatnih prvih 30 minuta. U to vrijeme se ne daje pravni savjet. Nakon toga odvjetnik kaže cijenu.",
-"h": "7c450ce551"
+"v": "Usluga LIV Find Your Lawyer je referalna služba. To nije pravna služba. Možete dobiti do 3 referalna pisma e-poštom. Svako pismo vam daje besplatan sastanak do 30 minuta s tvrtkom članicom LIV-a. Na tom sastanku odvjetnik ne daje pravni savjet. Razgovarate o svom problemu, sljedećim koracima i naknadama. Svaki savjet ili rad nakon toga naplaćuje se prema uobičajenim cijenama tvrtke. Pokažite pismo prije ili na sastanku.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "U LIV pretrazi možete odabrati: jezik, rad izvan radnog vremena, besplatno ili pro bono, bez dobitka nema naplate i akreditiranog stručnjaka.",
@@ -1116,8 +1116,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Podaci zadnji put provjereni: {date}. Provjere uživo se pokreću svake noći.",
-"h": "66379279db"
+"v": "Detalji usluge zadnji put su provjereni {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Ovo nije pravni savjet. Ova stranica nije odvjetnički ured.",
@@ -1230,5 +1230,225 @@
 "fit_title": {
 "v": "Odgovara li vam nešto od ovoga? (neobavezno)",
 "h": "e64af7e35f"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria je za stanare. To je besplatan pravni centar za zajednicu. Telefonske linije: radnim danom 9:30–12:30 i 14:30–16:30. Utorkom otvoreno do 18:30.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help je za svaki pravni problem. Otvoreno od 8 do 18 sati radnim danom.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Imate pravo na 2 telefonska poziva: jedan odvjetniku i jedan prijatelju ili rođaku. Policija vam mora dati privatan prostor.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Možete tražiti razgovor s odvjetnikom prije bilo kakvih pitanja. Nemojte čekati da ispitivanje završi.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Ako ne razumijete dobro engleski, možete tražiti kvalificiranog prevoditelja. Policija to plaća. To ne smije biti rođak.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Ako ste Aboridžin ili s otoka Torresovog tjesnaca, policija mora obavijestiti Victorian Aboriginal Legal Service (VALS). VALS ima 24-satnu službu za pritvor.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Nazovite VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help može razgovarati s vama tijekom radnog vremena. Neki privatni odvjetnici odgovaraju izvan radnog vremena.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Izvor: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Započeli smo pretragu za {place}. Dodirnite svoje predgrađe ispod ako želite točniju udaljenost.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Prikazujem rezultate za {place}. Dodirnite drugo predgrađe za promjenu.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Vidi sve usluge",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Sve usluge koje navodimo",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Pretražite po imenu, predgrađu ili poštanskom broju. Ovaj popis ne koristi vašu lokaciju.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Pretraži",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Tema",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Bilo koja tema",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Gdje",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Bilo gdje",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Telefonski ili online, cijela Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Ured koji možete posjetiti",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} usluga",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Nema podudaranja. Pokušajte s manje riječi.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Drugi uredi s istim brojem telefona: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Čitam naglas…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Ovaj preglednik ne može čitati naglas. Pokušajte s drugim preglednikom.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Neovisan projekt Uo Automation Lab. Mi nismo odvjetničko društvo. Mi nismo državna služba.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "O nama i kontakt",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Pravila o privatnosti",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Prijevode je napravio kompjuter. Nitko ih nije provjerio. Engleski je izvornik.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "oko {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "danas {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "sutra ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Novi termini su: {v}. Ovo je bilo na njihovoj web stranici {date}. Možda se promijenilo.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Kompjuter također provjerava svaku web stranicu i broj telefona prema rasporedu. Ne može vidjeti svaku promjenu, poput novog radnog vremena. Molimo nazovite za potvrdu.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Prijavite pogrešku e-poštom",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "ili na GitHub (javno)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "E-pošta se otvara samo s ID-om usluge. Nemojte pisati svoju priču ili osobne podatke.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 tjedna",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 tjedan",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 radna dana",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 dana",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Upišite svoje predgrađe",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Vašeg predgrađa nema na popisu? Upišite ga ispod. Također možete nastaviti samo s poštanskim brojem. Tada koristimo središte područja poštanskog broja.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Koristi ovo predgrađe",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Nastavi koristiti samo poštanski broj",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Nismo mogli pronaći to predgrađe u Victoriji. Provjerite pravopis ili nastavite koristiti samo poštanski broj.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "više od {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 minuta",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Besplatne pravne informacije za svakog stanara. Pravni savjet (jedan 30-minutni telefonski termin) ako ispunjavate uvjete. Linija za pomoć odlučuje.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Otvoreno kasno: {day} do {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Večer: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Ovo je opcija koja se plaća. Besplatne usluge i besplatna telefonska linija Legal Help su navedeni prvi.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Nazovite ured radnim danom od 9:30 do 13:00 i od 14:00 do 16:30.",
+"h": "16e157672f"
 }
 }

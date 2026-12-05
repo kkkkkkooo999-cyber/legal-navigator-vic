@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Turjumaad mashiin. Ingiriisku waa kan asalka ah. Ma u baahan tahay turjumaan afka ah? Wac 131 450 (bilaash, 24 saacadood).",
-"h": "4fdc391ef0"
+"v": "Boggan waa turjumaad mashiin. Kombiyuutar ayaa sameeyay. Qofna ma hubin, markaa way ku jiri karaan khaladaad. Ingiriisigu waa kan asalka ah. Ma u baahan tahay turjumaan afka ah? Wac 131 450 (bilaash, 24 saacadood).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Hel talo hadda",
-"h": "3352578a79"
+"v": "Yaa la wacaa marka la helo ogeysiis bixitaan",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Wac Legal Help. Khadadkan talada kiraystayaasha waxaa liis gareeyay Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Wac labadaba haddii aad awooddo. Labaduba waa bilaash. Wac goor hore.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Kiraysiga gaarka ah: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Wac Tenants Victoria (kiraystayaasha)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Guryaha dadweynaha ama guryaha la wadaago: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Wac Tenants Victoria (guryaha dadweynaha ama bulshada, guryaha qolalka)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Wac Legal Help",
-"h": "94b49075d6"
+"v": "Booliska ayaa ku haysta",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Wac Legal Help. Xubin qoyskaaga ah ama shaqaale ayaa kuu wici kara. Legal Help waxay furan tahay 8 subaxnimo ilaa 6 galabnimo maalmaha shaqada.",
-"h": "00e31b03ab"
+"v": "Adiga ama qof aad taqaan ayaa la jooga booliska. Xubin qoyska ka mid ah ama shaqaale ayaa kuu wici kara.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help way xiran tahay hadda. Wac wakhtiga xiga ee ay furanto. Haddii qof khatar ku jiro, wac 000.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Koodhka boostadani wuxuu daboolayaa in ka badan hal xaafad. Dooro taada si aad u hesho masaafada oo sax ah:",
-"h": "250082f685"
+"v": "Koodhkan boostada wuxuu daboolayaa in ka badan hal xaafad. Taabo xaafaddaada si aad u hesho masaafo sax ah.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Xaafaddaydu halkan kuma jirto",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Masaafadu waxay ka bilaabataa bartamaha {place}. Waxay noqon karaan ilaa {km} km oo ka fog.",
-"h": "292a442b60"
+"v": "Masaafadu waa qiyaas ka timid bartamaha {place}. Waxay noqon karaan ilaa {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Ma jiraa wax ku saabsan? (ikhtiyaari)",
@@ -320,8 +320,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Ururka Law Institute of Victoria (LIV) wuxuu bixiyaa 30 daqiiqo oo bilaash ah markii ugu horreysay. Talobixin laguma bixiyo wakhtigaas. Kadib qareenku wuxuu kuu sheegayaa lacagta.",
-"h": "7c450ce551"
+"v": "Adeegga LIV Find Your Lawyer waa adeeg gudbin. Ma aha adeeg sharci. Waxaad heli kartaa ilaa 3 warqadood oo gudbin ah iimayl. Warqad kasta waxay ku siinaysaa kulan bilaash ah oo ilaa 30 daqiiqo ah oo lala yeesho shirkad xubin ka ah LIV. Kulankaas qareenku ma bixiyo talo sharci. Waxaad ka hadlaysaa dhibaatadaada, tallaabooyinka xiga iyo khidmadaha. Talo kasta ama shaqo kasta ka dib waxaa lagu dallacayaa khidmadaha caadiga ah ee shirkadda. Tus warqadda ka hor ama kulanka.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Baadhitaanka LIV waxaad ka dooran kartaa: luuqad, saacadaha shaqada kadib, bilaash ama pro bono, lacag la'aan haddii aan la guulaysan, iyo khabiir la aqoonsan yahay.",
@@ -444,8 +444,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Xogta waxaa la hubiyay: {date}. Hubinta tooska ah waxay dhacdaa habeen kasta.",
-"h": "66379279db"
+"v": "Faahfaahinta adeegga waxaa ugu dambeyntii la hubiyay {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Tani ma aha talobixin sharci. Boggan ma aha xafiis sharci.",
@@ -604,16 +604,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Haddii aad taabato “Something wrong?”, waxaa furmaya bogga GitHub. Waxa kaliya ee ku jira waa magaca adeegga iyo mawduuca. Ha ku qorin sheekadaada halkaas. GitHub waxaa maamula shirkad kale.",
-"h": "fbb920d639"
+"v": "Haddii aad taabato “Something wrong?”, abkaaga iimaylka ayaa furmaya fariin leh oo keliya aqoonsiga adeegga. Waxba lama diro ilaa aad riixdo dir. Ha qorin sheekadaada ama faahfaahintaada gaarka ah. Haddii aad doorbidayso, waxaa jira bogga GitHub oo dadweyne ah. GitHub waxaa maamula shirkad kale.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Ku rid taleefankaaga",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Ku dar shaashaddaada hore. Waxay kaloo shaqaysaa iyadoo aan internet jirin.",
-"h": "d03c2ab381"
+"v": "Ku dar shaashadda gurigaaga si aad hal taabasho ugu furto. Ka dib markaad hal mar ku furto internetka, waxaa laga yaabaa inay sidoo kale furto iyada oo aan lahayn internet. Waxaan tan ku tijaabinay oo keliya browser-ka Chrome. Wicitaannadu weli waxay u baahan yihiin calaamad taleefan.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Ku rakib app-ka",
@@ -732,8 +732,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Qiyaastii {km} km u jirta {place} (xariiq toosan)",
-"h": "c561d78d7d"
+"v": "Qiyaastii {km} km oo ka timid bartamaha {place} (xariiq toosan, qiyaas)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Adeegga taleefanka ee dhammaan Victoria",
@@ -1136,8 +1136,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Furan habeen dambe",
-"h": "c69b54f7f3"
+"v": "Furan goor dambe",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Qareenka waajibaadka ee maxkamadda",
@@ -1230,5 +1230,225 @@
 "wrong_address": {
 "v": "Cinwaanka",
 "h": "d70f93df5e"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria waa kiraystayaasha. Waa xarun sharci oo bulsho oo bilaash ah. Khadadka taleefanka: maalmaha shaqada 9:30 subaxnimo–12:30 duhurnimo iyo 2:30 galabnimo–4:30 galabnimo. Talaadada waxay furan yihiin ilaa 6:30 galabnimo.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help waa dhib kasta oo sharci. Furan 8 subaxnimo ilaa 6 galabnimo maalmaha shaqada.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Waxaad xaq u leedahay 2 wicitaan: mid qareen ah iyo mid saaxiib ama qaraabo ah. Boolisku waa inay ku siiyaan meel gaar ah.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Waxaad codsan kartaa inaad la hadasho qareen ka hor inta aan wax su'aalo ah la weydiin. Ha sugin ilaa wareysigu ka dhammaado.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Haddii aadan si fiican u fahmin Ingiriisiga, waxaad codsan kartaa turjumaan aqoon leh. Boolisku waa inay bixiyaan kharashka. Ma noqon karo qaraabo.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Haddii aad tahay Aboriginal ama Torres Strait Islander, boolisku waa inay u sheegaan Victorian Aboriginal Legal Service (VALS). VALS waxay leedahay adeeg xabsiga oo 24-saac ah.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Wac VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help waxay kula hadli kartaa saacadaha shaqada. Qareennada qaarkood waxay ka jawaabaan saacadaha shaqada ka dib.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Isha: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Waxaan bilownay raadinta {place}. Taabo xaafaddaada hoose haddii aad rabto masaafo sax ah.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Waxaan tusayaa natiijooyinka {place}. Taabo xaafad kale si aad u beddesho.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Arag dhammaan adeegyada",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Dhammaan adeegyada aan liis gareynay",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Ka raadi magac, xaafad ama koodhka boostada. Liiskani ma isticmaalo meeshaada.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Raadi",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Mawduuc",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Mawduuc kasta",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Halkee",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Meel kasta",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Taleefan ama online, dhammaan Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Xafiis aad booqan karto",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} adeeg",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Ma jiro adeeg ku habboon. Isku day ereyo yar.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Xafiisyo kale oo leh isku lambar taleefan: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Akhrinta kor…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Browser-kan ma akhrin karo kor. Isku day browser kale.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Mashruuc madax-bannaan oo ka socda Uo Automation Lab. Annagu ma nihin shirkad sharci. Annagu ma nihin adeeg dawladeed.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Nagu saabsan iyo xiriir",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Siyaasadda gaarka ah",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Turjumaadaha waxaa sameeyay kombiyuutar. Qofna ma hubin. Ingiriisigu waa kan asalka ah.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "qiyaastii {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "maanta {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "berri ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Ballamaha cusub waa: {v}. Tani waxay ku jirtay degelkooda {date}. Waxaa laga yaabaa inay isbeddeshay.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Kombiyuutar ayaa sidoo kale hubiya degel kasta iyo lambar taleefan jadwalka. Ma arki karo isbeddel kasta, sida saacadaha furitaanka cusub. Fadlan wac si aad u xaqiijiso.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Ku soo sheeg khalad iimayl",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "ama GitHub (dadweyne)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Iimaylku wuxuu furmayaa oo keliya aqoonsiga adeegga. Ha qorin sheekadaada ama faahfaahintaada gaarka ah.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 toddobaad",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 toddobaad",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 maalmood oo shaqo",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 maalmood",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Qor xaafaddaada",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Xaafaddaadu kuma jirto liiska? Qor hoos. Waxaad sidoo kale sii wadi kartaa koodhka boostada oo keliya. Waxaan markaas isticmaalnaa bartamaha aagga koodhka boostada.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Isticmaal xaafaddan",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Sii wad isticmaalka koodhka boostada oo keliya",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Ma helin xaafaddaas Victoria. Hubi higgaadda, ama sii wad isticmaalka koodhka boostada oo keliya.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "in ka badan {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 daqiiqo",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Macluumaad sharci oo bilaash ah kirayste kasta. Talo sharci (hal ballan taleefan oo 30-daqiiqo ah) haddii aad u qalanto. Khadka caawinta ayaa go'aaminaya.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Furan goor dambe: {day} ilaa {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Fiidkii: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Tani waa ikhtiyaarka lacagta ah. Adeegyada bilaashka ah iyo khadka taleefanka ee Legal Help ee bilaashka ah ayaa marka hore la taxay.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Wac xafiiska 9:30 subaxnimo–1:00 duhurnimo iyo 2:00 galabnimo–4:30 galabnimo maalmaha shaqada.",
+"h": "16e157672f"
 }
 }

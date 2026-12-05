@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Bản dịch máy. Tiếng Anh là bản gốc. Cần thông dịch viên? Gọi 131 450 (miễn phí, 24 giờ).",
-"h": "4fdc391ef0"
+"v": "Trang này được dịch bằng máy. Máy tính đã thực hiện việc này. Chưa có người kiểm tra nên có thể có lỗi. Bản tiếng Anh là bản gốc. Bạn cần thông dịch viên nói chuyện? Hãy gọi 131 450 (miễn phí, 24 giờ).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Thoát nhanh",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Nhận tư vấn ngay",
-"h": "3352578a79"
+"v": "Gọi cho ai về thông báo rời khỏi nhà",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Gọi Legal Help. Các đường dây tư vấn người thuê nhà này do Fitzroy Legal Service cung cấp:",
-"h": "ba5da2aa88"
+"v": "Hãy gọi cho cả hai nếu có thể. Cả hai đều miễn phí. Hãy gọi sớm.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Thuê nhà tư nhân: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Gọi Tenants Victoria (người thuê nhà)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Nhà ở xã hội hoặc nhà trọ: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Gọi Tenants Victoria (nhà ở công cộng hoặc cộng đồng, nhà trọ)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Gọi Legal Help",
-"h": "94b49075d6"
+"v": "Bị cảnh sát giữ",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Gọi Legal Help. Người thân trong gia đình hoặc nhân viên có thể gọi thay bạn. Legal Help mở cửa từ 8 giờ sáng đến 6 giờ chiều các ngày trong tuần.",
-"h": "00e31b03ab"
+"v": "Bạn hoặc người bạn quen đang ở với cảnh sát. Thành viên gia đình hoặc nhân viên có thể gọi giúp bạn.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help hiện đã đóng cửa. Hãy gọi vào giờ mở cửa tiếp theo. Nếu ai đó đang gặp nguy hiểm, hãy gọi 000.",
@@ -180,8 +180,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Cách khoảng {km} km từ {place} (đường thẳng)",
-"h": "c561d78d7d"
+"v": "Cách trung tâm {place} khoảng {km} km (đường thẳng, một ước tính)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Dịch vụ điện thoại cho toàn bộ Victoria",
@@ -408,8 +408,8 @@
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Khoảng cách tính từ trung tâm {place}. Có thể lệch đến {km} km.",
-"h": "292a442b60"
+"v": "Khoảng cách là ước tính từ trung tâm {place}. Chúng có thể sai lệch lên đến {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Điều nào sau đây đúng với bạn? (tùy chọn)",
@@ -744,8 +744,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Mở cửa muộn một đêm trong tuần",
-"h": "c69b54f7f3"
+"v": "Mở cửa muộn",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Luật sư trực tại tòa",
@@ -880,8 +880,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Law Institute of Victoria (LIV) miễn phí 30 phút đầu. Không có tư vấn trong thời gian đó. Sau đó luật sư cho biết giá tiền.",
-"h": "7c450ce551"
+"v": "Dịch vụ LIV Find Your Lawyer là dịch vụ giới thiệu. Đây không phải là dịch vụ pháp lý. Bạn có thể nhận tối đa 3 thư giới thiệu qua email. Mỗi thư cung cấp cho bạn một cuộc họp miễn phí lên đến 30 phút với một công ty thành viên LIV. Trong cuộc họp đó, luật sư không đưa ra lời khuyên pháp lý. Bạn nói về vấn đề của mình, các bước tiếp theo và phí. Bất kỳ lời khuyên hoặc công việc nào sau đó sẽ được tính theo phí thông thường của công ty. Hãy xuất trình thư trước hoặc tại cuộc họp.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Khi tìm trên LIV, bạn có thể chọn: ngôn ngữ, ngoài giờ, miễn phí, không thắng không lấy tiền, và chuyên gia được công nhận.",
@@ -1004,8 +1004,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Dữ liệu kiểm tra lần cuối: {date}. Kiểm tra trực tiếp chạy mỗi đêm.",
-"h": "66379279db"
+"v": "Chi tiết dịch vụ được kiểm tra lần cuối vào ngày {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Đây không phải là tư vấn pháp lý. Trang web này không phải là công ty luật.",
@@ -1164,16 +1164,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Nếu bạn bấm “Something wrong?”, trang GitHub sẽ mở ra. Trang đó chỉ có tên dịch vụ và chủ đề. Đừng viết câu chuyện của bạn ở đó. GitHub do công ty khác vận hành.",
-"h": "fbb920d639"
+"v": "Nếu bạn nhấn “Something wrong?”, ứng dụng email của bạn sẽ mở ra với một tin nhắn chỉ có ID dịch vụ. Không có gì được gửi đi cho đến khi bạn nhấn gửi. Đừng viết câu chuyện hoặc chi tiết cá nhân của bạn. Nếu bạn muốn, có một trang GitHub công khai thay thế. GitHub được vận hành bởi một công ty khác.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Cài lên điện thoại của bạn",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Thêm vào màn hình chính. Máy vẫn dùng được khi không có mạng.",
-"h": "d03c2ab381"
+"v": "Thêm nó vào màn hình chính của bạn để mở chỉ bằng một lần nhấn. Sau khi bạn mở nó một lần với internet, nó cũng có thể mở mà không cần internet. Chúng tôi chỉ kiểm tra điều này trong trình duyệt Chrome. Các cuộc gọi vẫn cần tín hiệu điện thoại.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Cài ứng dụng",
@@ -1286,5 +1286,173 @@
 "h_westjustice_phone": {
 "v": "Gọi văn phòng từ 9:30 sáng–1:00 chiều và 2:00 chiều–4:30 chiều vào các ngày trong tuần.",
 "h": "16e157672f"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria dành cho người thuê nhà. Đây là trung tâm pháp lý cộng đồng miễn phí. Đường dây điện thoại: các ngày trong tuần 9:30 sáng–12:30 trưa và 2:30 chiều–4:30 chiều. Thứ Ba mở cửa đến 6:30 chiều.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help dành cho mọi vấn đề pháp lý. Mở cửa từ 8 giờ sáng đến 6 giờ chiều các ngày trong tuần.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Bạn có quyền thực hiện 2 cuộc gọi điện thoại: một cho luật sư và một cho bạn bè hoặc người thân. Cảnh sát phải cung cấp cho bạn một không gian riêng tư.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Bạn có thể yêu cầu nói chuyện với luật sư trước khi trả lời bất kỳ câu hỏi nào. Đừng đợi đến khi cuộc phỏng vấn kết thúc.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Nếu bạn không hiểu rõ tiếng Anh, bạn có thể yêu cầu một thông dịch viên có trình độ. Cảnh sát sẽ trả tiền cho việc này. Đó không được là người thân.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Nếu bạn là người Thổ dân hoặc người dân đảo Torres Strait, cảnh sát phải thông báo cho Victorian Aboriginal Legal Service (VALS). VALS có dịch vụ tạm giam 24 giờ.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Gọi VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help có thể nói chuyện với bạn trong giờ làm việc. Một số luật sư tư nhân trả lời sau giờ làm việc.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Nguồn: Victoria Legal Aid, Bị bắt giữ",
+"h": "a0ebf9b36d"
+},
+"see_all": {
+"v": "Xem tất cả dịch vụ",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Tất cả dịch vụ chúng tôi liệt kê",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Tìm kiếm theo tên, vùng ngoại ô hoặc mã bưu chính. Danh sách này không sử dụng vị trí của bạn.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Tìm kiếm",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Chủ đề",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Bất kỳ chủ đề nào",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Ở đâu",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Bất cứ nơi nào",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Điện thoại hoặc trực tuyến, toàn Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Một văn phòng bạn có thể đến",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} dịch vụ",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Không có dịch vụ nào khớp. Hãy thử ít từ hơn.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Các văn phòng khác có cùng số điện thoại: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Đang đọc to…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Trình duyệt này không thể đọc to. Hãy thử trình duyệt khác.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Một dự án độc lập của Uo Automation Lab. Chúng tôi không phải là công ty luật. Chúng tôi không phải là dịch vụ chính phủ.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Về chúng tôi và liên hệ",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Chính sách bảo mật",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Bản dịch được thực hiện bởi máy tính. Chưa có người kiểm tra. Bản tiếng Anh là bản gốc.",
+"h": "492e9ce0f6"
+},
+"km_about": {
+"v": "khoảng {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "hôm nay {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "ngày mai ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Các cuộc hẹn mới vào: {v}. Thông tin này có trên trang web của họ vào ngày {date}. Nó có thể đã thay đổi.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Máy tính cũng kiểm tra từng trang web và số điện thoại theo lịch trình. Nó không thể thấy mọi thay đổi, chẳng hạn như giờ mở cửa mới. Vui lòng gọi để xác nhận.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Báo cáo lỗi qua email",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "hoặc trên GitHub (công khai)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Email mở ra chỉ với ID dịch vụ. Đừng viết câu chuyện hoặc chi tiết cá nhân của bạn.",
+"h": "04082805e7"
+},
+"w_more_than": {
+"v": "nhiều hơn {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 phút",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Thông tin pháp lý miễn phí cho mọi người thuê nhà. Tư vấn pháp lý (một cuộc hẹn điện thoại 30 phút) nếu bạn đủ điều kiện. Đường dây trợ giúp sẽ quyết định.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Mở cửa muộn: {day} đến {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Buổi tối: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Đây là tùy chọn trả phí. Các dịch vụ miễn phí và đường dây điện thoại Legal Help miễn phí được liệt kê trước.",
+"h": "63cba78633"
 }
 }

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Find free legal help in Victoria</title>
+  <base href="/legal-navigator-vic/">
+  <meta http-equiv="refresh" content="5; url=/legal-navigator-vic/">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1d4b4a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'; frame-src 'none'; object-src 'none'">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .nf { margin-top: 2rem; }
+    .nf .btn { margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card static-page nf">
+      <h1 id="nf-title">We could not find that page</h1>
+      <p id="nf-body">This link may be old, or extra text may have been added to the address. The legal help finder is still here.</p>
+      <p><a class="btn primary" id="nf-home" href="./">Go to Legal Navigator home</a></p>
+      <p class="muted small" id="nf-redir">You will be taken there in a few seconds.</p>
+    </main>
+  </div>
+  <script>
+  (function () {
+    var DEFAULT = "/legal-navigator-vic/";
+    var path = location.pathname || "/";
+    var atProject = path.indexOf(DEFAULT) >= 0;
+    var base = atProject ? DEFAULT : (path.replace(/\/[^/]*$/, "/") || "/");
+    var el = document.querySelector("base");
+    if (el) el.setAttribute("href", base);
+    var home = document.getElementById("nf-home");
+    if (home) home.setAttribute("href", base);
+    if (!atProject) {
+      var meta = document.querySelector('meta[http-equiv="refresh"]');
+      if (meta) meta.parentNode.removeChild(meta);
+    }
+    var pack = {
+      "zh-hans": ["找不到这个页面", "这个链接可能已过期，或地址被多加了文字。免费法律求助指南仍在。", "前往 Legal Navigator 首页", "几秒后会自动带你过去。"],
+      "zh-hant": ["找不到這個頁面", "這個連結可能已過期，或網址被多加了文字。免費法律求助指南還在。", "前往 Legal Navigator 首頁", "幾秒後會自動帶你過去。"],
+      "zh": ["找不到这个页面", "这个链接可能已过期，或地址被多加了文字。免费法律求助指南仍在。", "前往 Legal Navigator 首页", "几秒后会自动带你过去。"],
+      "vi": ["Không tìm thấy trang này", "Liên kết có thể đã cũ, hoặc địa chỉ bị thêm thêm chữ. Công cụ tìm trợ giúp pháp lý vẫn ở đây.", "Về trang chủ Legal Navigator", "Bạn sẽ được chuyển đến đó sau vài giây."],
+      "ar": ["تعذر العثور على هذه الصفحة", "قد يكون الرابط قديماً، أو أُضيف نص إضافي إلى العنوان. أداة المساعدة القانونية ما زالت هنا.", "الانتقال إلى الصفحة الرئيسية", "سيتم نقلك إلى هناك خلال ثوانٍ."],
+      "ko": ["페이지를 찾을 수 없습니다", "링크가 오래되었거나 주소에 글자가 더 붙어 있을 수 있습니다. 법률 도움 찾기는 그대로 있습니다.", "Legal Navigator 홈으로", "잠시 후 자동으로 이동합니다."],
+      "ja": ["ページが見つかりません", "リンクが古いか、アドレスに文字が余分についている可能性があります。法律サポート案内はこちらです。", "Legal Navigator のホームへ", "数秒後に自動的に移動します。"],
+      "hi": ["यह पृष्ठ नहीं मिला", "यह लिंक पुराना हो सकता है, या पते में अतिरिक्त शब्द जुड़ गए हों। कानूनी मदद खोज अभी भी यहाँ है।", "Legal Navigator होम पर जाएँ", "कुछ सेकंड में आप वहाँ पहुँच जाएँगे।"],
+      "es": ["No encontramos esa página", "Es posible que el enlace sea antiguo o que se haya añadido texto de más a la dirección. El buscador de ayuda legal sigue aquí.", "Ir al inicio de Legal Navigator", "Te llevaremos allí en unos segundos."],
+      "fr": ["Page introuvable", "Ce lien est peut-être ancien, ou du texte a été ajouté à l’adresse. L’outil d’aide juridique est toujours là.", "Aller à l’accueil de Legal Navigator", "Vous y serez dirigé dans quelques secondes."],
+      "id": ["Halaman tidak ditemukan", "Tautan ini mungkin sudah lama, atau ada teks tambahan pada alamatnya. Pencari bantuan hukum tetap di sini.", "Ke beranda Legal Navigator", "Anda akan diarahkan ke sana dalam beberapa detik."]
+    };
+    var lang = String(navigator.language || "en").toLowerCase().replace(/_/g, "-");
+    var keys = [lang, lang.split("-")[0]];
+    if (lang.indexOf("zh-tw") === 0 || lang.indexOf("zh-hk") === 0 || lang.indexOf("zh-hant") === 0) keys.unshift("zh-hant");
+    if (lang.indexOf("zh-cn") === 0 || lang.indexOf("zh-sg") === 0 || lang.indexOf("zh-hans") === 0) keys.unshift("zh-hans");
+    var txt = null;
+    for (var i = 0; i < keys.length; i++) { if (pack[keys[i]]) { txt = pack[keys[i]]; break; } }
+    if (txt) {
+      document.documentElement.lang = keys[0].indexOf("zh-hant") === 0 ? "zh-Hant" : keys[0].indexOf("zh") === 0 ? "zh-Hans" : keys[0];
+      if (keys[0].indexOf("ar") === 0) document.documentElement.dir = "rtl";
+      document.getElementById("nf-title").textContent = txt[0];
+      document.getElementById("nf-body").textContent = txt[1];
+      document.getElementById("nf-home").textContent = txt[2];
+      document.getElementById("nf-redir").textContent = txt[3];
+    }
+    setTimeout(function () { location.replace(base); }, 4000);
+  })();
+  </script>
+</body>
+</html>

@@ -9,7 +9,7 @@ This is **not legal advice**. The site is not a law practice and does not choose
 ## What it does
 1. **Emergency first** (danger now / court in 7 days / eviction letter / held by police): shows 000, Safe Steps, VLA Legal Help or the tenant lines at once.
 2. **What is the problem?** 11 big icon buttons.
-3. **Where are you?** Postcode, suburb or device location. Multi-suburb postcodes ask for the suburb. A phone location worse than 5 km, or outside Victoria, is not used.
+3. **Where are you?** Type a postcode or suburb first (the main option). Multi-suburb postcodes ask for the suburb. “Use my location” is secondary: a fix accurate to 1.5 km or better is used; a coarser fix (common on desktops) is only a suggestion you confirm. A point outside Victoria is not used. The location stays in the browser.
 4. **Results (2-3 options + the VLA phone line):** why it was chosen (problem match, distance in km, area), who can use it, cost, how to get help, what happens next, hours with open-now, official links, last-checked date, "Something wrong?" report. Plain badges link to the official page (free, interpreter, Aboriginal service, referral only…). No ratings, no success rates.
 5. **Before you call** checklist (VLA's list), a **what to say** script (English plus your language), generic **time-limit reminders** (Fair Work 21 days), federal and NSW-border routing, a scam warning, and a link-out to **LIV Find Your Lawyer**, the **LIV Accredited Specialist directory** and the **VLSB+C register**. No individual private lawyer is copied or rated.
 6. **Listen** button (browser speech), **Quick exit** button (also double-Escape), 39 languages (see `data-src/i18n-coverage.json`; Arabic, Urdu, Persian, Dari and Pashto are right-to-left).

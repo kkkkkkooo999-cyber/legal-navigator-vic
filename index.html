@@ -51,14 +51,16 @@
         <p class="muted small" data-step="3"></p>
         <h2 data-i18n="q_place">Where are you?</h2>
         <p class="muted" data-i18n="q_place_hint"></p>
-        <label for="place-input" class="muted small" data-i18n="place_placeholder"></label>
-        <input type="text" id="place-input" autocomplete="off" inputmode="text" enterkeyhint="search">
-        <ul class="suggest" id="place-suggest" hidden></ul>
-        <div id="suburb-pick" hidden></div>
-        <p class="warn" id="place-note" hidden role="status"></p>
-        <div class="choices">
+        <div class="place-manual" id="place-manual">
+          <label for="place-input" class="muted small" data-i18n="place_placeholder"></label>
+          <input type="text" id="place-input" autocomplete="off" inputmode="text" enterkeyhint="search">
+          <ul class="suggest" id="place-suggest" hidden></ul>
+          <div id="suburb-pick" hidden></div>
+          <p class="warn" id="place-note" hidden role="status"></p>
           <button type="button" class="primary" id="place-use"><span class="ico" aria-hidden="true">📍</span> <span data-i18n="place_use">Find help near here</span></button>
-          <button type="button" id="use-location"><span class="ico" aria-hidden="true">🎯</span> <span data-i18n="use_location">Use my location</span></button>
+        </div>
+        <div class="place-alt choices">
+          <button type="button" class="secondary" id="use-location"><span class="ico" aria-hidden="true">🎯</span> <span data-i18n="use_location">Use my location</span></button>
           <p class="muted small" data-i18n="loc_privacy"></p>
           <button type="button" class="secondary" id="place-skip" data-i18n="place_skip">Skip</button>
         </div>

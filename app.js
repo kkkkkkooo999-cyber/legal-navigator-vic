@@ -11,7 +11,7 @@
   ];
   var FITS = ["under25", "aboriginal", "aboriginal_women", "women_nb", "60plus", "interpreter", "can_pay"];
   var LGA_DISPLAY = { "Moreland": "Merri-bek", "Bayside (Vic.)": "Bayside", "Kingston (Vic.)": "Kingston", "Latrobe (Vic.)": "Latrobe" };
-  var NEAR_KM = 40, GEO_MAX_ACC_M = 5000, MULTI_RADIUS_NOTE_KM = 3;
+  var NEAR_KM = 40, GEO_CONFIRM_ACC_M = 1500, MULTI_RADIUS_NOTE_KM = 3;
   var BBOX = { s: -39.3, n: -33.9, w: 140.9, e: 150.1 };
   var SPEECH = { en: "en-AU", "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", vi: "vi-VN", el: "el-GR", pa: "pa-IN", it: "it-IT", ar: "ar-SA", hi: "hi-IN", si: "si-LK", es: "es-ES", ur: "ur-PK", tr: "tr-TR", ta: "ta-IN", mk: "mk-MK", fil: "fil-PH", ko: "ko-KR", ja: "ja-JP", ne: "ne-NP", gu: "gu-IN", te: "te-IN", ml: "ml-IN", id: "id-ID", th: "th-TH", fa: "fa-IR", prs: "fa-AF", ps: "ps-AF", bn: "bn-BD", mr: "mr-IN", km: "km-KH", my: "my-MM", so: "so-SO", pt: "pt-BR", fr: "fr-FR", ru: "ru-RU", hr: "hr-HR", sr: "sr-RS", de: "de-DE", sw: "sw-KE" };
 
@@ -681,15 +681,37 @@
     $("sub-none").onclick = function () { box.hidden = true; usePlace(base.kind === "postcode" ? base : { kind: base.kind, label: base.label, postcode: base.postcode, lat: base.lat, lng: base.lng, lgas: base.lgas, suburbs: base.ambiguous || [] }); };
     box.scrollIntoView && box.scrollIntoView({ block: "nearest" });
   }
+  function accKmText(m) {
+    var km = Number(m) / 1000;
+    if (!(km > 0)) return "";
+    var n = km < 10 ? Math.round(km * 10) / 10 : Math.round(km);
+    return nf(n);
+  }
+  function suggestApproximateLocation(r, acc) {
+    var input = $("place-input");
+    input.value = r[1] + " " + r[0];
+    if (input.focus) input.focus();
+    if (acc > 0) setPlaceNote("loc_approximate", { km: accKmText(acc) });
+    else setPlaceNote("loc_approximate_unknown");
+    placeNoteIsValidation = false;
+    var box = $("place-manual") || input;
+    if (box.scrollIntoView) box.scrollIntoView({ block: "nearest" });
+  }
   function useLocation() {
     if (!navigator.geolocation) { setPlaceNote("loc_denied"); return; }
     setPlaceNote("loc_finding");
     navigator.geolocation.getCurrentPosition(function (pos) {
       var c = pos.coords, acc = Math.round(c.accuracy || 0);
       if (!inVic(c.latitude, c.longitude)) { setPlaceNote("loc_outside"); return; }
-      if (!(acc >= 0) || acc > GEO_MAX_ACC_M) { setPlaceNote("loc_inaccurate", { m: nf(acc) }); return; }
       var near = nearestRow(c.latitude, c.longitude);
       var r = near.row;
+      if (!r) { setPlaceNote("loc_outside"); return; }
+      // Desktops and laptops often return a Wi-Fi or IP fix that can be many km off.
+      // If accuracy is worse than 1.5 km (or missing), do not silently pick a suburb.
+      if (!acc || acc > GEO_CONFIRM_ACC_M) {
+        suggestApproximateLocation(r, acc);
+        return;
+      }
       usePlace({ kind: "geo", name: r[1], label: r[1] + " " + r[0], postcode: r[0], lat: c.latitude, lng: c.longitude, lgas: r[5] ? [r[5]] : [], suburbs: [], exactSuburb: true, accuracyM: acc, accuracyNote: t("loc_found", { m: nf(acc) }) });
     }, function () { setPlaceNote("loc_denied"); }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 });
   }
@@ -722,7 +744,7 @@
     if ($("fit-box")) return;
     var box = document.createElement("div"); box.id = "fit-box";
     box.innerHTML = '<h3 data-i18n="fit_title"></h3><div class="chips" id="fit-chips"></div>';
-    $("step-place").insertBefore(box, $("place-note"));
+    $("step-place").insertBefore(box, $("place-manual") ? $("place-manual").nextSibling : $("place-note"));
     var chips = $("fit-chips");
     chips.innerHTML = FITS.map(function (f) { return '<button type="button" class="chip" aria-pressed="false" data-fit="' + f + '" data-i18n="fit_' + f + '"></button>'; }).join("");
     qsa("[data-fit]", chips).forEach(function (b) { b.onclick = function () { var k = b.getAttribute("data-fit"); state.fit[k] = !state.fit[k]; b.setAttribute("aria-pressed", state.fit[k] ? "true" : "false"); }; });
@@ -875,7 +897,7 @@
       }).catch(function () {});
     }
     window.addEventListener("online", loadStatus);
-    window.__nav = { lgaOk: lgaOk, resolvePlace: resolvePlace, state: state, buildResults: buildResults, openStatus: openStatus, hoursText: hoursText, t: t, setLang: setLang };
+    window.__nav = { lgaOk: lgaOk, resolvePlace: resolvePlace, state: state, buildResults: buildResults, openStatus: openStatus, hoursText: hoursText, t: t, setLang: setLang, GEO_CONFIRM_ACC_M: GEO_CONFIRM_ACC_M };
   }
   init();
 })();

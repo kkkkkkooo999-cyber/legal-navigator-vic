@@ -153,14 +153,33 @@ test("geolocation: good accuracy is used and the accuracy is shown", () => {
   assert.equal(w.win.__nav.state.place.kind, "geo");
   assert.match(text(w.win), /accurate to about 35 metres/);
 });
-test("geolocation: accuracy above 5 km falls back to typing a postcode (no results from a bad fix)", () => {
+test("geolocation: accuracy above 1.5 km requires confirmation and prefills the nearest suburb", () => {
+  const w = load();
+  w.geo.impl = (ok) => ok({ coords: { latitude: -37.8136, longitude: 144.9631, accuracy: 2500 } });
+  click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
+  assert.equal(w.doc.getElementById("step-place").hidden, false);
+  assert.equal(w.win.__nav.state.place, null, "must not silently pick a suburb");
+  const note = w.doc.getElementById("place-note");
+  assert.equal(note.hidden, false);
+  assert.match(note.textContent, /approximate location/i);
+  assert.match(note.textContent, /±\s*2\.5\s*km|±2\.5 km/);
+  const suggestion = w.doc.getElementById("place-input").value;
+  assert.match(suggestion, /\d{4}/);
+  assert.match(suggestion, /[A-Za-z]/);
+  click(w.win, "#place-use");
+  assert.ok(w.win.__nav.state.place, "confirming the suggestion continues");
+  assert.notEqual(w.win.__nav.state.place.kind, "geo");
+});
+test("geolocation: a very coarse fix (8 km) still stays on the place step with a suggestion, no auto results", () => {
   const w = load();
   w.geo.impl = (ok) => ok({ coords: { latitude: -37.8136, longitude: 144.9631, accuracy: 8000 } });
   click(w.win, "#urgent-none"); click(w.win, '[data-cat="housing"]'); click(w.win, "#use-location");
   assert.equal(w.doc.getElementById("place-note").hidden, false);
+  assert.match(w.doc.getElementById("place-note").textContent, /approximate location/i);
   assert.match(w.doc.getElementById("place-note").textContent, /postcode/i);
   assert.equal(w.doc.getElementById("step-place").hidden, false);
   assert.equal(w.win.__nav.state.place, null);
+  assert.match(w.doc.getElementById("place-input").value, /\d{4}/);
 });
 test("geolocation: a point outside Victoria (Sydney) is refused", () => {
   const w = load();

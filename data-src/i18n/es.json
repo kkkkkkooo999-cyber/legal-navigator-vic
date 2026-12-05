@@ -60,8 +60,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "A unos {km} km de {place} (línea recta)",
-"h": "c561d78d7d"
+"v": "A unos {km} km del centro de {place} (línea recta, una estimación)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Servicio telefónico para todo Victoria",
@@ -464,8 +464,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Abierto hasta tarde una noche",
-"h": "c69b54f7f3"
+"v": "Abierto hasta tarde",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Abogado de turno en la corte",
@@ -572,8 +572,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Traducción automática. El inglés es el original. ¿Necesitas un intérprete oral? Llama al 131 450 (gratis, 24 horas).",
-"h": "4fdc391ef0"
+"v": "Esta página es una traducción automática. La hizo una computadora. Nadie la ha revisado, así que puede tener errores. El inglés es el original. ¿Necesita un intérprete? Llame al 131 450 (gratis, 24 horas).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -656,28 +656,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Obtén asesoramiento ahora",
-"h": "3352578a79"
+"v": "A quién llamar sobre un aviso de desalojo",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Llama a Legal Help. Estas líneas de asesoramiento para inquilinos fueron listadas por Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Llame a ambos si puede. Ambos son gratis. Llame temprano.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Alquiler privado: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Llame a Tenants Victoria (inquilinos)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Vivienda pública o casa de alquiler: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Llame a Tenants Victoria (vivienda pública o comunitaria, casa de alquiler)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Llama a Legal Help",
-"h": "94b49075d6"
+"v": "Detenido por la policía",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Llama a Legal Help. Un familiar o un trabajador puede llamar por ti. Legal Help está abierto de 8am a 6pm los días de semana.",
-"h": "00e31b03ab"
+"v": "Usted o alguien que conoce está con la policía. Un familiar o un trabajador puede llamar por usted.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help está cerrado ahora. Llama en el próximo horario de atención. Si alguien está en peligro, llama al 000.",
@@ -800,16 +800,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Este código postal cubre más de un suburbio. Elige el tuyo para mejores distancias:",
-"h": "250082f685"
+"v": "Este código postal cubre más de un suburbio. Toque su suburbio para una distancia más exacta.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Mi suburbio no está aquí",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Las distancias son desde el centro de {place}. Pueden variar hasta {km} km.",
-"h": "292a442b60"
+"v": "Las distancias son estimaciones desde el centro de {place}. Pueden variar hasta {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "¿Algo de esto te describe? (opcional)",
@@ -884,16 +884,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Si tocas “¿Algo está mal?”, se abre una página de GitHub. Solo tiene el nombre del servicio y el tema. No escribas tu historia ahí. GitHub es de otra empresa.",
-"h": "fbb920d639"
+"v": "Si toca “¿Algo está mal?”, se abre su aplicación de correo con un mensaje que solo tiene el ID del servicio. No se envía nada hasta que presione enviar. No escriba su historia ni detalles personales. Si prefiere, hay una página pública de GitHub. GitHub es operado por otra compañía.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Pon esto en tu teléfono",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Agrégalo a tu pantalla de inicio. También funciona sin internet.",
-"h": "d03c2ab381"
+"v": "Agréguelo a su pantalla de inicio para abrirlo con un toque. Después de abrirlo una vez con internet, también puede abrirlo sin internet. Solo probamos esto en el navegador Chrome. Las llamadas aún necesitan señal de teléfono.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Instalar la aplicación",
@@ -992,8 +992,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "El Law Institute of Victoria (LIV) ofrece los primeros 30 minutos gratis. No se da asesoría en ese tiempo. Luego el abogado le dirá el costo.",
-"h": "7c450ce551"
+"v": "El servicio LIV Find Your Lawyer es un servicio de referencia. No es un servicio legal. Puede obtener hasta 3 cartas de referencia por correo electrónico. Cada carta le da una reunión gratuita de hasta 30 minutos con una firma miembro de LIV. En esa reunión, el abogado no da asesoramiento legal. Usted habla sobre su problema, los siguientes pasos y las tarifas. Cualquier asesoramiento o trabajo después de eso se cobra según las tarifas normales de la firma. Muestre la carta antes o durante la reunión.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "En la búsqueda del LIV puede elegir: idioma, horario extendido, gratis o pro bono, sin pago si no gana, y Especialista Acreditado.",
@@ -1116,8 +1116,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Datos revisados por última vez: {date}. Las revisiones en vivo se ejecutan cada noche.",
-"h": "66379279db"
+"v": "Los detalles del servicio se revisaron por última vez el {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Esto no es asesoría legal. Este sitio no es un bufete de abogados.",
@@ -1230,5 +1230,225 @@
 "fit_title": {
 "v": "¿Algo de esto le queda bien? (opcional)",
 "h": "e64af7e35f"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria es para inquilinos. Es un centro legal comunitario gratuito. Líneas telefónicas: días de semana de 9:30am a 12:30pm y de 2:30pm a 4:30pm. Los martes abierto hasta las 6:30pm.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help es para cualquier problema legal. Abierto de 8am a 6pm los días de semana.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Usted tiene derecho a 2 llamadas telefónicas: una a un abogado y otra a un amigo o familiar. La policía debe darle un espacio privado.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Puede pedir hablar con un abogado antes de cualquier pregunta. No espere a que termine la entrevista.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Si no entiende bien el inglés, puede pedir un intérprete calificado. La policía lo paga. No debe ser un familiar.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Si usted es aborigen o isleño del Estrecho de Torres, la policía debe avisar al Victorian Aboriginal Legal Service (VALS). VALS tiene un servicio de custodia de 24 horas.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Llame a VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help puede hablar con usted en horario laboral. Algunos abogados privados responden fuera de horario.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Fuente: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Hemos empezado la búsqueda para {place}. Toque su suburbio abajo si quiere una distancia más exacta.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Mostrando resultados para {place}. Toque un suburbio diferente para cambiar.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Ver todos los servicios",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Todos los servicios que listamos",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Busque por nombre, suburbio o código postal. Esta lista no usa su ubicación.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Buscar",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Tema",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Cualquier tema",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Dónde",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "En cualquier lugar",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Por teléfono o internet, toda Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Una oficina que puede visitar",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} servicios",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Ningún servicio coincide. Intente con menos palabras.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Otras oficinas con el mismo número de teléfono: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Leyendo en voz alta...",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Este navegador no puede leer en voz alta. Intente con otro navegador.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Un proyecto independiente de Uo Automation Lab. No somos un bufete de abogados. No somos un servicio del gobierno.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Sobre nosotros y contacto",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Política de privacidad",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Las traducciones las hace una computadora. Nadie las ha revisado. El inglés es el original.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "unos {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "hoy {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "mañana ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Nuevas citas son el: {v}. Esto estaba en su sitio web el {date}. Puede haber cambiado.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Una computadora también revisa cada sitio web y número de teléfono según un horario. No puede ver cada cambio, como nuevos horarios de apertura. Por favor llame para confirmar.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Reportar un error por correo electrónico",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "o en GitHub (público)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "El correo se abre solo con el ID del servicio. No escriba su historia ni detalles personales.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 semanas",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 semana",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 días hábiles",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 días",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Escriba su suburbio",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "¿Su suburbio no está en la lista? Escríbalo abajo. También puede seguir solo con el código postal. Usaremos el centro del área del código postal.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Usar este suburbio",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Seguir usando solo el código postal",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "No pudimos encontrar ese suburbio en Victoria. Revise la ortografía o siga usando solo el código postal.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "más de {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 minutos",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Información legal gratuita para todo inquilino. Asesoramiento legal (una cita telefónica de 30 minutos) si usted es elegible. La línea de ayuda decide.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Abierto hasta tarde: {day} hasta las {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Noche: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Esta es la opción de pago. Los servicios gratuitos y la línea telefónica gratuita de Legal Help aparecen primero.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Llame a la oficina de 9:30am a 1:00pm y de 2:00pm a 4:30pm los días de semana.",
+"h": "16e157672f"
 }
 }

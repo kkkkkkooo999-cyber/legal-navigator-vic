@@ -63,6 +63,8 @@
  "loc_inaccurate": "Your phone location is not exact enough (about {m} metres off). Please type your postcode.",
  "loc_outside": "Your location is outside Victoria. Type a Victorian postcode, or pick “Skip”.",
  "loc_found": "Location found. It is accurate to about {m} metres.",
+ "loc_approximate": "Your device gave an approximate location (±{km} km). Please confirm or type your suburb/postcode.",
+ "loc_approximate_unknown": "Your device gave an approximate location. Please confirm or type your suburb/postcode.",
  "loc_privacy": "Your location stays on this page. It is never sent.",
  "place_skip": "Skip. Show phone help only.",
  "place_invalid": "We could not find that in Victoria. Try a Victorian postcode like 3000.",

@@ -1,6 +1,6 @@
 # 20-scenario user simulation
 
-Run on 2026-12-03 against the built site. Expected results were hand-checked against the official pages (evidence column).
+Run on 2026-12-05 against the built site. Expected results were hand-checked against the official pages (evidence column).
 
 | # | Scenario | Lang | Postcode | Result | Top results shown | Official-page evidence (hand check) |
 |---|---|---|---|---|---|---|

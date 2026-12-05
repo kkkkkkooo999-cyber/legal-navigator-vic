@@ -12,8 +12,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Terjemahan mesin. Bahasa Inggris adalah aslinya. Perlu penerjemah lisan? Hubungi 131 450 (gratis, 24 jam).",
-"h": "4fdc391ef0"
+"v": "Halaman ini diterjemahkan oleh mesin. Komputer yang membuatnya. Tidak ada orang yang memeriksanya, jadi mungkin ada kesalahan. Bahasa Inggris adalah bahasa aslinya. Perlu penerjemah lisan? Telepon 131 450 (gratis, 24 jam).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -96,28 +96,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Dapatkan nasihat sekarang",
-"h": "3352578a79"
+"v": "Siapa yang harus dihubungi tentang pemberitahuan untuk pindah",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Hubungi Legal Help. Saluran nasihat penyewa ini didaftarkan oleh Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Hubungi keduanya jika bisa. Keduanya gratis. Hubungi lebih awal.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Menyewa pribadi: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Hubungi Tenants Victoria (penyewa)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Perumahan umum atau rumah sewa kamar: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Hubungi Tenants Victoria (perumahan umum atau komunitas, rumah sewa kamar)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Hubungi Legal Help",
-"h": "94b49075d6"
+"v": "Ditahan oleh polisi",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Hubungi Legal Help. Anggota keluarga atau pekerja bisa menelepon untuk Anda. Legal Help buka jam 8 pagi sampai 6 sore pada hari kerja.",
-"h": "00e31b03ab"
+"v": "Anda atau seseorang yang Anda kenal sedang bersama polisi. Anggota keluarga atau pekerja dapat menelepon untuk Anda.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help tutup sekarang. Hubungi pada jam buka berikutnya. Jika seseorang dalam bahaya, hubungi 000.",
@@ -240,16 +240,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Kode pos ini mencakup lebih dari satu daerah. Pilih daerah Anda untuk jarak yang lebih baik:",
-"h": "250082f685"
+"v": "Kode pos ini mencakup lebih dari satu daerah. Ketuk daerah Anda untuk jarak yang lebih tepat.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Daerah saya tidak ada di sini",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Jarak dihitung dari tengah {place}. Bisa meleset hingga {km} km.",
-"h": "292a442b60"
+"v": "Jarak adalah perkiraan dari tengah {place}. Bisa meleset hingga {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Apakah ada yang cocok dengan Anda? (opsional)",
@@ -340,8 +340,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Sekitar {km} km dari {place} (garis lurus)",
-"h": "c561d78d7d"
+"v": "Sekitar {km} km dari tengah {place} (garis lurus, sebuah perkiraan)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Layanan telepon untuk seluruh Victoria",
@@ -600,8 +600,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "The Law Institute of Victoria (LIV) memberikan 30 menit pertama secara gratis. Tidak ada saran yang diberikan saat itu. Setelahnya, pengacara akan memberi tahu biayanya.",
-"h": "7c450ce551"
+"v": "Layanan LIV Find Your Lawyer adalah layanan rujukan. Ini bukan layanan hukum. Anda bisa mendapatkan hingga 3 surat rujukan melalui email. Setiap surat memberi Anda pertemuan gratis hingga 30 menit dengan firma anggota LIV. Dalam pertemuan itu, pengacara tidak memberikan saran hukum. Anda bicara tentang masalah Anda, langkah selanjutnya, dan biayanya. Saran atau pekerjaan apa pun setelah itu dikenakan biaya normal firma tersebut. Tunjukkan surat itu sebelum atau saat pertemuan.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Di pencarian LIV Anda bisa memilih: bahasa, setelah jam kerja, gratis atau pro bono, tidak menang tidak bayar, dan Spesialis Terakreditasi.",
@@ -724,8 +724,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Data terakhir diperiksa: {date}. Pemeriksaan langsung berjalan setiap malam.",
-"h": "66379279db"
+"v": "Detail layanan terakhir diperiksa pada {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Ini bukan saran hukum. Situs ini bukan kantor hukum.",
@@ -1024,8 +1024,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Buka sampai malam",
-"h": "c69b54f7f3"
+"v": "Buka sampai larut",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Pengacara piket di pengadilan",
@@ -1164,16 +1164,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Jika Anda mengetuk “Ada yang salah?”, halaman GitHub akan terbuka. Halaman itu hanya berisi nama layanan dan topik. Jangan ketik cerita Anda di sana. GitHub dijalankan oleh perusahaan lain.",
-"h": "fbb920d639"
+"v": "Jika Anda mengetuk “Ada yang salah?”, aplikasi email Anda terbuka dengan pesan yang hanya berisi ID layanan. Tidak ada yang dikirim sampai Anda menekan kirim. Jangan tulis cerita atau detail pribadi Anda. Jika Anda mau, ada halaman GitHub publik sebagai gantinya. GitHub dijalankan oleh perusahaan lain.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Pasang di ponsel Anda",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Tambahkan ke layar utama Anda. Ini juga berfungsi tanpa internet.",
-"h": "d03c2ab381"
+"v": "Tambahkan ke layar utama Anda untuk membukanya dalam satu ketukan. Setelah Anda membukanya sekali dengan internet, aplikasi mungkin juga bisa dibuka tanpa internet. Kami menguji ini hanya di peramban Chrome. Panggilan telepon masih memerlukan sinyal telepon.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Pasang aplikasi",
@@ -1230,5 +1230,225 @@
 "docs_lawdepot": {
 "v": "Templat LawDepot (kami mungkin mendapat komisi)",
 "h": "fee45f1f02"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria adalah untuk penyewa. Ini adalah pusat hukum komunitas gratis. Saluran telepon: hari kerja 9:30 pagi–12:30 siang dan 2:30 siang–4:30 sore. Hari Selasa buka sampai 6:30 sore.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help adalah untuk masalah hukum apa pun. Buka jam 8 pagi sampai 6 sore pada hari kerja.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Anda punya hak untuk 2 panggilan telepon: satu ke pengacara dan satu ke teman atau kerabat. Polisi harus memberi Anda tempat pribadi.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Anda bisa minta bicara dengan pengacara sebelum menjawab pertanyaan apa pun. Jangan tunggu sampai wawancara selesai.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Jika Anda tidak mengerti bahasa Inggris dengan baik, Anda bisa minta penerjemah yang ahli. Polisi yang membayar biayanya. Penerjemah tidak boleh kerabat Anda.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Jika Anda orang Aborigin atau Penduduk Kepulauan Selat Torres, polisi harus memberi tahu Victorian Aboriginal Legal Service (VALS). VALS punya layanan tahanan 24 jam.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Hubungi VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help bisa bicara dengan Anda pada jam kerja. Beberapa pengacara pribadi menjawab setelah jam kerja.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Sumber: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Kami sudah mulai mencari untuk {place}. Ketuk daerah Anda di bawah jika Anda ingin jarak yang lebih tepat.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Menampilkan hasil untuk {place}. Ketuk daerah lain untuk mengubah.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Lihat semua layanan",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Semua layanan yang kami daftarkan",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Cari berdasarkan nama, daerah, atau kode pos. Daftar ini tidak menggunakan lokasi Anda.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Cari",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Topik",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Topik apa pun",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Di mana",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Di mana saja",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Telepon atau daring, seluruh Victoria",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Kantor yang bisa Anda kunjungi",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "{n} layanan",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Tidak ada layanan yang cocok. Coba kata yang lebih sedikit.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Kantor lain dengan nomor telepon yang sama: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Membaca dengan suara keras…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Peramban ini tidak bisa membaca dengan suara keras. Coba peramban lain.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Proyek independen oleh Uo Automation Lab. Kami bukan firma hukum. Kami bukan layanan pemerintah.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Tentang kami dan kontak",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Kebijakan privasi",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Terjemahan dibuat oleh komputer. Tidak ada orang yang memeriksanya. Bahasa Inggris adalah bahasa aslinya.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "sekitar {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "hari ini {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "besok ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Janji temu baru pada: {v}. Ini ada di situs web mereka pada {date}. Mungkin sudah berubah.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Komputer juga memeriksa setiap situs web dan nomor telepon sesuai jadwal. Komputer tidak bisa melihat setiap perubahan, seperti jam buka baru. Harap telepon untuk memastikan.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Laporkan kesalahan melalui email",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "atau di GitHub (publik)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Email terbuka hanya dengan ID layanan. Jangan tulis cerita atau detail pribadi Anda.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "2 minggu",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "1 minggu",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "2 hari kerja",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "1–2 hari",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Ketik daerah Anda",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Daerah Anda tidak ada dalam daftar? Ketik di bawah. Anda juga bisa terus menggunakan kode pos saja. Kami kemudian menggunakan bagian tengah area kode pos.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Gunakan daerah ini",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Tetap gunakan kode pos saja",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Kami tidak bisa menemukan daerah itu di Victoria. Periksa ejaannya, atau terus gunakan kode pos saja.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "lebih dari {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "30 menit",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Informasi hukum gratis untuk setiap penyewa. Saran hukum (satu janji temu telepon 30 menit) jika Anda memenuhi syarat. Saluran bantuan yang memutuskan.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Buka sampai larut: {day} sampai {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Malam hari: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Ini adalah pilihan berbayar. Layanan gratis dan saluran telepon Legal Help gratis dicantumkan terlebih dahulu.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Telepon kantor jam 9:30 pagi–1:00 siang dan 2:00 siang–4:30 sore pada hari kerja.",
+"h": "16e157672f"
 }
 }

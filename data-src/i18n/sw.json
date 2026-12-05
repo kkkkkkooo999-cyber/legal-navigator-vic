@@ -184,8 +184,8 @@
 "h": "0482caa10d"
 },
 "b_after_hours": {
-"v": "Wazi hadi usiku",
-"h": "c69b54f7f3"
+"v": "Wazi hadi kuchelewa",
+"h": "6e7da5b984"
 },
 "b_duty_court": {
 "v": "Wakili wa zamu mahakamani",
@@ -320,8 +320,8 @@
 "h": "ace971b75f"
 },
 "private_body": {
-"v": "Law Institute of Victoria (LIV) inatoa dakika 30 za kwanza bila malipo. Hakuna ushauri unaotolewa wakati huo. Kisha wakili atataja ada.",
-"h": "7c450ce551"
+"v": "Huduma ya LIV Find Your Lawyer ni huduma ya rufaa. Si huduma ya kisheria. Unaweza kupata hadi barua 3 za rufaa kwa barua pepe. Kila barua inakupa mkutano wa bure wa hadi dakika 30 na kampuni mwanachama wa LIV. Katika mkutano huo wakili hatoi ushauri wa kisheria. Unazungumzia tatizo lako, hatua zinazofuata na ada. Ushauri au kazi yoyote baada ya hapo inatozwa ada za kawaida za kampuni. Onyesha barua hiyo kabla au wakati wa mkutano.",
+"h": "e4cc0feb42"
 },
 "private_filters": {
 "v": "Katika utafutaji wa LIV unaweza kuchagua: lugha, saa za ziada, bila malipo au pro bono, hakuna ushindi hakuna ada, na Mtaalamu Aliyeidhinishwa.",
@@ -444,8 +444,8 @@
 "h": "92bc387670"
 },
 "footer_updated": {
-"v": "Data iliangaliwa mara ya mwisho: {date}. Ukaguzi wa moja kwa moja hufanyika kila usiku.",
-"h": "66379279db"
+"v": "Maelezo ya huduma yalikaguliwa mara ya mwisho tarehe {date}.",
+"h": "d657c5918f"
 },
 "footer_not_advice": {
 "v": "Huu sio ushauri wa kisheria. Tovuti hii sio ofisi ya sheria.",
@@ -600,16 +600,16 @@
 "h": "a4fde5b93b"
 },
 "privacy_feedback": {
-"v": "Ukigusa “Kuna tatizo?”, ukurasa wa GitHub unafunguka. Una jina la huduma na mada pekee. Usiandike hadithi yako hapo. GitHub inaendeshwa na kampuni nyingine.",
-"h": "fbb920d639"
+"v": "Ukigusa “Something wrong?”, programu yako ya barua pepe inafunguka na ujumbe wenye kitambulisho cha huduma pekee. Hakuna kinachotumwa hadi ubonyeze kutuma. Usiandike hadithi yako au maelezo ya kibinafsi. Ikiwa unapendelea, kuna ukurasa wa umma wa GitHub badala yake. GitHub inaendeshwa na kampuni nyingine.",
+"h": "2111e2736b"
 },
 "install_title": {
 "v": "Iweke kwenye simu yako",
 "h": "4a9ce0defe"
 },
 "install_body": {
-"v": "Iongeze kwenye skrini yako ya nyumbani. Inafanya kazi hata bila intaneti.",
-"h": "d03c2ab381"
+"v": "Iweke kwenye simu yako ili uifungue kwa kugusa mara moja. Baada ya kuifungua mara moja ukiwa na intaneti, inaweza kufunguka hata bila intaneti. Tumejaribu hili kwenye kivinjari cha Chrome pekee. Kupiga simu bado kunahitaji mtandao wa simu.",
+"h": "6d31935ded"
 },
 "install_button": {
 "v": "Sakinisha programu",
@@ -680,8 +680,8 @@
 "h": "89b86ab0e6"
 },
 "mt_note": {
-"v": "Tafsiri ya mashine. Kiingereza ndiyo lugha asilia. Je, unahitaji mkalimani wa mazungumzo? Piga 131 450 (bila malipo, saa 24).",
-"h": "4fdc391ef0"
+"v": "Ukurasa huu umetafsiriwa na kompyuta. Kompyuta ndiyo iliyoifanya. Hakuna mtu aliyeikagua, kwa hivyo inaweza kuwa na makosa. Kiingereza ndiyo lugha asilia. Je, unahitaji mkalimani wa lugha? Piga simu 131 450 (bila malipo, saa 24).",
+"h": "37dd875521"
 },
 "quick_exit": {
 "v": "Quick exit",
@@ -764,28 +764,28 @@
 "h": "ec04fe49d8"
 },
 "urgent_evict_title": {
-"v": "Pata ushauri sasa",
-"h": "3352578a79"
+"v": "Nani wa kumpigia simu kuhusu notisi ya kuondoka",
+"h": "dfe05f2c0c"
 },
 "urgent_evict_body": {
-"v": "Piga Legal Help. Namba hizi za ushauri kwa wapangaji zimeorodheshwa na Fitzroy Legal Service:",
-"h": "ba5da2aa88"
+"v": "Piga simu zote mbili ikiwa unaweza. Zote ni bure. Piga simu mapema.",
+"h": "416d771ab1"
 },
 "tenants_private": {
-"v": "Kupanga nyumba binafsi: (03) 9416 2577",
-"h": "3a6f08bf7d"
+"v": "Piga simu Tenants Victoria (wapangaji)",
+"h": "86285e0e4a"
 },
 "tenants_social": {
-"v": "Nyumba ya serikali au nyumba ya kupanga vyumba: 1800 068 860",
-"h": "7c8f6f935b"
+"v": "Piga simu Tenants Victoria (nyumba za serikali au jamii, nyumba za kupanga vyumba)",
+"h": "e534fc91fc"
 },
 "urgent_arrest_title": {
-"v": "Piga Legal Help",
-"h": "94b49075d6"
+"v": "Umeshikwa na polisi",
+"h": "02be37717e"
 },
 "urgent_arrest_body": {
-"v": "Piga Legal Help. Mwanafamilia au mfanyakazi anaweza kukupigia simu. Legal Help iko wazi kuanzia saa 2 asubuhi hadi saa 12 jioni siku za kazi.",
-"h": "00e31b03ab"
+"v": "Wewe au mtu unayemjua yuko na polisi. Mwanafamilia au mfanyakazi anaweza kupiga simu kwa ajili yako.",
+"h": "ed9bb44279"
 },
 "urgent_after_hours": {
 "v": "Legal Help imefungwa sasa. Piga simu wakati mwingine itakapofunguliwa. Ikiwa mtu yuko hatarini, piga 000.",
@@ -908,16 +908,16 @@
 "h": "4145862203"
 },
 "place_pick_suburb": {
-"v": "Msimbo huu wa posta unahusu zaidi ya mtaa mmoja. Chagua wako kwa umbali bora zaidi:",
-"h": "250082f685"
+"v": "Postikodi hii inashughulikia zaidi ya mtaa mmoja. Gusa mtaa wako kwa umbali sahihi zaidi.",
+"h": "23c2916317"
 },
 "place_pick_none": {
 "v": "Mtaa wangu hauko hapa",
 "h": "c30f6660c7"
 },
 "place_area_note": {
-"v": "Umbali ni kutoka katikati ya {place}. Unaweza kuwa na tofauti ya hadi {km} km.",
-"h": "292a442b60"
+"v": "Umbali ni makadirio kutoka katikati ya {place}. Inaweza kuwa na tofauti ya hadi {km} km.",
+"h": "80cb8e137f"
 },
 "q_fit": {
 "v": "Je, lolote kati ya haya linakuhusu? (hiari)",
@@ -1008,8 +1008,8 @@
 "h": "cccc413a54"
 },
 "why_distance": {
-"v": "Takriban {km} km kutoka {place} (mstari ulionyooka)",
-"h": "c561d78d7d"
+"v": "Takriban {km} km kutoka katikati ya {place} (mstari ulionyooka, makadirio)",
+"h": "070ae8ff01"
 },
 "why_statewide": {
 "v": "Huduma ya simu kwa Victoria yote",
@@ -1226,5 +1226,229 @@
 "w_up_to": {
 "v": "hadi {v}",
 "h": "c518546113"
+},
+"evict_tv_who": {
+"v": "Tenants Victoria ni kwa ajili ya wapangaji. Ni kituo cha kisheria cha jamii bila malipo. Laini za simu: siku za kazi 9:30am–12:30pm na 2:30pm–4:30pm. Jumanne wazi hadi 6:30pm.",
+"h": "97e7a87571"
+},
+"evict_vla_who": {
+"v": "Victoria Legal Aid Legal Help ni kwa ajili ya tatizo lolote la kisheria. Wazi 8am hadi 6pm siku za kazi.",
+"h": "de524a239f"
+},
+"custody_calls": {
+"v": "Una haki ya kupiga simu 2: moja kwa wakili na moja kwa rafiki au ndugu. Polisi lazima wakupatie nafasi ya faragha.",
+"h": "00ae1babe2"
+},
+"custody_lawyer": {
+"v": "Unaweza kuomba kuzungumza na wakili kabla ya maswali yoyote. Usisubiri hadi mahojiano yaisha.",
+"h": "a410492d51"
+},
+"custody_interp": {
+"v": "Ikiwa huelewi Kiingereza vizuri, unaweza kuomba mkalimani mwenye sifa. Polisi watalipia. Mkalimani hapaswi kuwa ndugu.",
+"h": "6d3b98bc3d"
+},
+"custody_first_nations": {
+"v": "Ikiwa wewe ni Mzawa wa Australia au wa Visiwa vya Torres Strait, polisi lazima wamjulishe Victorian Aboriginal Legal Service (VALS). VALS ina huduma ya kizuizini ya saa 24.",
+"h": "f307fb5bb8"
+},
+"custody_call_vals": {
+"v": "Piga simu VALS (Aboriginal Legal Service)",
+"h": "16cba9cf51"
+},
+"custody_vla_note": {
+"v": "Victoria Legal Aid Legal Help inaweza kuzungumza nawe wakati wa saa za kazi. Mawakili wengine binafsi hujibu baada ya saa za kazi.",
+"h": "7f13e7bbfd"
+},
+"custody_source": {
+"v": "Chanzo: Victoria Legal Aid, Being arrested",
+"h": "a0ebf9b36d"
+},
+"place_pick_searched": {
+"v": "Tumeanza kutafuta {place}. Gusa mtaa wako hapa chini ikiwa unataka umbali sahihi zaidi.",
+"h": "f4c8f19b36"
+},
+"place_pick_change": {
+"v": "Inaonyesha matokeo ya {place}. Gusa mtaa mwingine ili kubadilisha.",
+"h": "b35555c692"
+},
+"see_all": {
+"v": "Ona huduma zote",
+"h": "c71c9d32a6"
+},
+"all_title": {
+"v": "Huduma zote tunazoorodhesha",
+"h": "d9f7d64b0c"
+},
+"all_hint": {
+"v": "Tafuta kwa jina, mtaa au postikodi. Orodha hii haitumii eneo lako.",
+"h": "7a9a15e795"
+},
+"all_search": {
+"v": "Tafuta",
+"h": "bce0641417"
+},
+"all_topic": {
+"v": "Mada",
+"h": "7e13bd176f"
+},
+"all_topic_any": {
+"v": "Mada yoyote",
+"h": "2127f8a85d"
+},
+"all_area": {
+"v": "Wapi",
+"h": "525f61b672"
+},
+"all_area_any": {
+"v": "Popote",
+"h": "cdf9bbefc7"
+},
+"all_area_statewide": {
+"v": "Simu au mtandaoni, Victoria nzima",
+"h": "aabd3f64b9"
+},
+"all_area_local": {
+"v": "Ofisi unayoweza kutembelea",
+"h": "510e8e972e"
+},
+"all_count": {
+"v": "Huduma {n}",
+"h": "bcf5255c97"
+},
+"all_none": {
+"v": "Hakuna huduma inayolingana. Jaribu maneno machache.",
+"h": "a8cd35220b"
+},
+"other_offices": {
+"v": "Ofisi nyingine zenye namba hiyo hiyo ya simu: {list}.",
+"h": "5a770d36a1"
+},
+"listen_playing": {
+"v": "Inasoma kwa sauti…",
+"h": "cddc26a76e"
+},
+"listen_unsupported": {
+"v": "Kivinjari hiki hakiwezi kusoma kwa sauti. Jaribu kivinjari kingine.",
+"h": "61719b7ca7"
+},
+"footer_operator": {
+"v": "Mradi huru wa Uo Automation Lab. Sisi si kampuni ya sheria. Sisi si huduma ya serikali.",
+"h": "a7a3300014"
+},
+"footer_about": {
+"v": "Kuhusu sisi na mawasiliano",
+"h": "468b8ebd26"
+},
+"footer_privacy_page": {
+"v": "Sera ya faragha",
+"h": "7ceacdcaab"
+},
+"footer_mt": {
+"v": "Tafsiri zimefanywa na kompyuta. Hakuna mtu aliyezikagua. Kiingereza ndiyo lugha asilia.",
+"h": "492e9ce0f6"
+},
+"unit_km": {
+"v": "km",
+"h": "08ec69f5be"
+},
+"km_about": {
+"v": "takriban {km} km",
+"h": "a838b93666"
+},
+"when_today": {
+"v": "leo {time}",
+"h": "7f3aa7f49c"
+},
+"when_tomorrow": {
+"v": "kesho ({day}) {time}",
+"h": "611e7b0412"
+},
+"bt_new_appts_dated": {
+"v": "Miadi mipya ni ya: {v}. Hii ilikuwa kwenye tovuti yao tarehe {date}. Inaweza kuwa imebadilika.",
+"h": "5833a7a318"
+},
+"footer_auto": {
+"v": "Kompyuta pia hukagua kila tovuti na namba ya simu kulingana na ratiba. Haiwezi kuona kila mabadiliko, kama vile saa mpya za kufungua. Tafadhali piga simu ili kuthibitisha.",
+"h": "aab5215668"
+},
+"report_email": {
+"v": "Ripoti kosa kwa barua pepe",
+"h": "513e1c70c3"
+},
+"report_github": {
+"v": "au kwenye GitHub (ya umma)",
+"h": "d5641866aa"
+},
+"wrong_note_mail": {
+"v": "Barua pepe inafunguka ikiwa na kitambulisho cha huduma pekee. Usiandike hadithi yako au maelezo ya kibinafsi.",
+"h": "04082805e7"
+},
+"dur_2_weeks": {
+"v": "wiki 2",
+"h": "8c8660be58"
+},
+"dur_1_week": {
+"v": "wiki 1",
+"h": "fdb8d5cd42"
+},
+"dur_2_business_days": {
+"v": "siku 2 za kazi",
+"h": "a881ab66bf"
+},
+"dur_1_2_days": {
+"v": "siku 1–2",
+"h": "7b97a7e038"
+},
+"place_manual_title": {
+"v": "Andika mtaa wako",
+"h": "d903572cec"
+},
+"place_manual_hint": {
+"v": "Mtaa wako hauko kwenye orodha? Andika hapa chini. Unaweza pia kuendelea na postikodi pekee. Kisha tunatumia katikati ya eneo la postikodi.",
+"h": "cc67311b1b"
+},
+"place_manual_btn": {
+"v": "Tumia mtaa huu",
+"h": "2cbba4ac61"
+},
+"place_manual_keep": {
+"v": "Endelea kutumia postikodi pekee",
+"h": "0f9012bc49"
+},
+"place_manual_notfound": {
+"v": "Hatukuweza kupata mtaa huo huko Victoria. Angalia tahajia, au endelea kutumia postikodi pekee.",
+"h": "a1a36097f9"
+},
+"w_more_than": {
+"v": "zaidi ya {v}",
+"h": "8f2ba4cd07"
+},
+"dur_30_minutes": {
+"v": "dakika 30",
+"h": "31bbe8890d"
+},
+"x_tenantsvic": {
+"v": "Taarifa za kisheria bila malipo kwa kila mpangaji. Ushauri wa kisheria (miadi moja ya simu ya dakika 30) ikiwa unastahiki. Laini ya usaidizi ndiyo inayoamua.",
+"h": "ae00a8e62c"
+},
+"b_late_day": {
+"v": "Wazi hadi kuchelewa: {day} hadi {time}",
+"h": "77d47c8b75"
+},
+"b_night_at": {
+"v": "Jioni: {when}",
+"h": "d6653c330c"
+},
+"private_after_free": {
+"v": "Hili ni chaguo la kulipia. Huduma za bure na laini ya simu ya Legal Help ya bure zimeorodheshwa kwanza.",
+"h": "63cba78633"
+},
+"h_westjustice_phone": {
+"v": "Piga simu ofisini 9:30am–1:00pm na 2:00pm–4:30pm siku za kazi.",
+"h": "16e157672f"
+},
+"privacy_body": {
+"v": "Ukurasa huu unafanya kazi kwenye kivinjari chako. Postikodi yako, mahali na chaguo zako hazitumwi popote. Hatuhifadhi chochote. Hatutumii vidakuzi wala vifuatiliaji. Utafutaji wa mahali hutumia orodha iliyo ndani ya ukurasa huu.",
+"h": "a6bf577bdb"
 }
 }
