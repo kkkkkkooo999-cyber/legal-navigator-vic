@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-06",
+ "checkedOn": "2026-12-07",
  "links": {
   "https://lsbc.vic.gov.au/consumers/registers-lawyers/information-about-lawyer-disciplinary-action": "ok",
   "https://lsbc.vic.gov.au/register-of-lawyers": "ok",
@@ -14,7 +14,7 @@
   "https://www.tisnational.gov.au/": "ok"
  },
  "deadLinks": [],
- "checkedAt": "2026-12-06T05:02+11:00",
+ "checkedAt": "2026-12-07T05:01+11:00",
  "method": "tools/legal-nav-verify.py (official pages, ABN Lookup). VLSB+C and disciplinary registers are link-out only.",
  "hiddenCount": 2,
  "services": {
@@ -24,11 +24,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-broadmeadows": {
    "web": "ok",
@@ -36,11 +36,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-dandenong": {
    "web": "ok",
@@ -48,11 +48,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-frankston": {
    "web": "ok",
@@ -60,11 +60,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-ringwood": {
    "web": "ok",
@@ -72,11 +72,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-sunshine": {
    "web": "ok",
@@ -84,11 +84,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-ballarat": {
    "web": "ok",
@@ -96,11 +96,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-bairnsdale": {
    "web": "ok",
@@ -108,11 +108,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-bendigo": {
    "web": "ok",
@@ -120,11 +120,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-geelong": {
    "web": "ok",
@@ -132,11 +132,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-horsham": {
    "web": "ok",
@@ -144,11 +144,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-mildura": {
    "web": "ok",
@@ -156,11 +156,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-morwell": {
    "web": "ok",
@@ -168,11 +168,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-shepparton": {
    "web": "ok",
@@ -180,11 +180,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vla-warrnambool": {
    "web": "ok",
@@ -192,11 +192,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "imcl-north-melbourne": {
    "web": "ok",
@@ -204,11 +204,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 513 362 759",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "imcl-kensington": {
    "web": "ok",
@@ -216,11 +216,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 513 362 759",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "fls-fitzroy": {
    "web": "ok",
@@ -228,11 +228,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "13 421 440 211",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "nclc-broadmeadows": {
    "web": "ok",
@@ -240,11 +240,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "50 570 314 348",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "nclc-wallan": {
    "web": "ok",
@@ -252,11 +252,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "50 570 314 348",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "pclc-frankston": {
    "web": "ok",
@@ -264,11 +264,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "pclc-bentleigh": {
    "web": "ok",
@@ -276,11 +276,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "pclc-cranbourne": {
    "web": "ok",
@@ -288,11 +288,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "pclc-rosebud": {
    "web": "ok",
@@ -300,11 +300,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "smls-springvale": {
    "web": "ok",
@@ -312,11 +312,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "96 206 448 228",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "smls-narre-warren": {
    "web": "ok",
@@ -324,11 +324,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "96 206 448 228",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "southside-stkilda": {
    "web": "ok",
@@ -336,11 +336,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "83 519 420 198",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "barwon-belmont": {
    "web": "ok",
@@ -348,11 +348,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "75 659 039 490",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "allied-ballarat": {
    "web": "ok",
@@ -360,11 +360,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "64 680 414 789",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "allied-horsham": {
    "web": "ok",
@@ -372,11 +372,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "64 680 414 789",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "lcclc-bendigo": {
    "web": "ok",
@@ -384,11 +384,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "gvclc-shepparton": {
    "web": "ok",
@@ -396,11 +396,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "housing-justice-bendigo": {
    "web": "ok",
@@ -408,11 +408,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "gcls-morwell": {
    "web": "ok",
@@ -420,11 +420,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "97 397 067 466",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "hrcls-wodonga": {
    "web": "ok",
@@ -432,11 +432,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "99 081 624 768",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "communityplus-st-albans": {
    "web": "ok",
@@ -444,11 +444,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "63 346 421 167",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "mvls-ascot-vale": {
    "web": "ok",
@@ -456,11 +456,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "99 238 552 414",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "wcc-epping": {
    "web": "ok",
@@ -468,11 +468,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "49 881 724 827",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "youthlaw-carlton": {
    "web": "ok",
@@ -480,11 +480,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "12 794 935 230",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "vals-preston": {
    "web": "ok",
@@ -492,11 +492,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "45 926 675 900",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "djirra-abbotsford": {
    "web": "ok",
@@ -504,11 +504,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "47 125 370 108",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "refugee-legal-melbourne": {
    "web": "ok",
@@ -516,11 +516,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "94 806 293 897",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "wlsv-statewide": {
    "web": "ok",
@@ -528,11 +528,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "49 158 531 102",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "jobwatch-statewide": {
    "web": "ok",
@@ -540,33 +540,33 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "74 615 132 361",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "ssrv-statewide": {
    "web": "ok",
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "seniors-rights-statewide": {
    "web": "ok",
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "justice-connect-statewide": {
    "web": "ok",
@@ -574,11 +574,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "54 206 789 276",
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   },
   "westjustice-sunshine": {
    "web": "ok",
@@ -590,11 +590,11 @@
    "phoneMissing": [
     "(03) 9749 7720"
    ],
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [
     "phone_not_on_official_page"
    ],
-   "failStreak": 3,
+   "failStreak": 4,
    "hide": true,
    "lastOk": null
   },
@@ -608,11 +608,11 @@
    "phoneMissing": [
     "(03) 9749 7720"
    ],
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [
     "phone_not_on_official_page"
    ],
-   "failStreak": 3,
+   "failStreak": 4,
    "hide": true,
    "lastOk": null
   },
@@ -621,11 +621,11 @@
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-06",
+   "checkedOn": "2026-12-07",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-06"
+   "lastOk": "2026-12-07"
   }
  }
 }
