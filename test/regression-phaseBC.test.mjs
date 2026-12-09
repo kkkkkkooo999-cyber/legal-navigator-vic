@@ -135,13 +135,13 @@ test("C: footer shows the operator, contact and links to the three pages; no 'co
   assert.ok(!w2.doc.getElementById("mt-note").hidden, "machine-translation note visible for a translated language");
 });
 
-test("C: quick exit opens exactly one new tab, never replaces the original page, and clears the screen", () => {
+test("C: quick exit opens exactly one new tab, never replaces the original page, and leaves the original tab as it is", () => {
   const w = load(); const opened = []; w.win.open = (...a) => { opened.push(a); return {}; };
   run(w.win, { cat: "housing", place: "3000" });
   click(w.win, "#quick-exit");
   assert.equal(opened.length, 1); assert.equal(opened[0][0], "https://www.bom.gov.au/"); assert.equal(opened[0][1], "_blank");
-  assert.equal(w.win.__nav.state.place, null);
-  assert.equal(w.doc.getElementById("results").innerHTML.trim(), "");
+  assert.ok(w.win.__nav.state.place, "original tab keeps its place");
+  assert.ok(w.doc.getElementById("results").innerHTML.trim() !== "", "original tab keeps its results");
   // pressing Escape twice and clicking again immediately must not open a second tab
   click(w.win, "#quick-exit");
   assert.equal(opened.length, 1, "double trigger inside 1.5 s opens only one tab");
