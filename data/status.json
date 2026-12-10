@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-10",
+ "checkedOn": "2026-12-11",
  "links": {
   "https://lsbc.vic.gov.au/consumers/registers-lawyers/information-about-lawyer-disciplinary-action": "ok",
   "https://lsbc.vic.gov.au/register-of-lawyers": "ok",
@@ -14,299 +14,189 @@
   "https://www.tisnational.gov.au/": "ok"
  },
  "deadLinks": [],
- "checkedAt": "2026-12-10T05:35+11:00",
+ "checkedAt": "2026-12-11T05:42+11:00",
  "method": "tools/legal-nav-verify.py (official pages, ABN Lookup). VLSB+C and disciplinary registers are link-out only.",
- "hiddenCount": 17,
+ "hiddenCount": 2,
  "services": {
   "vla-melbourne": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "1300 792 387"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-broadmeadows": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9302 8777"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-dandenong": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9767 7111"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-frankston": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9784 5222"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-ringwood": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9259 5444"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-sunshine": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9300 5333"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-ballarat": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5329 6222",
-    "1800 081 719"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-bairnsdale": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5153 6444"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-bendigo": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5448 2333",
-    "1800 254 500"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-geelong": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5226 5666",
-    "1800 196 200"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-horsham": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5381 6000",
-    "1800 177 638"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-mildura": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5055 4001"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-morwell": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5126 6444"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-shepparton": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5823 6200"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "vla-warrnambool": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "active",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 5559 7222",
-    "1800 651 022"
-   ],
+   "reasons": [],
    "abnNumber": "42 335 622 126",
-   "checkedOn": "2026-12-10",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 2,
-   "hide": true,
-   "lastOk": "2026-12-08"
+   "checkedOn": "2026-12-11",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-11"
   },
   "imcl-north-melbourne": {
    "web": "ok",
@@ -314,11 +204,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 513 362 759",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "imcl-kensington": {
    "web": "ok",
@@ -326,11 +216,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 513 362 759",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "fls-fitzroy": {
    "web": "ok",
@@ -338,11 +228,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "13 421 440 211",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "nclc-broadmeadows": {
    "web": "ok",
@@ -350,11 +240,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "50 570 314 348",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "nclc-wallan": {
    "web": "ok",
@@ -362,11 +252,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "50 570 314 348",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "pclc-frankston": {
    "web": "ok",
@@ -374,11 +264,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "pclc-bentleigh": {
    "web": "ok",
@@ -386,11 +276,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "pclc-cranbourne": {
    "web": "ok",
@@ -398,11 +288,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "pclc-rosebud": {
    "web": "ok",
@@ -410,11 +300,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 591 244 622",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "smls-springvale": {
    "web": "ok",
@@ -422,11 +312,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "96 206 448 228",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "smls-narre-warren": {
    "web": "ok",
@@ -434,11 +324,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "96 206 448 228",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "southside-stkilda": {
    "web": "ok",
@@ -446,11 +336,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "83 519 420 198",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "barwon-belmont": {
    "web": "ok",
@@ -458,11 +348,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "75 659 039 490",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "allied-ballarat": {
    "web": "ok",
@@ -470,11 +360,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "64 680 414 789",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "allied-horsham": {
    "web": "ok",
@@ -482,11 +372,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "64 680 414 789",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "lcclc-bendigo": {
    "web": "ok",
@@ -494,11 +384,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "gvclc-shepparton": {
    "web": "ok",
@@ -506,11 +396,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "housing-justice-bendigo": {
    "web": "ok",
@@ -518,11 +408,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "23 082 541 240",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "gcls-morwell": {
    "web": "ok",
@@ -530,11 +420,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "97 397 067 466",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "hrcls-wodonga": {
    "web": "ok",
@@ -542,11 +432,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "99 081 624 768",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "communityplus-st-albans": {
    "web": "ok",
@@ -554,11 +444,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "63 346 421 167",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "mvls-ascot-vale": {
    "web": "ok",
@@ -566,11 +456,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "99 238 552 414",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "wcc-epping": {
    "web": "ok",
@@ -578,11 +468,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "49 881 724 827",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "youthlaw-carlton": {
    "web": "ok",
@@ -590,11 +480,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "12 794 935 230",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "vals-preston": {
    "web": "ok",
@@ -602,11 +492,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "45 926 675 900",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "djirra-abbotsford": {
    "web": "ok",
@@ -614,11 +504,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "47 125 370 108",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "refugee-legal-melbourne": {
    "web": "ok",
@@ -626,11 +516,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "94 806 293 897",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "wlsv-statewide": {
    "web": "ok",
@@ -638,11 +528,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "49 158 531 102",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "jobwatch-statewide": {
    "web": "ok",
@@ -650,33 +540,33 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "74 615 132 361",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "ssrv-statewide": {
    "web": "ok",
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "seniors-rights-statewide": {
    "web": "ok",
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "justice-connect-statewide": {
    "web": "ok",
@@ -684,11 +574,11 @@
    "abn": "active",
    "reasons": [],
    "abnNumber": "54 206 789 276",
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   },
   "westjustice-sunshine": {
    "web": "ok",
@@ -700,11 +590,11 @@
    "phoneMissing": [
     "(03) 9749 7720"
    ],
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [
     "phone_not_on_official_page"
    ],
-   "failStreak": 7,
+   "failStreak": 8,
    "hide": true,
    "lastOk": null
   },
@@ -718,11 +608,11 @@
    "phoneMissing": [
     "(03) 9749 7720"
    ],
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [
     "phone_not_on_official_page"
    ],
-   "failStreak": 7,
+   "failStreak": 8,
    "hide": true,
    "lastOk": null
   },
@@ -731,11 +621,11 @@
    "phone": "ok",
    "abn": "n/a",
    "reasons": [],
-   "checkedOn": "2026-12-10",
+   "checkedOn": "2026-12-11",
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-10"
+   "lastOk": "2026-12-11"
   }
  }
 }
