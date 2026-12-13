@@ -263,7 +263,7 @@ EN = {
 "open_gmaps": "Directions in Google Maps",
 "website": "Official page",
 "last_verified": "Checked {date}",
-"live_checked": "Website and phone checked live: {date}",
+"live_checked": "Official website checked {date}",
 "wrong_info": "Something wrong?",
 "wrong_pick": "What is wrong?",
 "wrong_phone": "Phone",

@@ -8,7 +8,7 @@ h2 { font-size:1.3rem; margin:0 0 0.6rem; line-height:1.3; }
 h3 { font-size:1.15rem; margin:0.2rem 0 0.4rem; line-height:1.3; }
 p { margin:0 0 0.7rem; }
 .muted { color:var(--muted); }
-.topbar { display:flex; gap:0.5rem; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:20; background:var(--bg); padding:0.4rem 0; }
+.topbar { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:20; background:var(--bg); padding:0.4rem 0; }
 .topbar select { flex:1; min-width:0; }
 select#lang-select { width:100%; min-height:3rem; font:inherit; font-weight:600; padding:0.5rem 0.7rem; border:2px solid var(--accent); border-radius:0.6rem; background:#fff; color:inherit; }
 #quick-exit { width:auto; min-height:3rem; padding:0.5rem 0.9rem; background:var(--danger); border-color:var(--danger); color:#fff; font-weight:700; white-space:nowrap; }
@@ -102,3 +102,7 @@ html[dir="rtl"] .arrow{display:inline-block;transform:scaleX(-1)}
 .place-manual #place-use { margin:0 0 0.7rem; }
 .place-alt { margin:0; }
 
+
+/* N4: a disabled button must look disabled. */
+button:disabled, .btn:disabled { opacity: .55; cursor: not-allowed; }
+#place-use:disabled { background: #7d8f8d; border-color: #7d8f8d; }

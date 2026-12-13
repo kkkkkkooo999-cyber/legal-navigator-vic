@@ -410,7 +410,7 @@ test("browser language is picked up (ko, ja, zh-TW, fa-AF) and Korean/Japanese s
 // ---------- read aloud, quick exit, PWA bits ----------
 test("read-aloud: Listen button speaks the top result in the page language when the browser has speech", () => {
   const w = load({ speech: true, lang: "ja" }); run(w.win, { cat: "work", place: "3000" });
-  click(w.win, "#r-listen"); assert.equal(w.spoken.length, 1); assert.equal(w.spoken[0].lang, "ja-JP"); assert.ok(w.spoken[0].text.length > 20);
+  click(w.win, "#r-listen"); assert.ok(w.spoken.length >= 1, "reads aloud in chunks"); assert.ok(w.spoken.every((u) => u.lang === "ja-JP")); assert.ok(w.spoken.map((u) => u.text).join(" ").length > 20);
   const w2 = load(); run(w2.win, { cat: "work", place: "3000" }); assert.ok(w2.doc.getElementById("r-listen"), "button stays; it explains when the browser cannot read aloud");
 });
 test("quick exit button exists and double Escape triggers it", () => {
