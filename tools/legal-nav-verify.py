@@ -70,6 +70,27 @@ def page_digits(text: str) -> str:
     return re.sub(r"\D", "", t)
 
 
+def phone_in_text(text: str, tel: str) -> bool:
+    """True if the phone number appears in raw text (e.g. a JS bundle), allowing spaces/dots/dashes/brackets between digits and +61 / 0 prefixes."""
+    d = re.sub(r"\D", "", tel)
+    if len(d) < 8: return False
+    local = d[1:] if d.startswith("0") else d
+    sep = r"[^0-9A-Za-z]{0,3}"
+    body = sep.join(re.escape(c) for c in local)
+    prefix = r"(?:0|\+?\s?61)" + sep + r"(?:\(?0\)?" + sep + r")?" if d.startswith("0") else ""  # 1300 / 1800 numbers have no 0 or +61 prefix
+    return re.search(r"(?<![0-9])" + prefix + body + r"(?![0-9])", text) is not None
+
+
+def same_origin_scripts(url: str, page: str, limit: int = 6):
+    """Same-origin <script src> URLs of an HTML page (for single-page sites whose HTML is only a shell)."""
+    host = urllib.parse.urlparse(url).netloc
+    out = []
+    for m in re.finditer(r'''(?is)<script[^>]+src=["']([^"']+)["']''', page):
+        u = urllib.parse.urljoin(url, html.unescape(m.group(1)))
+        if urllib.parse.urlparse(u).netloc == host and u not in out: out.append(u)
+    return out[:limit]
+
+
 def abn_status(abn: str):
     digits = re.sub(r"\D", "", abn)
     status, text, kind = fetch(f"https://abr.business.gov.au/ABN/View?abn={digits}")
@@ -134,16 +155,29 @@ def main():
         p = prev.get(s["id"], {})
         res = {"web": "unknown", "phone": "unknown", "abn": "n/a", "reasons": []}
         urls = [u for u in dict.fromkeys([s.get("sourceUrl"), s.get("scopeUrl"), s.get("url")]) if u]
-        texts = []
+        texts, pages = [], []
         for u in urls:
             status, text, kind = fetch(u)
             time.sleep(1)
-            if kind == "ok": texts.append(text); res["web"] = "ok"
+            if kind == "ok": texts.append(text); pages.append((u, text)); res["web"] = "ok"
             elif kind == "down" and res["web"] != "ok": res["web"] = "down"
             elif kind == "error" and res["web"] == "unknown": res["web"] = "error"
         if texts:
             digits = " ".join(page_digits(t) for t in texts)  # a phone may be on any of the service's official pages
-            missing = [ph["number"] for ph in s.get("phones", []) if re.sub(r"\D", "", ph["tel"]) not in digits]
+            missing = [ph for ph in s.get("phones", []) if re.sub(r"\D", "", ph["tel"]) not in digits]
+            if missing:
+                # Single-page sites (e.g. westjustice.org.au) ship an empty HTML shell; the phone is in their own JS bundle.
+                # Only same-origin scripts are read, and only for phones the HTML did not contain. A number that is truly gone stays "missing".
+                bundles = []
+                for u, pg in pages:
+                    for su in same_origin_scripts(u, pg):
+                        if su in [b[0] for b in bundles]: continue
+                        st2, js, kd2 = fetch(su, tries=1); time.sleep(1)
+                        if kd2 == "ok": bundles.append((su, js))
+                still = [ph for ph in missing if not any(phone_in_text(js, ph["tel"]) for _, js in bundles)]
+                if len(still) < len(missing): res["phoneVia"] = "script"
+                missing = still
+            missing = [ph["number"] for ph in missing]
             res["phone"] = "ok" if not missing else "missing"
             if missing: res["phoneMissing"] = missing
         info = abns.get(s["org"])

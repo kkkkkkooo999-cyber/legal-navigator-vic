@@ -4,7 +4,7 @@
   "https://lsbc.vic.gov.au/consumers/registers-lawyers/information-about-lawyer-disciplinary-action": "ok",
   "https://lsbc.vic.gov.au/register-of-lawyers": "ok",
   "https://www.fcfcoa.gov.au/": "unknown",
-  "https://www.fwc.gov.au/timeframe-lodgment": "unknown",
+  "https://www.fwc.gov.au/timeframe-lodgment": "ok",
   "https://www.google.com/maps/dir/?api=1&destination=": "ok",
   "https://www.legalaid.vic.gov.au/being-arrested": "ok",
   "https://www.legalaid.vic.gov.au/speak-to-us": "ok",
@@ -14,9 +14,9 @@
   "https://www.tisnational.gov.au/": "ok"
  },
  "deadLinks": [],
- "checkedAt": "2026-12-13T05:18+11:00",
+ "checkedAt": "2026-12-13T18:21+11:00",
  "method": "tools/legal-nav-verify.py (official pages, ABN Lookup). VLSB+C and disciplinary registers are link-out only.",
- "hiddenCount": 2,
+ "hiddenCount": 0,
  "services": {
   "vla-melbourne": {
    "web": "ok",
@@ -582,39 +582,27 @@
   },
   "westjustice-sunshine": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "n/a",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9749 7720"
-   ],
+   "reasons": [],
+   "phoneVia": "script",
    "checkedOn": "2026-12-13",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 10,
-   "hide": true,
-   "lastOk": null
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-13"
   },
   "westjustice-werribee": {
    "web": "ok",
-   "phone": "missing",
+   "phone": "ok",
    "abn": "n/a",
-   "reasons": [
-    "phone_not_on_official_page"
-   ],
-   "phoneMissing": [
-    "(03) 9749 7720"
-   ],
+   "reasons": [],
+   "phoneVia": "script",
    "checkedOn": "2026-12-13",
-   "fail": [
-    "phone_not_on_official_page"
-   ],
-   "failStreak": 10,
-   "hide": true,
-   "lastOk": null
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-13"
   },
   "tenants-victoria": {
    "web": "ok",
