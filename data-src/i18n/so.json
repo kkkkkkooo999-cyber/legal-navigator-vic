@@ -1212,8 +1212,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Bogga iyo telefoonka la hubiyay: {date}",
-"h": "8d51abe371"
+"v": "Mareegta rasmiga ah waxaa la hubiyay {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Wax qaldan ma jiraa?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Jihada Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” ma aha Victoria. Qalabkani waa Victoria oo keliya. Geli xaafad ama koodka boostada ee Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” wuxuu u eeg yahay magaca waddada. Ku dar xaafadda ama koodka boostada, tusaale ahaan “Collins St Melbourne”, ama dooro talo hoose.",
+"h": "b436d2b9e8"
 }
 }

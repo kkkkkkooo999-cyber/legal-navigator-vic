@@ -1100,8 +1100,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Site e telefone verificados ao vivo: {date}",
-"h": "8d51abe371"
+"v": "Site oficial verificado em {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Algo está errado?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Direções no Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” não fica em Victoria. Esta ferramenta é só para Victoria. Digite um bairro ou CEP de Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” parece ser o nome de uma rua. Adicione o bairro ou CEP, por exemplo “Collins St Melbourne”, ou escolha uma sugestão abaixo.",
+"h": "b436d2b9e8"
 }
 }

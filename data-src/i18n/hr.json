@@ -820,8 +820,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Stranica i telefon provjereni uživo: {date}",
-"h": "8d51abe371"
+"v": "Službena web stranica provjerena {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Nešto nije u redu?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Upute u Google Mapsu",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” nije u Victoriji. Ovaj alat služi samo za Victoriju. Upišite predgrađe ili poštanski broj u Victoriji.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” izgleda kao naziv ulice. Dodajte predgrađe ili poštanski broj, na primjer “Collins St Melbourne”, ili odaberite prijedlog u nastavku.",
+"h": "b436d2b9e8"
 }
 }

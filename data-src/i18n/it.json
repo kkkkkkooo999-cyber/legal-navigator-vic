@@ -540,8 +540,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Sito e telefono controllati dal vivo: {date}",
-"h": "8d51abe371"
+"v": "Sito web ufficiale controllato il {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Qualcosa non va?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Indicazioni su Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” non è in Victoria. Questo strumento serve solo per la Victoria. Scrivi un sobborgo o un codice postale della Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” sembra il nome di una strada. Aggiungi il sobborgo o il codice postale, ad esempio “Collins St Melbourne”, oppure scegli un suggerimento qui sotto.",
+"h": "b436d2b9e8"
 }
 }

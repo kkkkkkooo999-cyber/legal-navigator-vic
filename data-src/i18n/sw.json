@@ -260,8 +260,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Tovuti na simu zimehakikiwa moja kwa moja: {date}",
-"h": "8d51abe371"
+"v": "Tovuti rasmi imekaguliwa {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Kuna kitu kibaya?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Maelekezo katika Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "\"{q}__\" haimo Victoria. Zana hii ni kwa ajili ya Victoria pekee. Andika kitongoji au msimbo wa posta wa Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "\"{q}__\" inaonekana kama jina la barabara. Weka kitongoji au msimbo wa posta, kwa mfano \"Collins St Melbourne\", au chagua pendekezo hapa chini.",
+"h": "b436d2b9e8"
 }
 }

@@ -540,8 +540,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Sitio web y teléfono verificados en vivo: {date}",
-"h": "8d51abe371"
+"v": "Sitio web oficial revisado el {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "¿Algo está mal?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Cómo llegar en Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” no está en Victoria. Esta herramienta es solo para Victoria. Escribe un barrio o código postal de Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” parece el nombre de una calle. Agrega el barrio o código postal, por ejemplo “Collins St Melbourne”, o elige una opción de la lista.",
+"h": "b436d2b9e8"
 }
 }

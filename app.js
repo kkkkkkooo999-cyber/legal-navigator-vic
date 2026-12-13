@@ -177,6 +177,22 @@
   var STREET_TYPE = /^(street|st|rd|road|ave|avenue|crt|court|ct|dr|drive|pl|place|cres|crescent|hwy|highway|blvd|boulevard|ln|lane|tce|terrace|pde|parade|cct|circuit|way|close|cl|gdn|gdns|gardens|rise|walk|track|sq|square|mall|arcade|grove|gr|crest|loop|mews|row|run|vista|esplanade|esp|promenade|bypass|freeway|fwy|alley|aly|circuit)$/;
   var UNIT_WORD = /^(unit|apt|apartment|flat|shop|suite|level|lvl|floor|u)$/;
   var STATE_WORD = /^(vic|victoria|nsw|qld|sa|wa|tas|nt|act|australia|aust|au)$/;
+  // Places outside Victoria that people type. They must be refused, never fuzzy-matched to a Victorian suburb with a similar spelling.
+  var INTERSTATE = {};
+  ("sydney,brisbane,perth,adelaide,canberra,hobart,darwin,albury,gold coast,newcastle,wollongong,cairns,townsville,toowoomba,sunshine coast,launceston,alice springs,geraldton,fremantle,wagga wagga,tamworth,dubbo,bathurst,queanbeyan,port macquarie,coffs harbour,mount gambier,mt gambier,broken hill,tweed heads,byron bay,parramatta,bondi,mackay,rockhampton,bundaberg,hervey bay,devonport,burnie,central coast,blue mountains,jervis bay,canberra city,new south wales,queensland,tasmania,western australia,south australia,northern territory").split(",").forEach(function (n) { INTERSTATE[n] = 1; });
+  var INTERSTATE_STATE = /\b(nsw|qld|tas|act|nt|new south wales|queensland|tasmania|western australia|south australia|northern territory)\b/;
+  // True when every occurrence of phrase p in toks is directly followed by a street-type word, e.g. "ballarat" in "ballarat road".
+  function streetUse(toks, p) {
+    var pt = p.split(" "), n = pt.length, found = false, i, j, ok, nx;
+    for (i = 0; i + n <= toks.length; i++) {
+      ok = true;
+      for (j = 0; j < n; j++) { if (toks[i + j] !== pt[j]) { ok = false; break; } }
+      if (!ok) continue;
+      found = true; nx = toks[i + n];
+      if (!(nx && STREET_TYPE.test(nx))) return false;
+    }
+    return found;
+  }
   var LM = window.NAV_LANDMARKS || [];
   var NA = window.NAV_NAME_ALIASES || [];
   var byPostcode = {}, bySuburb = {}, suburbNameKeys = [];
@@ -286,7 +302,8 @@
   }
   function restOfQuery(text, pcode) {
     var s = asciiDigits(text).replace(/[’']/g, "").replace(/[.,;#/\\|()+]+/g, " ");
-    s = s.replace(/\b(vic|victoria|nsw|qld|sa|wa|tas|nt|act|australia|aust)\b/ig, " ");
+    s = s.replace(/\b(vic|victoria)\b(?=\s*(?:\d{4})?\s*$)/ig, " "); // "Victoria" is only the state at the end ("Queen Victoria Market" keeps it)
+    s = s.replace(/\b(nsw|qld|sa|wa|tas|nt|act|australia|aust)\b/ig, " ");
     if (pcode) s = s.replace(new RegExp("\\b" + pcode + "\\b", "g"), " ");
     s = s.replace(/\b\d{4}\b/g, " ");
     return norm(s);
@@ -371,23 +388,42 @@
     }
     var rest = restOfQuery(q, pcode && byPostcode[pcode] ? pcode : null);
     var phrases = rest ? candidatePhrases(rest) : [];
-    var hits = null, matched = null, i, p, rows;
+    var toks = rest ? rest.split(" ").filter(Boolean) : [];
+    var nq = norm(q), validPc = !!(pcode && byPostcode[pcode]);
+    // A postcode outside Victoria, or a named other state, is refused straight away.
+    if ((pcode && !byPostcode[pcode] && !/^[38]/.test(pcode) && new RegExp("\\b" + pcode + "$").test(nq)) || (INTERSTATE_STATE.test(nq) && !/\b(vic|victoria)\b/.test(nq))) return { error: "place_not_vic_name", query: q, suggestions: [] };
+    var hits = null, matched = null, i, p, rows, srows, lrows, useLm, lr, sr;
     for (i = 0; i < phrases.length; i++) {
       p = phrases[i];
-      rows = bySuburb[p];
-      if (rows && rows.length) { hits = rows; matched = p; break; }
+      srows = bySuburb[p]; lrows = p.length >= 3 ? landmarkKeys[p] : null;
+      if (!(srows && srows.length) && !(lrows && lrows.length)) continue;
+      if (streetUse(toks, p)) continue; // "Ballarat Road" names a street, not the town of Ballarat
+      useLm = false;
+      if (lrows && lrows.length) {
+        if (!(srows && srows.length)) useLm = true;
+        else { // a known station or landmark beats a suburb with the same name when they are in different places (Southern Cross)
+          lr = lrows[0]; sr = srows[0];
+          useLm = norm(lr[0]) === p && !(pcode && srows.some(function (r) { return r[0] === pcode; })) && hav(lr[5], lr[6], sr[2], sr[3]) > 5; // only when the landmark itself carries this name (not a short alias such as 'Mildura' for Mildura Airport)
+        }
+      }
+      if (useLm) return placeFromLandmark(lrows[0]);
+      if (srows && srows.length) { hits = srows; matched = p; break; }
+      return placeFromLandmark(lrows[0]);
     }
     if (hits) {
-      var place = placeFromRows(hits, { postcode: pcode && byPostcode[pcode] ? pcode : null });
+      var place = placeFromRows(hits, { postcode: validPc ? pcode : null });
       return place;
     }
-    if (rest) {
-      for (i = 0; i < phrases.length; i++) {
-        p = phrases[i];
-        if (p.length < 3) continue;
-        rows = landmarkKeys[p];
-        if (rows && rows.length) return placeFromLandmark(rows[0]);
-      }
+    // Not a Victorian place: other states and cities are refused here, before any spelling-based guess.
+    if (INTERSTATE[rest] || phrases.some(function (ph) { return INTERSTATE[ph] && !streetUse(toks, ph); })) return { error: "place_not_vic_name", query: q, suggestions: [] };
+    // A street name with no suburb or postcode ("Collins St") cannot be placed. Ask for a suburb instead of guessing a town with a similar name.
+    var hasStreet = toks.some(function (t, k) { return k > 0 && STREET_TYPE.test(t); });
+    if (hasStreet) {
+      if (validPc) return placeFromPostcode(pcode);
+      var sn = [], sugg = [];
+      for (i = 0; i < toks.length && !(i > 0 && STREET_TYPE.test(toks[i])); i++) { if (!isHouseNo(toks[i]) && !UNIT_WORD.test(toks[i])) sn.push(toks[i]); }
+      if (sn.length && bySuburb[sn.join(" ")]) sugg.push(suggestionItem(bySuburb[sn.join(" ")][0], "suburb"));
+      return miss(q, sugg.concat(FALLBACK_SUGGESTIONS).slice(0, 5), "place_street_needs_suburb");
     }
     if (pcode && byPostcode[pcode] && (!rest || !phrases.length || phrases.every(function (ph) { return isHouseNo(ph) || STREET_TYPE.test(ph); }))) {
       return placeFromPostcode(pcode);
@@ -428,8 +464,8 @@
         }
         var r = rows[0], id = r[0] + "|" + r[1];
         if (seen[id]) return; seen[id] = 1;
-        if (d < bd) { bd = d; best = [{ d: d, rows: rows }]; }
-        else if (d === bd) best.push({ d: d, rows: rows });
+        if (d < bd) { bd = d; best = [{ d: d, rows: rows, plen: p.length }]; }
+        else if (d === bd) best.push({ d: d, rows: rows, plen: p.length });
       });
     });
     if (!best.length) return null;
@@ -441,7 +477,8 @@
         if (!uniq.some(function (x) { return x[0] === r[0] && x[1] === r[1]; })) uniq.push(r);
       });
     });
-    if (uniq.length === 1 && (bd === 1 || (bd === 2 && rest.length >= 6))) {
+    var plen = Math.max.apply(null, best.map(function (b) { return b.plen; }));
+    if (uniq.length === 1 && ((bd === 1 && plen >= 4) || (bd === 2 && plen >= 6))) {
       var out = placeFromRows(uniq, { postcode: pcode });
       out.corrected = uniq[0][1];
       return out;
@@ -1189,8 +1226,8 @@
   }
 
   /* ---------- init ---------- */
-  // Quick exit: open exactly ONE new tab on a neutral site (window.open only; the original tab is left exactly as it is, so the user can come back to where they were).
-  // If the browser blocks the new tab, leave in this tab instead.
+  // Quick exit: open exactly ONE new tab on a neutral site (window.open only; the original tab's history is not touched).
+  // Then clear what is on screen in the original tab, so nothing sensitive is left behind. If the browser blocks the new tab, leave in this tab instead.
   var QUICK_EXIT_URL = "https://www.bom.gov.au/";
   function quickExit() {
     var now = Date.now();
@@ -1198,6 +1235,7 @@
     state._qe = now;
     var w = null;
     try { w = window.open(QUICK_EXIT_URL, "_blank"); if (w) { try { w.opener = null; } catch (e2) {} } } catch (e) { w = null; } // (the noopener feature would make open() return null even on success)
+    try { restart(); } catch (e) {}
     if (!w) { try { window.location.replace(QUICK_EXIT_URL); } catch (e) {} }
   }
   function init() {

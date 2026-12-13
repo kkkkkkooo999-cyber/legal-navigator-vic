@@ -540,8 +540,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Ang website at telepono ay sinuri nang live: {date}",
-"h": "8d51abe371"
+"v": "Sinuri ang opisyal na website noong {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "May mali ba?",
@@ -1474,5 +1474,13 @@
 "open_gmaps": {
 "v": "Direksyon sa Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "Ang “{q}” ay wala sa Victoria. Para lang sa Victoria ang tool na ito. Mag-type ng suburb o postcode sa Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "Mukhang pangalan ng kalye ang “{q}”. Idagdag ang suburb o postcode, halimbawa “Collins St Melbourne”, o pumili sa mga mungkahi sa ibaba.",
+"h": "b436d2b9e8"
 }
 }

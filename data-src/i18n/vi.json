@@ -820,8 +820,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Đã kiểm tra trực tiếp trang web và điện thoại: {date}",
-"h": "8d51abe371"
+"v": "Đã kiểm tra trang web chính thức ngày {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Có gì không đúng?",
@@ -1474,5 +1474,13 @@
 "open_gmaps": {
 "v": "Chỉ đường trên Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” không ở Victoria. Công cụ này chỉ dành cho Victoria. Hãy nhập tên vùng hoặc mã bưu điện ở Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” có vẻ là tên đường. Hãy thêm tên vùng hoặc mã bưu điện, ví dụ “Collins St Melbourne”, hoặc chọn một gợi ý bên dưới.",
+"h": "b436d2b9e8"
 }
 }

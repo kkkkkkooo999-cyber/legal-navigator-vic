@@ -47,3 +47,10 @@ Phase C (layout/trust): iPhone install steps always visible, honest offline word
 
 Test status after the owner desktop-test fixes (4 Dec 2026): jsdom 122/122, browser (headless Chrome) 12/12, worker 5/5.
 Translations (interim): the ~40 new strings (custody/evict panels, See all, operator/about lines, dated lines) are still being machine-translated; the Gemini free quota is exhausted for most models, so all 38 shipped languages are at 85–88% and the missing strings show in English (km, today/tomorrow use the browser's own words). Floor lowered to MIN_COVERAGE=0.8 for this release; Serbian (66%) is not shipped. Re-run `python3 tools/build_i18n.py translate` then `python3 tools/build_i18n.py` when quota returns, then raise the floor back to 0.95.
+
+## Audit fixes (13 Dec 2026, Asia/Kuala_Lumpur)
+- Verifier reads same-origin JS bundles when an official page is an SPA shell (Westjustice phone was hidden by mistake); status.json refreshed: hidden 0.
+- Place search: stations/landmarks (Flinders Street, Southern Cross/Spencer Street, Queen Victoria Market, courts, Highpoint) match before suburb names; a bare street name asks for a suburb; other states and cities are refused as outside Victoria; fuzzy match no longer accepts a two-letter slip on a short word.
+- Merged the retest branch (N1, N3, N4, N5, N7, N8, honest "checked" wording). Quick exit keeps its safer behaviour: new neutral tab AND the original tab is cleared.
+- i18n bundle rebuilt (370 keys, 39 languages); LawDepot link on sources.html now rel="sponsored"; service worker cache v9.
+- Tests: jsdom 130/130, worker 5/5, headless Chrome 13/13.

@@ -540,8 +540,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Web sitesi ve telefon canlı kontrol edildi: {date}",
-"h": "8d51abe371"
+"v": "Resmi web sitesi kontrol edildi: {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Bir yanlışlık mı var?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Google Haritalar’da yol tarifi",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” Victoria'da değil. Bu araç sadece Victoria içindir. Bir Victoria semti veya posta kodu yazın.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” bir sokak ad gibi duruyor. Semti veya posta kodunu ekleyin, örneğin “Collins St Melbourne”, ya da aşağıdaki önerilerden birini seçin.",
+"h": "b436d2b9e8"
 }
 }

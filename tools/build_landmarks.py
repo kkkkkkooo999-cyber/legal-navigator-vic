@@ -201,6 +201,25 @@ def main():
             "lng": round(lng, 5),
             "lga": sub[5],
         })
+    # Extra aliases for stations GeoNames names differently (people still say "Spencer Street").
+    EXTRA_ALIASES = {"Southern Cross": ["Spencer Street Station", "Spencer St Station", "Spencer Street Railway Station", "Spencer Street", "Spencer St"]}
+    for it in items:
+        for a in EXTRA_ALIASES.get(it["name"], []):
+            if a not in it["aliases"]:
+                it["aliases"].append(a)
+    # Hand-picked well-known places that GeoNames lacks. Coordinates are approximate (about 200 m), used only to sort services by distance.
+    CURATED = [
+        ("Queen Victoria Market", ["Queen Vic Market", "Vic Market", "QVM"], "landmark", -37.8076, 144.9568),
+        ("Federation Square", ["Fed Square"], "landmark", -37.8180, 144.9691),
+        ("Highpoint Shopping Centre", ["Highpoint", "Highpoint Maribyrnong"], "mall", -37.7746, 144.8908),
+        ("Melbourne Magistrates' Court", ["Melbourne Magistrates Court", "Magistrates Court Melbourne"], "court", -37.8132, 144.9556),
+        ("County Court of Victoria", ["County Court Melbourne", "County Court"], "court", -37.8128, 144.9558),
+        ("Supreme Court of Victoria", ["Supreme Court Melbourne", "Supreme Court"], "court", -37.8139, 144.9575),
+        ("VCAT", ["Victorian Civil and Administrative Tribunal"], "landmark", -37.8165, 144.9563),
+    ]
+    for name, aliases, kind, lat, lng in CURATED:
+        sub, dist = nearest(places, lat, lng)
+        items.append({"name": name, "aliases": aliases, "kind": kind, "postcode": sub[0], "suburb": sub[1], "lat": lat, "lng": lng, "lga": sub[5]})
     items.sort(key=lambda x: (x["kind"], x["name"].lower(), x["postcode"]))
     meta = {
         "source": "GeoNames Australia gazetteer (geonames.org), CC BY 4.0. Victoria stations and landmarks, snapped to bundled GeoNames postal-code suburbs.",

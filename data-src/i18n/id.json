@@ -1100,8 +1100,8 @@
 "h": "2268721f9b"
 },
 "live_checked": {
-"v": "Situs dan telepon diperiksa langsung: {date}",
-"h": "8d51abe371"
+"v": "Situs web resmi diperiksa {date}",
+"h": "7127c7b4d0"
 },
 "wrong_info": {
 "v": "Ada yang salah?",
@@ -1470,5 +1470,13 @@
 "open_gmaps": {
 "v": "Petunjuk arah di Google Maps",
 "h": "34538587d8"
+},
+"place_not_vic_name": {
+"v": "“{q}” tidak ada di Victoria. Alat ini hanya untuk daerah Victoria. Tulis nama daerah atau kode pos di Victoria.",
+"h": "db22800737"
+},
+"place_street_needs_suburb": {
+"v": "“{q}” seperti nama jalan. Tambahkan nama daerah atau kode pos, contohnya “Collins St Melbourne”, atau pilih saran di bawah.",
+"h": "b436d2b9e8"
 }
 }

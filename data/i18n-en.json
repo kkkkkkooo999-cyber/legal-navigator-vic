@@ -71,6 +71,8 @@
  "place_try_english": "We could not match “{q}”. Try a postcode (like 3000) or the English suburb name, or pick a suggestion below.",
  "place_did_you_mean": "Using {place}.",
  "place_not_vic": "That postcode is not in Victoria. This tool is for Victoria only.",
+ "place_not_vic_name": "“{q}” is not in Victoria. This tool is for Victoria only. Type a Victorian suburb or postcode.",
+ "place_street_needs_suburb": "“{q}” looks like a street name. Add the suburb or postcode, for example “Collins St Melbourne”, or pick a suggestion below.",
  "place_using": "Using {place}",
  "place_pick_suburb": "This postcode covers more than one suburb. Tap your suburb for a more accurate distance.",
  "place_pick_searched": "We have started the search for {place}. Tap your suburb below if you want a more accurate distance.",
