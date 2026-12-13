@@ -54,3 +54,11 @@ Translations (interim): the ~40 new strings (custody/evict panels, See all, oper
 - Merged the retest branch (N1, N3, N4, N5, N7, N8, honest "checked" wording). Quick exit keeps its safer behaviour: new neutral tab AND the original tab is cleared.
 - i18n bundle rebuilt (370 keys, 39 languages); LawDepot link on sources.html now rel="sponsored"; service worker cache v9.
 - Tests: jsdom 130/130, worker 5/5, headless Chrome 13/13.
+
+## SEO, sharing and Worker readiness (2026-12-14)
+- Added canonical, Open Graph, Twitter Card and honest JSON-LD (WebApplication on index; WebPage + BreadcrumbList on about/privacy/sources; no ratings, reviews or legal-advice claims). The three static pages come from tools/build_pages.py.
+- assets/og-share.png (1200x630) is drawn by tools/make_og_image.py. sitemap.xml and robots.txt come from tools/build_seo.py (lastmod from git). Crawlers read robots.txt only at the host root, so the copy here is a courtesy; the sitemap is submitted in Google Search Console.
+- Quick exit is now translated in 18 languages that still showed English. Service worker cache v10.
+- Worker: refuses to run without LIMITER_SALT, POST needs the site Origin, 8 KB JSON-only body, 404 for unknown listing, 409 for duplicate listing, generic 500, listings need verified_on. worker/deploy.sh deploys with one command once CLOUDFLARE_API_TOKEN exists (see worker/README.md). Tests: worker 16, all tested with fake D1/KV and a fake wrangler. Not deployed: no Cloudflare account yet.
+- Tests: jsdom 142, worker 16, browser 13, all pass.
+

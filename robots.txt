@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkkkkkooo999-cyber.github.io/legal-navigator-vic/sitemap.xml

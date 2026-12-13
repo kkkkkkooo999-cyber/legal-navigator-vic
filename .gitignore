@@ -2,3 +2,6 @@ www/
 node_modules/
 __pycache__/
 *.pyc
+worker/wrangler.generated.toml
+worker/.wrangler/
+.dev.vars

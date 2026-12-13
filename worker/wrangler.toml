@@ -1,8 +1,20 @@
+# Cloudflare Worker config. Deploy with one command: ./deploy.sh  (see README.md in this folder).
+# deploy.sh looks up or creates the D1 database and the KV namespace, writes their real ids into wrangler.generated.toml
+# (git-ignored) and deploys that file. The two placeholder ids below are on purpose: they are never used for a real deploy.
 name = "legal-nav-api"
 main = "index.js"
 compatibility_date = "2026-11-01"
-# [[d1_databases]] binding = "DB", database_name = "legal-nav", database_id = "<filled in after the account exists>"
-# [[kv_namespaces]] binding = "RL", id = "<filled in after the account exists>"
+workers_dev = true
+
 [vars]
-ALLOWED_ORIGIN = "https://kkkkkkooo999-cyber.github.io"
-# secret (not stored in git): wrangler secret put LIMITER_SALT
+ALLOWED_ORIGIN = "https://kkkkkkooo999-cyber.github.io"   # origin only: no path, no trailing slash
+# secret (not stored in git): LIMITER_SALT, set by deploy.sh with wrangler secret put
+
+[[d1_databases]]
+binding = "DB"
+database_name = "legal-nav"
+database_id = "REPLACE_D1_ID"
+
+[[kv_namespaces]]
+binding = "RL"
+id = "REPLACE_KV_ID"

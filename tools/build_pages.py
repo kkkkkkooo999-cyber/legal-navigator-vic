@@ -9,7 +9,36 @@ S = D['services'] if isinstance(D, dict) else D
 E = html.escape
 EMAIL = 'hsgk0nry@mail.grokbot.com'
 CSP = "default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'"
-def page(title, body, desc):
+BASE = "https://kkkkkkooo999-cyber.github.io/legal-navigator-vic/"
+SITE = "Victoria Legal Navigator"
+def seo(title, desc, slug):
+    """Canonical, Open Graph, Twitter Card and honest JSON-LD (WebPage + BreadcrumbList; no ratings, no legal-advice claim)."""
+    url = BASE + slug
+    full = f"{title} — {SITE}"
+    img = BASE + "assets/og-share.png"
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-AU",
+         "isPartOf": {"@type": "WebSite", "name": SITE, "url": BASE}, "publisher": {"@type": "Organization", "name": "Uo Automation Lab"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": title, "item": url}]}]}
+    return f'''<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{SITE}">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="{E(full)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{SITE}: free and low-cost legal help in Victoria, 39 languages, private">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(full)}">
+<meta name="twitter:description" content="{E(desc)}">
+<meta name="twitter:image" content="{img}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'''
+def page(title, body, desc, slug):
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,6 +50,7 @@ def page(title, body, desc):
 <meta name="theme-color" content="#1d4b4a">
 <title>{E(title)}</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+{seo(title, desc, slug)}
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -124,7 +154,7 @@ sources = f'''
 <li>Opening hours change. Public holidays are not included.</li>
 </ul>
 '''
-(ROOT / 'about.html').write_text(page('About us and contact', about, 'Who runs the Victoria free legal help finder, and how to contact us.'))
-(ROOT / 'privacy.html').write_text(page('Privacy policy', privacy, 'Privacy policy for the Victoria free legal help finder.'))
-(ROOT / 'sources.html').write_text(page('Sources: where the facts come from', sources, 'Official sources used by the Victoria free legal help finder.'))
+(ROOT / 'about.html').write_text(page('About us and contact', about, 'Who runs the Victoria free legal help finder, and how to contact us.', 'about.html'))
+(ROOT / 'privacy.html').write_text(page('Privacy policy', privacy, 'Privacy policy for the Victoria free legal help finder.', 'privacy.html'))
+(ROOT / 'sources.html').write_text(page('Sources: where the facts come from', sources, 'Official sources used by the Victoria free legal help finder.', 'sources.html'))
 print('pages built;', len(S), 'services listed')

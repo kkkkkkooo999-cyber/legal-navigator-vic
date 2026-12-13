@@ -42,7 +42,7 @@ Rate limit: `SHA-256(daily secret + IP + listing)` is kept in KV for 24 hours, t
 - **Privacy law.** A lawyer's business details are public information they choose to publish, so storing them is fine (they tick `consent_public`). Reviews hold no identity.
 
 ## What is needed from the owner to go live
-1. Create a free Cloudflare account in a browser (email: the bot mailbox, no card, no phone), then `wrangler d1 create legal-nav`, `wrangler kv namespace create RL`, `wrangler secret put LIMITER_SALT`, `wrangler deploy` (all free tier).
+1. Create a free Cloudflare account in a browser (email: the bot mailbox, no card, no phone) and an API token, then run `CLOUDFLARE_API_TOKEN=... worker/deploy.sh` (creates D1 + KV, applies the schema, sets the salt, deploys; see worker/README.md).
 2. Put the Worker URL in `config.js` as `reviewsApi` and add it to `connect-src` in the CSP in `index.html`.
 3. Decide the comment question above.
 Then the client forms (lawyer form, review form, reply) are the remaining UI work. They were not built, to keep the site free of dead buttons.

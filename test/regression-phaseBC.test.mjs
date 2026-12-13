@@ -102,9 +102,9 @@ test("B: police-custody and eviction panels are separate and precise", () => {
 test("B: public pages exist, are plain, and have no internal notes", () => {
   for (const f of ["sources.html", "about.html", "privacy.html"]) {
     const h = read(f);
-    assert.match(h, /Content-Security-Policy/); assert.ok(!/<script/i.test(h), f + " has no script");
+    assert.match(h, /Content-Security-Policy/); assert.ok(!/<script/i.test(h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, "")), f + " has no script (only the JSON-LD data block is allowed)");
     assert.ok(!/\/workspace|Gemini|gemini|harness|LEDGER/.test(h), f + " has no internal notes");
-    assert.ok(!/https?:\/\/(?!www\.|safesteps|tenantsvic|github\.com|creativecommons|geonames|[a-z-]+\.[a-z.]+)/.test(h));
+    assert.ok(!/https?:\/\/(?!www\.|safesteps|tenantsvic|github\.com|creativecommons|geonames|[a-z0-9-]+\.[a-z.]+)/.test(h));
   }
   const about = read("about.html");
   assert.match(about, /independent project by <strong>Uo Automation Lab<\/strong>/); assert.match(about, /not a law firm/i); assert.match(about, /not a government service/i);

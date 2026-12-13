@@ -105,7 +105,8 @@ test("privacy: no third-party scripts, fonts, trackers or iframes in the page so
   const csp = html.match(/Content-Security-Policy"\s+content="([^"]+)"/)[1];
   assert.match(csp, /default-src 'none'/); assert.match(csp, /script-src 'self'(?!.*unsafe)/); assert.doesNotMatch(csp, /unsafe-inline|unsafe-eval|\*|https?:/);
   assert.match(csp, /connect-src 'self'/); assert.match(csp, /frame-src 'none'/); assert.match(csp, /form-action 'none'/);
-  assert.doesNotMatch(html, /<script[^>]+src="https?:/i); assert.doesNotMatch(html, /<link[^>]+href="https?:/i); assert.doesNotMatch(html, /<iframe|<img[^>]+src="https?:|<form/i);
+  assert.doesNotMatch(html, /<script[^>]+src="https?:/i); assert.doesNotMatch(html.replace(/<link rel="canonical" href="https:[^>]*>/, ""), /<link[^>]+href="https?:/i);   // the canonical link is the one allowed absolute link (metadata, never fetched)
+  assert.equal((html.match(/<script(?![^>]*src=)[^>]*>/g) || []).filter((t) => !/application\/ld\+json/.test(t)).length, 0, "no inline script except the JSON-LD data block"); assert.doesNotMatch(html, /<iframe|<img[^>]+src="https?:|<form/i);
   assert.doesNotMatch(html, /\son\w+="/i, "no inline event handlers");
   for (const f of ["app.js", "sw.js", "config.js"]) { const js = readFileSync(join(root, f), "utf8"); assert.doesNotMatch(js, /localStorage|sessionStorage|indexedDB|document\.cookie|sendBeacon|XMLHttpRequest|WebSocket|google-analytics|gtag|nominatim|googleapis|mapbox/i, f); }
 });
