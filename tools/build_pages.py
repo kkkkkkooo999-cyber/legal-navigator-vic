@@ -73,7 +73,7 @@ We are <strong>not a law firm</strong>. We are <strong>not a government service<
 <h2>What it does</h2>
 <p>You answer a few short questions. The site shows free legal services in Victoria that may help, with a phone number and opening hours. It does not give legal advice. It does not know your case.</p>
 <h2>Cost and money</h2>
-<p>The site is free. Nobody pays to be listed. We list free community legal centres and other free services, and we do not list single lawyers. One link, to LawDepot (document templates), is an affiliate link: we may earn a commission if you buy. It never changes the order of the list.</p>
+<p>The site is free. Nobody pays to be listed. We list free community legal centres and other free services, and we do not list single lawyers. Some links, to LawDepot (document templates), are affiliate links: we may earn a commission if you buy. They never change the order of the list.</p>
 <h2>How the list is sorted</h2>
 <p>First by how well the service matches your problem, then by distance. Distances are a straight-line estimate from the middle of your postcode or suburb. They are not a driving distance. Some services only help people who live, work or study in a certain area. If we cannot confirm a service covers your area, we do not show it as a main result. It may still appear further down the page with a note saying to check first. A service is hidden completely only if a live check found a problem with it.</p>
 <h2>Translations</h2>
@@ -135,7 +135,7 @@ sources = f'''
 <li>Moonee Valley area: {a('https://www.vic.gov.au/know-your-council-moonee-valley-city-council', 'Know Your Council, Moonee Valley')} (list of suburbs).</li>
 <li>TIS National (interpreters): {a('https://www.tisnational.gov.au/', 'tisnational.gov.au')}, phone 131 450.</li>
 <li>Safe Steps: {a('https://safesteps.org.au/', 'safesteps.org.au')}, 1800 015 188 (24 hours).</li>
-<li>Document templates: <a href="https://www.lawdepot.com/?pid=pg-W2JD6V5YUA-generaltextlink" rel="sponsored noopener" target="_blank">LawDepot</a> (affiliate link; a template is not legal advice).</li>
+<li>Document templates: <a href="https://www.lawdepot.com/?pid=pg-W2JD6V5YUA-generaltextlink" rel="sponsored noopener noreferrer" target="_blank">LawDepot</a> (affiliate links: the document link shown for housing, work, family and wills problems goes to the matching LawDepot Australia template page, other problems to the LawDepot home page; a template is not legal advice).</li>
 </ul>
 <h2>Postcodes, suburbs and distances</h2>
 <ul>

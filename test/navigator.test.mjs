@@ -324,10 +324,10 @@ test("cross-border: Wodonga shows Legal Aid NSW LawAccess; scam warning always s
   const w = load(); run(w.win, { cat: "family", place: "3690" });
   assert.match(text(w.win), /LawAccess 1300 888 529/); assert.match(text(w.win), /gift card or crypto/);
 });
-test("LawDepot affiliate link: one clearly labelled link with the commission notice, never in ranking; Lawpath not present", () => {
+test("LawDepot affiliate link (housing): one clearly labelled link with the commission notice, never in ranking; Lawpath not present", () => {
   const w = load(); run(w.win, { cat: "housing", place: "3000" });
   const a = w.doc.querySelector('#docs-slot a[href^="https://www.lawdepot.com/"]');
-  assert.ok(a); assert.equal(a.href, "https://www.lawdepot.com/?pid=pg-W2JD6V5YUA-generaltextlink");
+  assert.ok(a); assert.equal(a.href, "https://www.lawdepot.com/au/real-estate/residential-tenancy-agreement/?pid=pg-W2JD6V5YUA-generaltextlink");   // housing: matching AU template (see regression-lawdepot-deeplinks)
   assert.match(a.getAttribute("rel"), /sponsored/);
   assert.match(w.doc.getElementById("docs-slot").textContent, /may earn a commission/);
   assert.match(w.doc.getElementById("foot").textContent, /affiliate/);

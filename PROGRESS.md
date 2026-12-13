@@ -62,3 +62,8 @@ Translations (interim): the ~40 new strings (custody/evict panels, See all, oper
 - Worker: refuses to run without LIMITER_SALT, POST needs the site Origin, 8 KB JSON-only body, 404 for unknown listing, 409 for duplicate listing, generic 500, listings need verified_on. worker/deploy.sh deploys with one command once CLOUDFLARE_API_TOKEN exists (see worker/README.md). Tests: worker 16, all tested with fake D1/KV and a fake wrangler. Not deployed: no Cloudflare account yet.
 - Tests: jsdom 142, worker 16, browser 13, all pass.
 
+## LawDepot category links (2026-12-14)
+- The documents card now links to the matching LawDepot Australia template: housing -> residential tenancy agreement, work -> employment contract, wills -> last will, family -> separation agreement; every other problem -> LawDepot home. One link is shown at a time, below all free services, rel="sponsored noopener noreferrer", with the commission notice. Footer and About/Sources text now say "Some links ... are affiliate links" in all 39 languages. Cache v11.
+- Open item: where affiliate id pg-W2JD6V5YUA came from is not recorded anywhere (first used in commit 62e98de, 2026-12-03). Confirm in the LawDepot affiliate account that it is ours before relying on it.
+- Tests: jsdom 155, worker 16, browser 13.
+

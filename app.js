@@ -817,9 +817,18 @@
     if (!L.length) return "";
     return '<div class="card"><h2>' + esc(t("federal_title")) + '</h2><ul class="lines">' + L.join("") + "</ul></div>";
   }
-  var LAWDEPOT_URL = "https://www.lawdepot.com/?pid=pg-W2JD6V5YUA-generaltextlink"; // affiliate (id pg-W2JD6V5YUA); declared in the footer and here. Never used for ranking.
+  // Affiliate links (id pg-W2JD6V5YUA), declared in the footer and next to the link. Never used for ranking. Only one is shown at a time, picked by the problem the visitor chose.
+  var LAWDEPOT_PID = "?pid=pg-W2JD6V5YUA-generaltextlink";
+  var LAWDEPOT_URLS = {
+    housing: "https://www.lawdepot.com/au/real-estate/residential-tenancy-agreement/" + LAWDEPOT_PID,
+    work: "https://www.lawdepot.com/au/employment/employment-contract/" + LAWDEPOT_PID,
+    wills: "https://www.lawdepot.com/au/estate/last-will-and-testament-au/" + LAWDEPOT_PID,
+    family: "https://www.lawdepot.com/au/family/separation-agreement-australia/" + LAWDEPOT_PID
+  };
+  var LAWDEPOT_URL = "https://www.lawdepot.com/" + LAWDEPOT_PID;   // every other problem
   function docsBlock() {
-    return '<div class="card" id="docs-slot"><h2>📄 ' + esc(t("docs_title")) + "</h2><p>" + esc(t("docs_body")) + '</p><p><a class="btn secondary" href="' + LAWDEPOT_URL + '" rel="sponsored noopener noreferrer" target="_blank">' + esc(t("docs_lawdepot")) + '</a></p><p class="small muted">' + esc(t("docs_commission")) + "</p></div>";
+    var LAWDEPOT_HREF = Object.prototype.hasOwnProperty.call(LAWDEPOT_URLS, state.cat) ? LAWDEPOT_URLS[state.cat] : LAWDEPOT_URL;
+    return '<div class="card" id="docs-slot"><h2>📄 ' + esc(t("docs_title")) + "</h2><p>" + esc(t("docs_body")) + '</p><p><a class="btn secondary" href="' + LAWDEPOT_HREF + '" rel="sponsored noopener noreferrer" target="_blank">' + esc(t("docs_lawdepot")) + '</a></p><p class="small muted">' + esc(t("docs_commission")) + "</p></div>";
   }
   function tisBlock() {
     var emph = !!state.fit.interpreter || state.lang !== "en";
