@@ -120,7 +120,7 @@ for (const [pc, cat, must, mustNot] of CASES) {
       assert.ok(d <= nearestAll[2] + 0.001, `${first.id} at ${d.toFixed(1)} km is not within the 3 nearest (${nearestAll.slice(0, 3).map((x) => x.toFixed(1))})`);
     }
     if (pc === "3644" || pc === "3585") assert.match(text(w.win), /nearest office is far away/i);
-    if (pc === "3690") assert.ok(shown[0] === "hrcls-wodonga");
+    if (pc === "3690") assert.ok(shown[0] === "vla-wodonga" || shown[0] === "hrcls-wodonga", `Wodonga 3690 should start with a Wodonga service, got ${shown[0]}`);
     // distances in the cards are straight-line km from the chosen place and the card says so
     assert.match(text(w.win), /km from .*(straight line|estimate)|All of Victoria/);
     assert.deepEqual(w.errors, []);
@@ -249,7 +249,7 @@ test("every card says why it was chosen, who can use it, the cost, what happens 
   for (const card of w.doc.querySelectorAll(".service")) {
     const t = card.textContent;
     assert.match(t, /Helps with|May help with|General legal help/); assert.match(t, /What happens next/);
-    assert.match(t, /Who can use it|Cost|How to get help/); assert.match(t, /Checked 3 December 2026/);
+    assert.match(t, /Who can use it|Cost|How to get help/); assert.match(t, /Checked \d{1,2} [A-Z][a-z]+ \d{4}/);
     assert.ok([...card.querySelectorAll("a")].some((a) => a.href.startsWith("https://")), "official link");
     assert.ok(card.querySelector('a[href^="tel:"]') || card.querySelector("a.call"), "tel button");
   }

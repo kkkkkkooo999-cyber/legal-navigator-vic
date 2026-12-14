@@ -160,6 +160,9 @@ EN = {
 "e_60plus": "For people 60 or older (45 or older if Aboriginal or Torres Strait Islander). It is about elder abuse.",
 "e_means_test": "They check your money and your case first.",
 "e_refugee": "For visa, refugee and asylum matters.",
+"e_intouch_case_managed": "Legal support is only for clients who are also getting case management from inTouch. Call to get started.",
+"e_consumer_action": "For Victorians with consumer problems, such as purchases, faulty products, disputes with businesses, credit, debt or loans. Legal advice is free if you earn less than $65,000 a year or face particular challenges.",
+
 "e_workers": "For workers in Victoria, Queensland and Tasmania.",
 "e_vic_resident": "For people who live in Victoria. Centrelink and family payment problems.",
 "e_apply_online": "You apply online. They check if you qualify.",

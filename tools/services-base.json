@@ -15,26 +15,8 @@
   },
   "excluded": [
     {
-      "name": "Victoria Legal Aid — Wodonga",
-      "reason": "The official offices page (updated 10 September 2026) says Wodonga is currently taking referrals only and does not publish a street address.",
-      "sourceUrl": "https://www.legalaid.vic.gov.au/our-offices",
-      "phoneMentioned": "(02) 6043 7099"
-    },
-    {
       "name": "Eastern Community Legal Centre",
       "reason": "The official website could not be fetched in this check (connection closed / no HTTP response), so address and phone were not verified and are not displayed."
-    },
-    {
-      "name": "Mallee Family Care Community Legal Centre",
-      "reason": "The official website returned HTTP 500 in this check, so address and phone were not verified and are not displayed."
-    },
-    {
-      "name": "inTouch Women’s Legal Centre",
-      "reason": "The official website returned HTTP 520 in this check, so it is not displayed."
-    },
-    {
-      "name": "Consumer Action Law Centre",
-      "reason": "A dedicated official contact/get-help page with a clearly labelled intake number was not verified in this check, so it is not displayed."
     }
   ],
   "coordNote": "Latitude and longitude are suburb or postcode centroids from a public Australian postcode gazetteer, used only to sort nearby services in the browser. They are not surveyed door coordinates.",

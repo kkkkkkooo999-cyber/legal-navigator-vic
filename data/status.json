@@ -4,7 +4,7 @@
   "https://lsbc.vic.gov.au/consumers/registers-lawyers/information-about-lawyer-disciplinary-action": "ok",
   "https://lsbc.vic.gov.au/register-of-lawyers": "ok",
   "https://www.fcfcoa.gov.au/": "unknown",
-  "https://www.fwc.gov.au/timeframe-lodgment": "unknown",
+  "https://www.fwc.gov.au/timeframe-lodgment": "ok",
   "https://www.google.com/maps/dir/?api=1&destination=": "ok",
   "https://www.legalaid.vic.gov.au/being-arrested": "ok",
   "https://www.legalaid.vic.gov.au/speak-to-us": "ok",
@@ -14,7 +14,7 @@
   "https://www.tisnational.gov.au/": "ok"
  },
  "deadLinks": [],
- "checkedAt": "2026-12-14T05:16+11:00",
+ "checkedAt": "2026-12-14T12:43+11:00",
  "method": "tools/legal-nav-verify.py (official pages, ABN Lookup). VLSB+C and disciplinary registers are link-out only.",
  "hiddenCount": 0,
  "services": {
@@ -198,6 +198,18 @@
    "hide": false,
    "lastOk": "2026-12-14"
   },
+  "vla-wodonga": {
+   "web": "ok",
+   "phone": "ok",
+   "abn": "active",
+   "reasons": [],
+   "abnNumber": "42 335 622 126",
+   "checkedOn": "2026-12-14",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-14"
+  },
   "imcl-north-melbourne": {
    "web": "ok",
    "phone": "ok",
@@ -343,8 +355,8 @@
    "lastOk": "2026-12-14"
   },
   "barwon-belmont": {
-   "web": "unknown",
-   "phone": "unknown",
+   "web": "ok",
+   "phone": "ok",
    "abn": "active",
    "reasons": [],
    "abnNumber": "75 659 039 490",
@@ -352,7 +364,7 @@
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-13"
+   "lastOk": "2026-12-14"
   },
   "allied-ballarat": {
    "web": "ok",
@@ -415,8 +427,8 @@
    "lastOk": "2026-12-14"
   },
   "gcls-morwell": {
-   "web": "unknown",
-   "phone": "unknown",
+   "web": "ok",
+   "phone": "ok",
    "abn": "active",
    "reasons": [],
    "abnNumber": "97 397 067 466",
@@ -424,7 +436,7 @@
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-13"
+   "lastOk": "2026-12-14"
   },
   "hrcls-wodonga": {
    "web": "ok",
@@ -463,8 +475,8 @@
    "lastOk": "2026-12-14"
   },
   "wcc-epping": {
-   "web": "unknown",
-   "phone": "unknown",
+   "web": "ok",
+   "phone": "ok",
    "abn": "active",
    "reasons": [],
    "abnNumber": "49 881 724 827",
@@ -472,7 +484,7 @@
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-13"
+   "lastOk": "2026-12-14"
   },
   "youthlaw-carlton": {
    "web": "ok",
@@ -511,8 +523,8 @@
    "lastOk": "2026-12-14"
   },
   "refugee-legal-melbourne": {
-   "web": "unknown",
-   "phone": "unknown",
+   "web": "ok",
+   "phone": "ok",
    "abn": "active",
    "reasons": [],
    "abnNumber": "94 806 293 897",
@@ -520,7 +532,7 @@
    "fail": [],
    "failStreak": 0,
    "hide": false,
-   "lastOk": "2026-12-13"
+   "lastOk": "2026-12-14"
   },
   "wlsv-statewide": {
    "web": "ok",
@@ -605,6 +617,39 @@
    "lastOk": "2026-12-14"
   },
   "tenants-victoria": {
+   "web": "ok",
+   "phone": "ok",
+   "abn": "n/a",
+   "reasons": [],
+   "checkedOn": "2026-12-14",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-14"
+  },
+  "mallee-family-care-clc": {
+   "web": "ok",
+   "phone": "ok",
+   "abn": "n/a",
+   "reasons": [],
+   "checkedOn": "2026-12-14",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-14"
+  },
+  "intouch-womens-legal": {
+   "web": "ok",
+   "phone": "ok",
+   "abn": "n/a",
+   "reasons": [],
+   "checkedOn": "2026-12-14",
+   "fail": [],
+   "failStreak": 0,
+   "hide": false,
+   "lastOk": "2026-12-14"
+  },
+  "consumer-action-statewide": {
    "web": "ok",
    "phone": "ok",
    "abn": "n/a",

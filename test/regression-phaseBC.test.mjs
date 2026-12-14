@@ -85,7 +85,8 @@ test("B: service data matches official sites: Hume Riverina 3690, commUnity+ pho
   assert.ok(tv && tv.phones.some((p) => p.tel === "0394162577") && tv.phones.some((p) => p.tel === "1800068860"));
   const ab = S.find((s) => s.id === "allied-ballarat");
   assert.equal(ab.address, "5 Chancery Lane"); assert.ok(!ab.addressConflict); assert.ok(!ab.scopeUnverified);
-  assert.equal(S.length, 50);
+  assert.equal(S.length, 54);
+  for (const id of ["vla-wodonga", "mallee-family-care-clc", "intouch-womens-legal", "consumer-action-statewide"]) assert.ok(S.some((s) => s.id === id), id + " added after its official page verified");
   const w = load(); run(w.win, { cat: "housing", place: "3000" });
   assert.ok(w.win.__lastResults.shown.includes("tenants-victoria") || w.doc.querySelector('article[data-id="tenants-victoria"]'), "Tenants Victoria shown for housing");
 });
